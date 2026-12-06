@@ -108,8 +108,8 @@
   <rect x="420" y="2215" width="1260" height="340" class="success"/>
   <text x="445" y="2250" class="section-label">Alternative D — décision autorisée</text>
   <line x1="1000" y1="2300" x2="1500" y2="2300" class="message"/>
-  <text x="1250" y="2275" class="label">21. Insérer l’historique et mettre à jour le livrable</text>
-  <text x="1250" y="2297" class="small">Statut, version, dates et progression dans une transaction</text>
+  <text x="1250" y="2272" class="label">21. Insérer historique, audit et maj livrable</text>
+  <text x="1250" y="2293" class="small">Statut, version, audit_events et progression</text>
   <line x1="1500" y1="2365" x2="1000" y2="2365" class="return"/>
   <text x="1250" y="2350" class="label">22. Livrable et progression actualisés</text>
   <line x1="1000" y1="2425" x2="1500" y2="2425" class="message"/>

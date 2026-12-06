@@ -30,7 +30,7 @@
 | clients | organization_id | organizations |
 | organization_memberships | organization_id | organizations |
 | organization_memberships | user_id | users |
-| organization_memberships | client_id | clients |
+| organization_memberships | (organization_id, client_id) | clients |
 | sessions | (organization_id, membership_id) | organization_memberships |
 | missions | (organization_id, client_id) | clients |
 | mission_accesses | (organization_id, mission_id) | missions |

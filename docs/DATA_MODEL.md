@@ -50,7 +50,7 @@ Les clés primaires utilisent bigint generated always as identity. Cockpit fonct
 
 ### Cloisonnement
 
-Les tables métier portent organization_id dans le MPD. Les clés étrangères composites empêchent une tâche, un livrable ou un accès d’être relié à une ressource d’une autre organisation. Les politiques Row-Level Security utilisent l’organisation placée dans le contexte de la transaction par l’API.
+Les tables métier portent organization_id dans le MPD. Les clés étrangères composites empêchent une tâche, un livrable ou un accès d’être relié à une ressource d’une autre organisation. Les politiques Row-Level Security utilisent l’organisation placée dans le contexte de la transaction par l’API. Lors de la connexion initiale, avant que le contexte d’organisation ne soit connu, la résolution de l’adhésion passe exclusivement par la fonction dédiée `app_private.resolve_login_membership`.
 
 ### Accès aux missions
 

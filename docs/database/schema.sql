@@ -337,6 +337,34 @@ create index audit_events_actor_idx
 
 -- Défense en profondeur : l’API définit app.current_organization_id
 -- avec SET LOCAL au début de chaque transaction authentifiée.
+--
+-- Résolution lors de l’authentification : avant qu’une session n’existe,
+-- app.current_organization_id n’est pas encore défini. Cette fonction
+-- SECURITY DEFINER expose uniquement les informations minimales nécessaires
+-- pour résoudre l’organisation d’un utilisateur actif lors de la connexion.
+create function app_private.resolve_login_membership(p_user_id bigint)
+returns table (
+  organization_id bigint,
+  membership_id bigint,
+  role text,
+  client_id bigint
+)
+language sql
+stable
+security definer
+set search_path = ''
+as $$
+  select
+    om.organization_id,
+    om.membership_id,
+    om.role,
+    om.client_id
+  from public.organization_memberships om
+  join public.users u on u.user_id = om.user_id
+  where om.user_id = p_user_id
+    and u.is_active = true
+$$;
+
 alter table organizations enable row level security;
 alter table organizations force row level security;
 create policy organizations_tenant_policy on organizations
