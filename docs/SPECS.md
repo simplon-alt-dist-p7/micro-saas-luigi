@@ -163,7 +163,7 @@ Fonctionnalité: Demande de révision d’un livrable
     Et aucun événement de révision n’est ajouté à l’historique
 ```
 
-### US6 — Personnaliser l’apparence de l’organisation (issue à créer)
+### US6 — Personnaliser l’apparence de l’organisation (#47)
 
 > En tant qu’administrateur, je veux appliquer le logo et les couleurs de mon organisation à l’espace interne et au portail client, afin que mes clients reconnaissent mon entreprise et non l’outil.
 
@@ -236,4 +236,4 @@ Fonctionnalité: Traçabilité des décisions
 | #16 | Consulter une mission autorisée | Mission non rattachée | Consulter l’avancement client |
 | #11 | Valider un livrable en attente | Statut incompatible | Valider un livrable |
 | #32 | Demander une révision avec un motif | Motif absent | Demander une révision motivée |
-| US6 (issue à créer) | Appliquer le logo et la couleur principale | Logo non conforme ou rôle non administrateur | Personnaliser l’apparence de l’organisation (à ajouter au diagramme de cas d’utilisation) |
+| #47 | Appliquer le logo et la couleur principale | Logo non conforme ou rôle non administrateur | Personnaliser l’apparence de l’organisation |
