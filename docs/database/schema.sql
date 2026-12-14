@@ -18,8 +18,15 @@ $$;
 create table organizations (
   organization_id bigint generated always as identity primary key,
   name text not null check (char_length(btrim(name)) between 1 and 160),
+  brand_color text check (brand_color ~ '^#[0-9A-F]{6}$'),
+  accent_color text check (accent_color ~ '^#[0-9A-F]{6}$'),
+  nav_style text not null default 'light' check (nav_style in ('light', 'brand')),
+  logo_type text check (logo_type in ('image/png', 'image/webp')),
+  logo_data bytea check (octet_length(logo_data) between 1 and 262144),
   created_at timestamptz not null default now(),
-  updated_at timestamptz not null default now()
+  updated_at timestamptz not null default now(),
+  constraint organizations_logo_pair_check
+    check ((logo_type is null) = (logo_data is null))
 );
 
 create table users (

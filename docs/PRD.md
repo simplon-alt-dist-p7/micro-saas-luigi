@@ -2,8 +2,8 @@
 
 | Information | Valeur |
 | --- | --- |
-| Version | 0.1 |
-| Date | 1er septembre 2026 |
+| Version | 0.2 |
+| Date | 14 décembre 2026 |
 | Statut | Hypothèse produit à valider |
 | Phase | Conception — Phase 1 |
 
@@ -67,7 +67,8 @@ Le produit se différencie d’un gestionnaire de tâches généraliste par troi
 
 - un parcours centré sur les missions et livrables client ;
 - une séparation stricte entre travail interne et information visible du client ;
-- un déploiement possible sur l’infrastructure choisie par l’ESN.
+- un déploiement possible sur l’infrastructure choisie par l’ESN ;
+- un portail présenté aux couleurs et avec le logo de l’ESN, et non à ceux de Cockpit.
 
 ## 6. Fonctionnalité principale de la V1
 
@@ -97,6 +98,7 @@ La fonctionnalité principale est le **suivi et la validation des livrables d’
 - progression calculée à partir des livrables validés ;
 - historique des changements de statut ;
 - actualisation en temps réel des statuts utiles ;
+- personnalisation de l’apparence par l’administrateur : logo, couleur principale, couleur d’accent et style de navigation, appliqués à l’espace interne et au portail client ;
 - packaging compatible avec un déploiement cloud ou on-premise.
 
 ## 7. Règles métier principales
@@ -111,6 +113,8 @@ La fonctionnalité principale est le **suivi et la validation des livrables d’
 - Une demande de révision comporte obligatoirement un motif.
 - La progression visible du client correspond au rapport entre les livrables validés et les livrables prévus.
 - Chaque changement de statut conserve son auteur, sa date et son état précédent.
+- Seul un administrateur peut modifier l’apparence de son organisation ; le logo est limité aux formats PNG et WebP et à 256 Kio.
+- La personnalisation ne peut pas dégrader l’accessibilité : la couleur principale est assombrie automatiquement à l’affichage jusqu’à un contraste de 4,5:1, et les couleurs des statuts ne sont pas personnalisables.
 
 ## 8. Métriques de succès
 
@@ -134,6 +138,7 @@ La V1 ne couvre pas :
 - l’édition collaborative riche de documents ;
 - les vues Gantt, calendrier et portefeuille avancé ;
 - les champs personnalisés avancés ;
+- la personnalisation avancée de l’apparence : polices, feuilles de style, domaine personnalisé et courriels aux couleurs de l’ESN ;
 - les intégrations avec ClickUp, Slack, Jira ou Notion ;
 - la recherche avancée ;
 - l’assistance IA locale ou distante ;
@@ -173,5 +178,6 @@ La V1 est considérée comme fonctionnellement démontrable lorsqu’un chef de 
 - soumettre un livrable à validation ;
 - permettre au bon client de consulter uniquement sa mission ;
 - recevoir une validation ou une demande de révision motivée ;
+- présenter le portail client avec le logo et la couleur de son organisation, sans perte de contraste ;
 - constater l’actualisation de la progression et de l’historique ;
 - exécuter ce parcours sur une installation ne nécessitant aucun service cloud propriétaire.

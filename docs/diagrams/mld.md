@@ -10,7 +10,7 @@
 
 ## Relations
 
-- **organizations** (**organization_id**, name, created_at, updated_at)
+- **organizations** (**organization_id**, name, brand_color, accent_color, nav_style, logo_type, logo_data, created_at, updated_at)
 - **users** (**user_id**, email [UQ], password_hash, display_name, is_active, created_at, updated_at)
 - **clients** (**client_id**, organization_id [FK], name, created_at, updated_at), avec [UQ] (organization_id, client_id)
 - **organization_memberships** (**membership_id**, organization_id [FK], user_id [FK, UQ], client_id [FK, NULL], role, joined_at), avec [UQ] (organization_id, membership_id)

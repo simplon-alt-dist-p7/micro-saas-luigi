@@ -2,8 +2,8 @@
 
 | Information | Valeur |
 | --- | --- |
-| Version | 0.1 |
-| Date | 2 septembre 2026 |
+| Version | 0.2 |
+| Date | 14 décembre 2026 |
 | Statut | Spécifications de la V1 |
 | Epic | #41 — Spécifications & architecture |
 
@@ -163,6 +163,40 @@ Fonctionnalité: Demande de révision d’un livrable
     Et aucun événement de révision n’est ajouté à l’historique
 ```
 
+### US6 — Personnaliser l’apparence de l’organisation (issue à créer)
+
+> En tant qu’administrateur, je veux appliquer le logo et les couleurs de mon organisation à l’espace interne et au portail client, afin que mes clients reconnaissent mon entreprise et non l’outil.
+
+```gherkin
+# language: fr
+Fonctionnalité: Personnalisation de l’apparence d’une organisation
+
+  Scénario: Appliquer le logo et la couleur principale
+    Étant donné un administrateur authentifié
+    Quand il enregistre un logo PNG de moins de 256 Kio et une couleur principale au format « #RRGGBB »
+    Alors le thème est enregistré pour son organisation
+    Et un client invité de cette organisation voit ce logo et cette couleur dans son portail
+    Et une modification de l’apparence est ajoutée au journal d’audit
+
+  Scénario: Préserver le contraste d’une couleur trop claire
+    Étant donné une organisation dont la couleur principale offre un contraste inférieur à 4,5:1 avec le blanc
+    Quand un utilisateur affiche un bouton principal
+    Alors la couleur du bouton est assombrie jusqu’à un contraste d’au moins 4,5:1
+    Et la couleur enregistrée reste celle choisie par l’administrateur
+
+  Scénario: Refuser un logo non conforme
+    Étant donné un administrateur authentifié
+    Quand il envoie un logo au format SVG ou de plus de 256 Kio
+    Alors l’enregistrement est refusé
+    Et le thème existant reste inchangé
+
+  Scénario: Refuser la modification à un rôle non administrateur
+    Étant donné un chef de projet authentifié
+    Quand il tente de modifier l’apparence de son organisation
+    Alors la modification est refusée
+    Et le thème existant reste inchangé
+```
+
 ## 5. Règles transverses
 
 ```gherkin
@@ -202,3 +236,4 @@ Fonctionnalité: Traçabilité des décisions
 | #16 | Consulter une mission autorisée | Mission non rattachée | Consulter l’avancement client |
 | #11 | Valider un livrable en attente | Statut incompatible | Valider un livrable |
 | #32 | Demander une révision avec un motif | Motif absent | Demander une révision motivée |
+| US6 (issue à créer) | Appliquer le logo et la couleur principale | Logo non conforme ou rôle non administrateur | Personnaliser l’apparence de l’organisation (à ajouter au diagramme de cas d’utilisation) |
