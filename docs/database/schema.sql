@@ -18,8 +18,15 @@ $$;
 create table organizations (
   organization_id bigint generated always as identity primary key,
   name text not null check (char_length(btrim(name)) between 1 and 160),
+  brand_color text check (brand_color ~ '^#[0-9A-F]{6}$'),
+  accent_color text check (accent_color ~ '^#[0-9A-F]{6}$'),
+  nav_style text not null default 'light' check (nav_style in ('light', 'brand')),
+  logo_type text check (logo_type in ('image/png', 'image/webp')),
+  logo_data bytea check (octet_length(logo_data) between 1 and 262144),
   created_at timestamptz not null default now(),
-  updated_at timestamptz not null default now()
+  updated_at timestamptz not null default now(),
+  constraint organizations_logo_pair_check
+    check ((logo_type is null) = (logo_data is null))
 );
 
 create table users (
@@ -337,6 +344,34 @@ create index audit_events_actor_idx
 
 -- Défense en profondeur : l’API définit app.current_organization_id
 -- avec SET LOCAL au début de chaque transaction authentifiée.
+--
+-- Résolution lors de l’authentification : avant qu’une session n’existe,
+-- app.current_organization_id n’est pas encore défini. Cette fonction
+-- SECURITY DEFINER expose uniquement les informations minimales nécessaires
+-- pour résoudre l’organisation d’un utilisateur actif lors de la connexion.
+create function app_private.resolve_login_membership(p_user_id bigint)
+returns table (
+  organization_id bigint,
+  membership_id bigint,
+  role text,
+  client_id bigint
+)
+language sql
+stable
+security definer
+set search_path = ''
+as $$
+  select
+    om.organization_id,
+    om.membership_id,
+    om.role,
+    om.client_id
+  from public.organization_memberships om
+  join public.users u on u.user_id = om.user_id
+  where om.user_id = p_user_id
+    and u.is_active = true
+$$;
+
 alter table organizations enable row level security;
 alter table organizations force row level security;
 create policy organizations_tenant_policy on organizations

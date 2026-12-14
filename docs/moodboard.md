@@ -1,5 +1,7 @@
 # Moodboard — Cockpit « Signal »
 
+> **Note (14 décembre 2026) :** ce moodboard documente la direction « Signal » de la charte v0.1. Elle est remplacée par un socle neutre sur lequel chaque organisation applique son logo et ses couleurs, décrit dans [DESIGN.md](DESIGN.md) v0.3. Le document est conservé pour retracer la démarche ; ses couleurs et la mention de Figma ne s’appliquent plus.
+
 ## Intention générale
 
 L’univers visuel associe un cockpit calme, un signal lisible et un espace de travail souverain. Il doit évoquer la maîtrise d’une mission sans reprendre l’esthétique chargée d’un tableau de bord aéronautique.

@@ -67,6 +67,7 @@ else Révision sans motif
 else Décision autorisée
   activate DB
   API -> DB: INSERT deliverable_status_changes
+  API -> DB: INSERT audit_events
   API -> DB: UPDATE deliverables\nstatut, version et dates
   API -> DB: Calculer la progression de la mission
   DB --> API: Livrable et progression actualisés

@@ -27,8 +27,15 @@ Représente une ESN ou une agence utilisant une installation de Cockpit.
 | --- | --- | --- | --- | --- | --- |
 | organization_id | bigint | non | PK | Identifiant technique de l’organisation. | 42 |
 | name | text | non | — | Nom de l’organisation, de 1 à 160 caractères après suppression des espaces périphériques. | Atelier Horizon |
+| brand_color | text | oui | CHECK | Couleur principale du thème de l’organisation, au format `#RRGGBB` en majuscules. Absente : thème neutre. La couleur affichée est assombrie par l’interface jusqu’à un contraste de 4,5:1 avec le blanc ; la valeur ajustée n’est pas stockée. | #004069 |
+| accent_color | text | oui | CHECK | Couleur d’accent décorative, au format `#RRGGBB` en majuscules. Elle ne porte jamais de texte ni d’information. | #1EB5B2 |
+| nav_style | text | non | CHECK | Style de l’en-tête du portail et de la barre latérale : `light` (fond blanc) ou `brand` (fond à la couleur principale). Valeur initiale : `light`. | light |
+| logo_type | text | oui | CHECK | Format du logo : `image/png` ou `image/webp`. Le SVG est exclu pour éviter l’exécution de code embarqué. Renseigné si et seulement si `logo_data` l’est. | image/png |
+| logo_data | bytea | oui | CHECK | Contenu binaire du logo, de 1 octet à 256 Kio. Stocké en base pour rester inclus dans les sauvegardes et soumis au cloisonnement. | (binaire) |
 | created_at | timestamptz | non | — | Date et heure de création. Valeur initiale : instant courant. | 2026-09-04T08:30:00Z |
 | updated_at | timestamptz | non | — | Date et heure de dernière modification. | 2026-09-04T09:15:00Z |
+
+Contrainte de table : `organizations_logo_pair_check` impose que `logo_type` et `logo_data` soient tous deux renseignés ou tous deux absents. Seul un administrateur de l’organisation peut modifier ces champs (contrôle effectué par l’API) ; chaque modification produit un événement d’audit.
 
 ## users
 
