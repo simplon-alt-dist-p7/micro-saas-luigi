@@ -2,9 +2,9 @@
 
 | Information | Valeur |
 | --- | --- |
-| Version | 0.3 |
-| Date | 14 décembre 2026 |
-| Direction | Socle neutre et thème par organisation (marque blanche) |
+| Version | 0.4 |
+| Date | 15 décembre 2026 |
+| Direction | Socle neutre, thème par organisation (marque blanche) et relief modéré (soft UI) |
 | Périmètre | Interface interne et portail client de la V1 |
 
 ## 1. Intention
@@ -17,7 +17,9 @@ Trois principes orientent les interfaces :
 - distinguer clairement l’espace de travail interne du portail client ;
 - garantir l’accessibilité quelle que soit la charte de l’organisation : aucune personnalisation ne peut dégrader un contraste ni le sens d’un statut.
 
-Les versions précédentes de cette charte (« Signal » en v0.1, « Instrument » en v0.2) imposaient une identité propre à Cockpit. Elles ont été abandonnées : leur palette et leurs polices évoquaient des interfaces génériques et elles entraient en concurrence avec la marque de l’ESN.
+Le socle reçoit un **relief modéré** (soft UI) : les panneaux se détachent du fond par des ombres doubles plutôt que par des bordures, et les zones de dépôt apparaissent en creux. Ce relief organise les plans de lecture sans ajouter de couleur, ce qui le rend compatible avec n’importe quelle charte d’organisation. Il ne porte jamais seul une information ni la reconnaissance d’un élément interactif (voir la section 9).
+
+Les versions précédentes de cette charte (« Signal » en v0.1, « Instrument » en v0.2) imposaient une identité propre à Cockpit. Elles ont été abandonnées : leur palette et leurs polices évoquaient des interfaces génériques et elles entraient en concurrence avec la marque de l’ESN. La v0.3 a posé le socle neutre et le thème d’organisation ; la v0.4 y ajoute le relief et met à jour les couleurs du socle en conséquence.
 
 ## 2. Nom et expression de marque
 
@@ -29,17 +31,19 @@ Le ton éditorial est direct, rassurant et professionnel. Les libellés utilisen
 
 | Token | Couleur | Usage |
 | --- | --- | --- |
-| `color-bg` | `#F7F7F8` | fond général |
-| `color-surface` | `#FFFFFF` | cartes, panneaux, boîtes de dialogue |
-| `color-sunken` | `#F4F4F5` | zones en creux, survol des boutons secondaires, citations |
-| `color-column` | `#EFEFF1` | colonnes du Kanban |
+| `color-bg` | `#DFE2E7` | fond général, visible autour des panneaux |
+| `color-surface` | `#E9EBEE` | panneaux, barre latérale, volet, colonnes du Kanban, champs, boutons secondaires |
+| `color-raised` | `#EEF0F3` | cartes posées sur une surface (cartes de tâche) |
+| `color-chip` | `#DDE0E5` | puces, codes de livrables, avatars neutres, fond du badge neutre |
+| `color-track` | `#D3D7DD` | piste des barres d’avancement, fil de l’historique |
 | `color-text-strong` | `#18181B` | titres, focus |
 | `color-text` | `#27272A` | texte courant |
+| `color-text-secondary` | `#3F3F46` | texte sur puce, descriptions de dialogue |
 | `color-text-muted` | `#52525B` | texte secondaire et métadonnées |
-| `color-line` | `#E4E4E7` | séparateurs décoratifs |
-| `color-line-strong` | `#8E8E96` | bordures de champs et de boutons secondaires |
+| `color-line` | `#DCDFE4` | séparateurs décoratifs |
+| `color-line-strong` | `#73737C` | bordures des champs et des boutons secondaires |
 
-Le socle n’utilise que des gris purs, sans teinte chaude ni froide, pour s’accorder avec n’importe quelle couleur d’organisation.
+Les fonds utilisent des gris froids très peu saturés, nécessaires au rendu des ombres claires du relief ; les textes restent des gris purs. Les deux s’accordent avec n’importe quelle couleur d’organisation.
 
 ## 4. Thème d’organisation
 
@@ -50,7 +54,7 @@ L’administrateur de l’organisation règle quatre éléments, stockés dans l
 | Logo | `logo_type`, `logo_data` | PNG ou WebP, 256 Kio au maximum ; affiché dans l’en-tête du portail et en haut de la barre latérale. |
 | Couleur principale | `brand_color` | Boutons principaux, avancement, élément de navigation actif, avatars, fonds teintés. |
 | Couleur d’accent | `accent_color` | Usage décoratif uniquement ; ne porte jamais de texte ni d’information. |
-| Style de navigation | `nav_style` | `light` : en-tête et barre latérale blancs. `brand` : en-tête et barre latérale à la couleur principale. |
+| Style de navigation | `nav_style` | `light` : en-tête et barre latérale à la couleur de surface. `brand` : en-tête et barre latérale à la couleur principale. |
 
 Sans réglage, l’interface utilise le socle neutre avec `#18181B` comme couleur principale.
 
@@ -60,11 +64,13 @@ Les couleurs saisies ne sont jamais utilisées telles quelles pour du texte ou u
 
 | Token dérivé | Calcul | Usage |
 | --- | --- | --- |
-| `brand-ink` | La couleur principale est assombrie par paliers de 8 % jusqu’à atteindre un contraste de 4,5:1 avec le blanc. | Fond des boutons principaux (texte blanc), liens de marque, barres d’avancement. |
+| `brand-ink` | La couleur principale est assombrie par paliers de 8 % jusqu’à atteindre un contraste de 4,5:1 avec le blanc. | Fond des boutons principaux (texte blanc), liens de marque, barres d’avancement, texte sur `brand-soft`. |
 | `brand-soft` | Mélange de 10 % de la couleur principale et de 90 % de blanc. | Fonds teintés : encart d’action, élément actif, avatars. |
 | `brand-on` | Blanc ou `#18181B`, selon le meilleur contraste avec le fond de navigation. | Texte de l’en-tête et de la barre latérale en style `brand`. |
 
 Exemple : la couleur `#004069` atteint déjà 10,84:1 avec le blanc et reste inchangée. Une couleur claire comme `#FFE066` est assombrie automatiquement pour les boutons.
+
+`brand-soft` est presque aussi clair que la surface (`#E6ECF0` contre `#E9EBEE` pour `#004069`, soit un rapport de 1,00:1). Un fond teinté ne suffit donc jamais à signaler un état : voir la section 9.
 
 ## 5. Couleurs des statuts
 
@@ -75,30 +81,39 @@ Les couleurs des statuts sont fixes et ne dépendent pas du thème, pour que leu
 | En attente de décision | `#8A4B00` | `#FFF0D9` | À valider |
 | Succès | `#09663A` | `#E2F2E9` | Validé, Terminée |
 | Révision | `#B5360B` | `#FDE5DC` | À réviser, En révision, Révision demandée |
-| Neutre | `#52525B` | `#F4F4F5` | Brouillon, En préparation |
+| Neutre | `#52525B` | `#DDE0E5` | Brouillon, En préparation |
 
-Chaque badge associe une couleur, une icône et un libellé. Un changement d’état reste compréhensible en niveaux de gris ou sans perception des couleurs.
+Chaque badge associe une couleur, une icône et un libellé. Un changement d’état reste compréhensible en niveaux de gris ou sans perception des couleurs. Les badges restent plats : ils ne reçoivent ni ombre ni creux.
 
 ## 6. Contrastes vérifiés
 
-Rapports calculés selon la méthode WCAG utilisée par le RGAA 4.1.2 :
+Rapports calculés selon la méthode WCAG utilisée par le RGAA 4.1.2, sur les couleurs du socle v0.4 :
 
 | Combinaison | Rapport |
 | --- | ---: |
-| titres sur fond général | `16,55:1` |
-| texte courant sur surface | `14,89:1` |
-| texte courant sur fond général | `13,91:1` |
-| texte secondaire sur surface | `7,73:1` |
-| texte secondaire sur fond général | `7,22:1` |
-| bordure forte sur surface | `3,25:1` |
-| bordure forte sur fond général | `3,04:1` |
+| titres sur fond général | `13,64:1` |
+| titres sur surface | `14,83:1` |
+| titres sur carte | `15,52:1` |
+| texte courant sur fond général | `11,47:1` |
+| texte courant sur surface | `12,47:1` |
+| texte courant sur carte | `13,05:1` |
+| texte courant sur puce | `11,25:1` |
+| texte secondaire (`#3F3F46`) sur puce | `7,89:1` |
+| texte atténué sur fond général | `5,95:1` |
+| texte atténué sur surface | `6,47:1` |
+| texte atténué sur carte | `6,77:1` |
+| texte atténué sur puce (badge neutre) | `5,84:1` |
+| bordure forte sur fond général | `3,62:1` |
+| bordure forte sur surface | `3,93:1` |
+| bordure forte sur carte | `4,11:1` |
 | statut en attente sur son fond | `6,06:1` |
 | statut succès sur son fond | `6,09:1` |
 | statut révision sur son fond | `4,98:1` |
-| statut neutre sur son fond | `7,03:1` |
 | blanc sur `brand-ink` | `4,5:1` au minimum, par construction |
+| `brand-ink` sur `brand-soft` (exemple `#004069`) | `9,10:1` |
+| contour de focus sur fond général | `13,64:1` |
 
-Le texte atteint au minimum `4,5:1`. Les bordures porteuses d’information et l’indicateur de focus atteignent au minimum `3:1` avec les couleurs adjacentes.
+Le texte atteint au minimum `4,5:1`. Les bordures porteuses d’information et l’indicateur de focus atteignent au minimum `3:1` avec les couleurs adjacentes. L’ancienne bordure forte (`#8E8E96`) ne donnerait que `2,72:1` sur la surface soft UI : c’est la raison de son remplacement par `#73737C`.
 
 ## 7. Typographie
 
@@ -120,18 +135,83 @@ Le texte courant ne descend pas sous 14 pixels. Exceptions : les mentions d’ai
 
 ## 8. Grille, espaces et formes
 
-L’espacement repose sur une unité de 4 pixels (`4`, `8`, `12`, `16`, `24`, `32`, `48` px).
+L’espacement repose sur une unité de 4 pixels (`4`, `8`, `12`, `16`, `24`, `32`, `48` px). Les panneaux principaux sont détachés du bord de la fenêtre et entre eux par une marge de `16 px`, qui laisse apparaître le fond et rend le relief lisible.
 
-Les cartes et panneaux utilisent un rayon de `8 px`, les champs et boutons `6 px`, et les badges un rayon complet. Une bordure de `1 px` structure les surfaces ; les ombres sont réservées aux éléments superposés (volet de navigation, panneau de décision).
+Les rayons sont plus grands que sur une interface plate, car le relief s’appuie sur des formes douces :
+
+| Élément | Rayon |
+| --- | --- |
+| barre latérale, zone de contenu principale | `28 px` |
+| volet contextuel | `24 px` |
+| panneau secondaire (livrables, décision) | `22 px` |
+| colonne du Kanban | `18 px` |
+| carte de tâche, encart de confirmation | `14 px` |
+| champ, bouton, citation en creux | `12 px` |
+| bouton d’icône, élément de liste du volet | `6 px` |
+| code de livrable | `4 px` |
+| badge, avatar | complet |
+
+Les surfaces se distinguent par le relief (section 9), pas par des bordures. Les bordures sont réservées aux éléments interactifs et aux séparateurs de listes.
 
 La largeur de lecture du portail client est limitée à `1200 px`. L’espace interne occupe toute la largeur disponible afin de préserver la visibilité des colonnes du Kanban.
 
-## 9. Composants et interactions
+## 9. Relief (soft UI)
+
+### Principe
+
+La lumière vient du coin supérieur gauche. Un élément en relief porte une ombre claire en haut à gauche et une ombre sombre en bas à droite ; un élément en creux porte les mêmes ombres à l’intérieur. Le relief est **modéré** : il hiérarchise trois plans au plus et reste lisible sans lui.
+
+### Plans
+
+| Plan | Couleur | Traitement | Éléments |
+| --- | --- | --- | --- |
+| Fond | `color-bg` `#DFE2E7` | aucun | arrière-plan de la fenêtre |
+| Surface en relief | `color-surface` `#E9EBEE` | `shadow-raised-lg` | barre latérale, zone de contenu, volet, panneau des livrables et de décision |
+| Creux | `color-surface` `#E9EBEE` | `shadow-inset` | colonnes du Kanban, champs, citations, encart de confirmation |
+| Carte | `color-raised` `#EEF0F3` | `shadow-raised` | cartes de tâche posées dans une colonne |
+
+Les colonnes du Kanban sont en creux : elles se lisent comme des zones de dépôt dans lesquelles les cartes, en relief, sont posées.
+
+### Styles d’ombre
+
+| Token | Valeur CSS | Usage |
+| --- | --- | --- |
+| `shadow-raised-lg` | `-6px -6px 14px rgba(255,255,255,0.80), 8px 8px 20px rgba(110,118,132,0.30)` | grandes surfaces en relief |
+| `shadow-raised` | `-3px -3px 8px rgba(255,255,255,0.85), 4px 4px 10px rgba(110,118,132,0.26)` | cartes, boutons secondaires |
+| `shadow-inset` | `inset 3px 3px 8px rgba(110,118,132,0.28), inset -3px -3px 8px rgba(255,255,255,0.85)` | creux, survol et appui d’un bouton secondaire |
+| `shadow-primary` | `4px 4px 10px rgba(110,118,132,0.35)` | bouton principal (ombre portée simple, sans reflet clair) |
+
+### Bordures obligatoires sur les éléments interactifs
+
+Une ombre claire sur un fond gris clair n’atteint pas `3:1` : le relief ne permet pas, à lui seul, de repérer un champ ou un bouton (RGAA, critère 3.3 ; WCAG 1.4.11). D’où les règles suivantes :
+
+- les **champs** et les **boutons secondaires** ont une bordure `1 px` `color-line-strong` (`#73737C`), en plus de leur relief ou de leur creux ;
+- le **bouton principal** est plein, en `brand-ink`, avec un texte blanc ;
+- les boutons d’icône sans bordure (épingler, fermer) ont une cible de `44 px` et un intitulé accessible, et changent de fond au survol et au focus ;
+- les cartes et colonnes, qui ne sont pas des commandes, n’ont pas de bordure ; leurs commandes internes (titre en lien, menu « Changer de statut ») portent leurs propres indicateurs.
+
+En mode de couleurs forcées (`forced-colors: active`), les navigateurs suppriment les ombres : les bordures garantissent alors que les champs et boutons restent identifiables.
+
+### États
+
+- **Survol et appui** d’un bouton secondaire : le relief passe en creux (`shadow-inset`). Le bouton principal s’assombrit (`brightness(0.88)`).
+- **Élément actif** (navigation, mission courante) : le fond `brand-soft` est presque indiscernable de la surface ; l’état est donc toujours doublé par une graisse `600`, un texte ou une icône en `brand-ink`, et l’attribut `aria-current` ou `aria-pressed`.
+- **Focus** : double anneau inchangé (section 10), jamais remplacé par un effet d’ombre.
+- Les transitions d’ombre durent `150 ms` et sont désactivées avec `prefers-reduced-motion: reduce`.
+
+### Motifs proscrits propres au relief
+
+- ombres colorées ou ombres à la couleur de l’organisation ;
+- relief ou creux sur un badge de statut ou sur un bloc de texte long ;
+- plus de trois plans superposés (fond, surface, carte) ;
+- élément interactif sans bordure ni fond plein, signalé par le seul relief.
+
+## 10. Composants et interactions
 
 - La hauteur minimale des cibles interactives est de `44 px`.
-- Le bouton principal utilise `brand-ink` avec un texte blanc ; le bouton secondaire est blanc avec une bordure forte.
+- Le bouton principal utilise `brand-ink` avec un texte blanc et `shadow-primary` ; le bouton secondaire utilise la couleur de surface, une bordure forte et `shadow-raised`.
 - Une seule action principale est mise en avant par zone.
-- Les actions engageantes demandent une confirmation explicite (`Valider le livrable`, `Soumettre à validation`).
+- Les actions engageantes demandent une confirmation explicite (`Valider le livrable`, `Soumettre à validation`). L’encart de confirmation s’affiche en creux à l’emplacement de l’action.
 - Le focus clavier utilise un double anneau : contour `#18181B` de `2 px`, décalé de `2 px`, doublé d’un halo blanc de `4 px`. Il reste visible sur toutes les couleurs d’organisation.
 - Les animations fonctionnelles durent de `120` à `200 ms` et sont désactivées lorsque l’utilisateur demande la réduction des mouvements.
 - Les états chargement, vide, erreur, succès, accès refusé et données obsolètes sont prévus pour chaque écran concerné.
@@ -145,19 +225,19 @@ Les motifs suivants sont exclus, car ils alourdissent l’interface ou la renden
 - émojis utilisés comme icônes ;
 - couleur utilisée seule pour transmettre une information.
 
-## 10. Différenciation des deux espaces
+## 11. Différenciation des deux espaces
 
 ### Espace interne
 
 L’espace de l’équipe privilégie la densité et l’efficacité : barre latérale étroite, Kanban horizontal et métadonnées compactes. Les tâches, estimations et informations internes y sont visibles selon les permissions, et une mention « Interne, jamais visible du client » le rappelle.
 
-La barre latérale mesure `80 px` (logo de l’organisation, puis icône et libellé toujours visibles). L’entrée « Missions » ouvre un volet contextuel de `272 px` (favorites, récentes, création) au survol, au focus ou au clic. Le volet s’affiche par-dessus le contenu, reste ouvert tant que le pointeur ou le focus s’y trouve, se ferme avec Échap et peut être épinglé, auquel cas il décale le contenu (RGAA, critère 10.13).
+La barre latérale mesure `80 px` et prend la forme d’une pilule flottante en relief, détachée de `16 px` des bords (logo de l’organisation, puis icône et libellé toujours visibles). L’entrée « Missions » ouvre un volet contextuel de `272 px` (favorites, récentes, création) au survol, au focus ou au clic. Le volet s’affiche par-dessus le contenu, reste ouvert tant que le pointeur ou le focus s’y trouve, se ferme avec Échap et peut être épinglé, auquel cas il décale le contenu (RGAA, critère 10.13).
 
 ### Portail client
 
 Le portail client privilégie la compréhension : logo et couleur de l’ESN, avancement, prochaine échéance, interlocuteur, livrables et décisions attendues. Il ne reprend ni le Kanban interne ni ses données. Les décisions `Valider le livrable` et `Demander une révision` sont présentées sans ambiguïté, et le panneau de décision indique l’effet de la validation sur l’avancement.
 
-## 11. Accessibilité des maquettes
+## 12. Accessibilité des maquettes
 
 Les maquettes et le prototype documentent :
 
@@ -168,17 +248,22 @@ Les maquettes et le prototype documentent :
 - l’état courant des onglets, menus et éléments sélectionnés (`aria-current`, `aria-expanded`, `aria-pressed`) ;
 - une alternative textuelle à toute progression graphique ;
 - le comportement à un zoom de 200 % et aux largeurs mobiles ;
-- l’absence de gestes complexes obligatoires (le glisser-déposer du Kanban a une alternative par menu).
+- l’absence de gestes complexes obligatoires (le glisser-déposer du Kanban a une alternative par menu) ;
+- la lisibilité des éléments interactifs sans les ombres (couleurs forcées).
 
 La conformité ne pourra être déclarée qu’après contrôle des maquettes puis de l’interface implémentée. En attendant, le portail affiche la mention « Accessibilité : partiellement conforme ».
 
-## 12. Répartition des livrables
+## 13. Répartition des livrables
 
 Les wireframes, les maquettes haute fidélité et le prototype interactif du parcours principal sont réalisés dans Claude Design, sur la toile « Cockpit — Wireframes V1 » :
 
 - page **Wireframes** : les cinq écrans en basse fidélité, le composant de barre latérale et le schéma d’enchaînement des écrans ;
-- page **Maquettes HD** : les cinq écrans sur le socle neutre avec thème configurable, ainsi que deux exemples de thème de l’écran de décision (direction « Instrument » et charte d’une ESN existante).
+- page **Maquettes HD** : les cinq écrans plats en marque blanche (`HD-*-Theme`), les cinq écrans en soft UI (`HD-*-Soft`, version de référence, reliés entre eux en mode prototype), et deux explorations antérieures de l’écran de décision conservées pour retracer la démarche.
 
-## 13. Référence d’accessibilité
+Le fichier Figma « Cockpit — Maquettes HD soft UI » reprend les cinq écrans soft UI en calques modifiables, avec les variables de couleur (collections « Socle » et « Thème ESN »), les styles d’ombre et de texte, et les composants de base (icônes, bouton, badge de statut, code de livrable, avatar, champ, élément de navigation, carte de tâche) :
+[figma.com/design/x9JXBH7vZPwMg0C6tKJ98V](https://www.figma.com/design/x9JXBH7vZPwMg0C6tKJ98V).
+
+## 14. Référence d’accessibilité
 
 - [RGAA 4.1.2 — critères et tests](https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/)
+- [WCAG 2.1 — critère 1.4.11, contraste du contenu non textuel](https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html)
