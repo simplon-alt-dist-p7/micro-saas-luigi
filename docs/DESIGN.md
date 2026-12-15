@@ -151,7 +151,7 @@ Les rayons sont plus grands que sur une interface plate, car le relief s’appui
 | code de livrable | `4 px` |
 | badge, avatar | complet |
 
-Les surfaces se distinguent par le relief (section 9), pas par des bordures. Les bordures sont réservées aux éléments interactifs et aux séparateurs de listes.
+Les surfaces se distinguent par le relief (section 9), pas par des bordures. Les bordures sont réservées aux éléments interactifs, aux séparateurs de listes et au mode de contraste renforcé.
 
 La largeur de lecture du portail client est limitée à `1200 px`. L’espace interne occupe toute la largeur disponible afin de préserver la visibilité des colonnes du Kanban.
 
@@ -191,6 +191,16 @@ Une ombre claire sur un fond gris clair n’atteint pas `3:1` : le relief ne per
 - les cartes et colonnes, qui ne sont pas des commandes, n’ont pas de bordure ; leurs commandes internes (titre en lien, menu « Changer de statut ») portent leurs propres indicateurs.
 
 En mode de couleurs forcées (`forced-colors: active`), les navigateurs suppriment les ombres : les bordures garantissent alors que les champs et boutons restent identifiables.
+
+### Contraste renforcé
+
+Lorsque l’utilisateur demande un contraste renforcé (`prefers-contrast: more`), l’interface délimite aussi les plans par des bordures :
+
+- les surfaces en relief, les colonnes en creux et les cartes reçoivent une bordure `1 px` `color-line-strong` (`#73737C`, de `3,62:1` à `4,11:1` selon le fond) ;
+- les séparateurs décoratifs passent de `color-line` à `color-line-strong` ;
+- les ombres sont conservées mais ne servent plus à distinguer les plans.
+
+Ce mode ne modifie ni les couleurs de texte, déjà au-dessus de `4,5:1`, ni les couleurs de statut ou d’organisation.
 
 ### États
 
@@ -249,7 +259,7 @@ Les maquettes et le prototype documentent :
 - une alternative textuelle à toute progression graphique ;
 - le comportement à un zoom de 200 % et aux largeurs mobiles ;
 - l’absence de gestes complexes obligatoires (le glisser-déposer du Kanban a une alternative par menu) ;
-- la lisibilité des éléments interactifs sans les ombres (couleurs forcées).
+- la lisibilité des éléments interactifs sans les ombres (couleurs forcées) et le rendu en contraste renforcé.
 
 La conformité ne pourra être déclarée qu’après contrôle des maquettes puis de l’interface implémentée. En attendant, le portail affiche la mention « Accessibilité : partiellement conforme ».
 
