@@ -46078,6 +46078,1706 @@
               ]
             }
           ]
+        },
+        {
+          "type": "frame",
+          "id": "tmLgR",
+          "x": 8240,
+          "y": 3055,
+          "name": "00b · Accueil, mobile",
+          "theme": {
+            "fidelite": "hd",
+            "esn": "marine"
+          },
+          "width": 390,
+          "height": 1640,
+          "fill": "$fond-exterieur",
+          "layout": "vertical",
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "G9keWO",
+              "name": "Barre haute",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 4,
+              "padding": [
+                20,
+                20,
+                8,
+                20
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "B4zZL",
+                  "name": "Ligne",
+                  "width": "fill_container",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "zHhZ4",
+                      "name": "Logo de l’ESN",
+                      "width": 40,
+                      "height": 40,
+                      "fill": "$fond-puce",
+                      "cornerRadius": 10,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "F6MHO",
+                          "name": "Logo texte",
+                          "fill": "$texte-secondaire",
+                          "fontFamily": "$police",
+                          "fontSize": 10,
+                          "fontWeight": "600",
+                          "content": "Logo"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "aKkw8",
+                      "name": "Espace",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "type": "frame",
+                      "id": "QNmNH",
+                      "name": "Rechercher",
+                      "width": 44,
+                      "height": 44,
+                      "cornerRadius": 12,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "pIOPD",
+                          "name": "Icône",
+                          "width": 22,
+                          "height": 22,
+                          "library": "lucide",
+                          "icon": "search",
+                          "fill": "$texte-titre"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "M7TpNn",
+                  "name": "Titre",
+                  "fill": "$texte-titre",
+                  "fontFamily": "$police",
+                  "fontSize": 28,
+                  "fontWeight": "700",
+                  "content": "Bonjour Antoine"
+                },
+                {
+                  "type": "text",
+                  "id": "n9xXj7",
+                  "name": "Sous-titre",
+                  "fill": "$texte-secondaire",
+                  "fontFamily": "$police",
+                  "fontSize": 13,
+                  "fontWeight": "400",
+                  "content": "Mardi 15 décembre · 4 éléments à traiter"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "y4m9F",
+              "name": "Contenu",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "padding": [
+                8,
+                16,
+                24,
+                16
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "c3ZKE",
+                  "name": "Titre À traiter, tous modules",
+                  "width": "fill_container",
+                  "padding": [
+                    10,
+                    0,
+                    2,
+                    0
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "OiO6E",
+                      "name": "Titre section",
+                      "fill": "$texte-titre",
+                      "fontFamily": "$police",
+                      "fontSize": 17,
+                      "fontWeight": "700",
+                      "content": "À traiter, tous modules"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "IotiY",
+                      "name": "Espace",
+                      "width": "fill_container",
+                      "height": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "yBjoI",
+                      "name": "Compteur",
+                      "fill": "$texte-secondaire",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "content": "4 éléments"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Sc42q",
+                  "name": "Liste à traiter",
+                  "width": "fill_container",
+                  "effect": [
+                    {
+                      "type": "shadow",
+                      "shadowType": "outer",
+                      "color": "$ombre-claire",
+                      "offset": {
+                        "x": -6,
+                        "y": -6
+                      },
+                      "blur": 14
+                    },
+                    {
+                      "type": "shadow",
+                      "shadowType": "outer",
+                      "color": "$ombre-sombre",
+                      "offset": {
+                        "x": 8,
+                        "y": 8
+                      },
+                      "blur": 20
+                    }
+                  ],
+                  "stroke": "$trait-carte",
+                  "strokeWidth": 1,
+                  "fill": "$fond-surface",
+                  "cornerRadius": 20,
+                  "layout": "vertical",
+                  "padding": [
+                    4,
+                    16
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Z9XPA",
+                      "name": "Élément 1",
+                      "width": "fill_container",
+                      "stroke": "$trait-separateur",
+                      "strokeWidth": {
+                        "bottom": 1
+                      },
+                      "gap": 12,
+                      "padding": [
+                        14,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "pXXoC",
+                          "name": "Pastille",
+                          "width": 36,
+                          "height": 36,
+                          "fill": "$marque-teinte",
+                          "cornerRadius": 12,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "D79WxI",
+                              "name": "Icône",
+                              "width": 18,
+                              "height": 18,
+                              "library": "lucide",
+                              "icon": "rotate-ccw",
+                              "fill": "$marque-encre"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "XVyQc",
+                          "name": "Texte",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "AOFtk",
+                              "name": "Module",
+                              "fill": "$fond-puce",
+                              "cornerRadius": 4,
+                              "padding": [
+                                1,
+                                6
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "HnRq6",
+                                  "name": "Nom",
+                                  "fill": "$texte-secondaire",
+                                  "fontFamily": "$police",
+                                  "fontSize": 11,
+                                  "fontWeight": "700",
+                                  "content": "Missions"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "B0uzZo",
+                              "name": "Titre",
+                              "width": "fill_container",
+                              "fill": "$texte-titre",
+                              "fontFamily": "$police",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "content": "Reprendre LIV-03 · Charte graphique",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "pVSGd",
+                              "name": "Détail",
+                              "width": "fill_container",
+                              "fill": "$texte-secondaire",
+                              "fontFamily": "$police",
+                              "fontSize": 13,
+                              "fontWeight": "normal",
+                              "content": "Refonte de l’intranet RH · révision demandée le 10/12",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Ogxec",
+                              "name": "Statut",
+                              "padding": [
+                                2,
+                                0,
+                                0,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "id": "w0STy",
+                                  "type": "ref",
+                                  "ref": "uLJsC",
+                                  "name": "Statut À réviser",
+                                  "variant": {
+                                    "statut": "revision"
+                                  },
+                                  "descendants": {
+                                    "KqCOv": {
+                                      "content": "À réviser"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "MQiwY",
+                      "name": "Élément 2",
+                      "width": "fill_container",
+                      "stroke": "$trait-separateur",
+                      "strokeWidth": {
+                        "bottom": 1
+                      },
+                      "gap": 12,
+                      "padding": [
+                        14,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "hi44p",
+                          "name": "Pastille",
+                          "width": 36,
+                          "height": 36,
+                          "fill": "$marque-teinte",
+                          "cornerRadius": 12,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "q4SD86",
+                              "name": "Icône",
+                              "width": 18,
+                              "height": 18,
+                              "library": "lucide",
+                              "icon": "send",
+                              "fill": "$marque-encre"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "W151aj",
+                          "name": "Texte",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "NTwJx",
+                              "name": "Module",
+                              "fill": "$fond-puce",
+                              "cornerRadius": 4,
+                              "padding": [
+                                1,
+                                6
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "FiUgs",
+                                  "name": "Nom",
+                                  "fill": "$texte-secondaire",
+                                  "fontFamily": "$police",
+                                  "fontSize": 11,
+                                  "fontWeight": "700",
+                                  "content": "Missions"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "hQZUj",
+                              "name": "Titre",
+                              "width": "fill_container",
+                              "fill": "$texte-titre",
+                              "fontFamily": "$police",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "content": "Soumettre LIV-04 · Maquettes haute fidélité",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "CTXL2",
+                              "name": "Détail",
+                              "width": "fill_container",
+                              "fill": "$texte-secondaire",
+                              "fontFamily": "$police",
+                              "fontSize": 13,
+                              "fontWeight": "normal",
+                              "content": "Refonte de l’intranet RH · prêt depuis le 14/12",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Vt6J1",
+                              "name": "Statut",
+                              "padding": [
+                                2,
+                                0,
+                                0,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "id": "IXBI0",
+                                  "type": "ref",
+                                  "ref": "uLJsC",
+                                  "name": "Statut Brouillon",
+                                  "variant": {
+                                    "statut": "neutre"
+                                  },
+                                  "descendants": {
+                                    "cjes0": {
+                                      "content": "Brouillon"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "E647J",
+                      "name": "Élément 3",
+                      "width": "fill_container",
+                      "stroke": "$trait-separateur",
+                      "strokeWidth": {
+                        "bottom": 1
+                      },
+                      "gap": 12,
+                      "padding": [
+                        14,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Ko4gL",
+                          "name": "Pastille",
+                          "width": 36,
+                          "height": 36,
+                          "fill": "$marque-teinte",
+                          "cornerRadius": 12,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "wdVK5",
+                              "name": "Icône",
+                              "width": 18,
+                              "height": 18,
+                              "library": "lucide",
+                              "icon": "clock-3",
+                              "fill": "$marque-encre"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ZNNvd",
+                          "name": "Texte",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "P27g0Z",
+                              "name": "Module",
+                              "fill": "$fond-puce",
+                              "cornerRadius": 4,
+                              "padding": [
+                                1,
+                                6
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "s0o0JS",
+                                  "name": "Nom",
+                                  "fill": "$texte-secondaire",
+                                  "fontFamily": "$police",
+                                  "fontSize": 11,
+                                  "fontWeight": "700",
+                                  "content": "Missions"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "a46kFM",
+                              "name": "Titre",
+                              "width": "fill_container",
+                              "fill": "$texte-titre",
+                              "fontFamily": "$police",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "content": "Relancer Maison Delpierre",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "DeGX7",
+                              "name": "Détail",
+                              "width": "fill_container",
+                              "fill": "$texte-secondaire",
+                              "fontFamily": "$police",
+                              "fontSize": 13,
+                              "fontWeight": "normal",
+                              "content": "Site e-commerce B2B · LIV-02 en attente depuis 3 jours",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "JeQoj",
+                              "name": "Statut",
+                              "padding": [
+                                2,
+                                0,
+                                0,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "id": "Ef94m",
+                                  "type": "ref",
+                                  "ref": "uLJsC",
+                                  "name": "Statut À valider",
+                                  "variant": {
+                                    "statut": "attente"
+                                  },
+                                  "descendants": {
+                                    "RmytQ": {
+                                      "content": "À valider"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "d8oMZI",
+                      "name": "Élément 4",
+                      "width": "fill_container",
+                      "gap": 12,
+                      "padding": [
+                        14,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "jGvlt",
+                          "name": "Pastille",
+                          "width": 36,
+                          "height": 36,
+                          "fill": "$marque-teinte",
+                          "cornerRadius": 12,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "ynHyL",
+                              "name": "Icône",
+                              "width": 18,
+                              "height": 18,
+                              "library": "lucide",
+                              "icon": "calendar",
+                              "fill": "$marque-encre"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "hUZ6M",
+                          "name": "Texte",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "XmUoB",
+                              "name": "Module",
+                              "fill": "$fond-puce",
+                              "cornerRadius": 4,
+                              "padding": [
+                                1,
+                                6
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "zyPYs",
+                                  "name": "Nom",
+                                  "fill": "$texte-secondaire",
+                                  "fontFamily": "$police",
+                                  "fontSize": 11,
+                                  "fontWeight": "700",
+                                  "content": "Missions"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "NsCN3",
+                              "name": "Titre",
+                              "width": "fill_container",
+                              "fill": "$texte-titre",
+                              "fontFamily": "$police",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "content": "Livrer LIV-05 · Recette",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "bNKDa",
+                              "name": "Détail",
+                              "width": "fill_container",
+                              "fill": "$texte-secondaire",
+                              "fontFamily": "$police",
+                              "fontSize": 13,
+                              "fontWeight": "normal",
+                              "content": "Application de prise de rendez-vous · échéance 22/12",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "fwV61",
+                              "name": "Statut",
+                              "padding": [
+                                2,
+                                0,
+                                0,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "id": "DmDIv",
+                                  "type": "ref",
+                                  "ref": "uLJsC",
+                                  "name": "Statut Échéance proche",
+                                  "variant": {
+                                    "statut": "neutre"
+                                  },
+                                  "descendants": {
+                                    "cjes0": {
+                                      "content": "Échéance proche"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "BIoH1",
+                  "name": "Titre Vos modules",
+                  "width": "fill_container",
+                  "padding": [
+                    10,
+                    0,
+                    2,
+                    0
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "S8ijY",
+                      "name": "Titre section",
+                      "fill": "$texte-titre",
+                      "fontFamily": "$police",
+                      "fontSize": 17,
+                      "fontWeight": "700",
+                      "content": "Vos modules"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "znaFQ",
+                  "name": "Module Missions",
+                  "width": "fill_container",
+                  "effect": [
+                    {
+                      "type": "shadow",
+                      "shadowType": "outer",
+                      "color": "$ombre-claire",
+                      "offset": {
+                        "x": -6,
+                        "y": -6
+                      },
+                      "blur": 14
+                    },
+                    {
+                      "type": "shadow",
+                      "shadowType": "outer",
+                      "color": "$ombre-sombre",
+                      "offset": {
+                        "x": 8,
+                        "y": 8
+                      },
+                      "blur": 20
+                    }
+                  ],
+                  "stroke": "$trait-carte",
+                  "strokeWidth": 1,
+                  "fill": "$fond-surface",
+                  "cornerRadius": 20,
+                  "layout": "vertical",
+                  "gap": 14,
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "EQPxz",
+                      "name": "En-tête",
+                      "width": "fill_container",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "VqXoo",
+                          "name": "Pastille",
+                          "width": 40,
+                          "height": 40,
+                          "fill": "$marque-teinte",
+                          "cornerRadius": 12,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "T48kEn",
+                              "name": "Icône",
+                              "width": 20,
+                              "height": 20,
+                              "library": "lucide",
+                              "icon": "layout-grid",
+                              "fill": "$marque-encre"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "b8EEw",
+                          "name": "Nom",
+                          "fill": "$texte-titre",
+                          "fontFamily": "$police",
+                          "fontSize": 17,
+                          "fontWeight": "700",
+                          "content": "Missions"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "XSZAG",
+                          "name": "Espace",
+                          "width": "fill_container",
+                          "height": 1
+                        },
+                        {
+                          "type": "text",
+                          "id": "SoA43",
+                          "name": "Lien",
+                          "fill": "$marque-encre",
+                          "fontFamily": "$police",
+                          "fontSize": 14,
+                          "fontWeight": "600",
+                          "content": "Ouvrir ›"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "rOrxl",
+                      "name": "Chiffres",
+                      "width": "fill_container",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Z9IIpl",
+                          "name": "missions actives",
+                          "width": "fill_container",
+                          "effect": [
+                            {
+                              "type": "shadow",
+                              "shadowType": "outer",
+                              "color": "$ombre-claire",
+                              "offset": {
+                                "x": -3,
+                                "y": -3
+                              },
+                              "blur": 8
+                            },
+                            {
+                              "type": "shadow",
+                              "shadowType": "outer",
+                              "color": "$ombre-sombre-legere",
+                              "offset": {
+                                "x": 4,
+                                "y": 4
+                              },
+                              "blur": 10
+                            }
+                          ],
+                          "fill": "$fond-carte",
+                          "cornerRadius": 14,
+                          "layout": "vertical",
+                          "gap": 2,
+                          "padding": 12,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "guP6N",
+                              "name": "Valeur",
+                              "fill": "$texte-titre",
+                              "fontFamily": "$police",
+                              "fontSize": 22,
+                              "fontWeight": "700",
+                              "content": "3"
+                            },
+                            {
+                              "type": "text",
+                              "id": "DFCsS",
+                              "name": "Libellé",
+                              "width": "fill_container",
+                              "fill": "$texte-secondaire",
+                              "fontFamily": "$police",
+                              "fontSize": 12,
+                              "fontWeight": "500",
+                              "content": "missions actives",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ZS5Te",
+                          "name": "en attente client",
+                          "width": "fill_container",
+                          "effect": [
+                            {
+                              "type": "shadow",
+                              "shadowType": "outer",
+                              "color": "$ombre-claire",
+                              "offset": {
+                                "x": -3,
+                                "y": -3
+                              },
+                              "blur": 8
+                            },
+                            {
+                              "type": "shadow",
+                              "shadowType": "outer",
+                              "color": "$ombre-sombre-legere",
+                              "offset": {
+                                "x": 4,
+                                "y": 4
+                              },
+                              "blur": 10
+                            }
+                          ],
+                          "fill": "$fond-carte",
+                          "cornerRadius": 14,
+                          "layout": "vertical",
+                          "gap": 2,
+                          "padding": 12,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "MtSgG",
+                              "name": "Valeur",
+                              "fill": "$texte-titre",
+                              "fontFamily": "$police",
+                              "fontSize": 22,
+                              "fontWeight": "700",
+                              "content": "1"
+                            },
+                            {
+                              "type": "text",
+                              "id": "NpLOp",
+                              "name": "Libellé",
+                              "width": "fill_container",
+                              "fill": "$texte-secondaire",
+                              "fontFamily": "$police",
+                              "fontSize": 12,
+                              "fontWeight": "500",
+                              "content": "en attente client",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "JzB4g",
+                          "name": "avancement moyen",
+                          "width": "fill_container",
+                          "effect": [
+                            {
+                              "type": "shadow",
+                              "shadowType": "outer",
+                              "color": "$ombre-claire",
+                              "offset": {
+                                "x": -3,
+                                "y": -3
+                              },
+                              "blur": 8
+                            },
+                            {
+                              "type": "shadow",
+                              "shadowType": "outer",
+                              "color": "$ombre-sombre-legere",
+                              "offset": {
+                                "x": 4,
+                                "y": 4
+                              },
+                              "blur": 10
+                            }
+                          ],
+                          "fill": "$fond-carte",
+                          "cornerRadius": 14,
+                          "layout": "vertical",
+                          "gap": 2,
+                          "padding": 12,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ytIul",
+                              "name": "Valeur",
+                              "fill": "$texte-titre",
+                              "fontFamily": "$police",
+                              "fontSize": 22,
+                              "fontWeight": "700",
+                              "content": "49 %"
+                            },
+                            {
+                              "type": "text",
+                              "id": "OKnNK",
+                              "name": "Libellé",
+                              "width": "fill_container",
+                              "fill": "$texte-secondaire",
+                              "fontFamily": "$police",
+                              "fontSize": 12,
+                              "fontWeight": "500",
+                              "content": "avancement moyen",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "n2D1v",
+                  "name": "Autres modules",
+                  "width": "fill_container",
+                  "stroke": "$trait-interactif",
+                  "strokeWidth": 1,
+                  "strokeDash": [
+                    6,
+                    4
+                  ],
+                  "cornerRadius": 20,
+                  "gap": 12,
+                  "padding": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "CCbOA",
+                      "name": "Icône",
+                      "width": 20,
+                      "height": 20,
+                      "library": "lucide",
+                      "icon": "ellipsis",
+                      "fill": "$texte-secondaire"
+                    },
+                    {
+                      "type": "text",
+                      "id": "UDytr",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "$texte-secondaire",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "content": "D’autres modules s’ajouteront ici dès qu’ils seront activés par votre administrateur (menu Plus).",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "m7iwB",
+                  "name": "Titre Échéances des 7 prochains jours",
+                  "width": "fill_container",
+                  "padding": [
+                    10,
+                    0,
+                    2,
+                    0
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "YkCP2",
+                      "name": "Titre section",
+                      "fill": "$texte-titre",
+                      "fontFamily": "$police",
+                      "fontSize": 17,
+                      "fontWeight": "700",
+                      "content": "Échéances des 7 prochains jours"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "AikdI",
+                  "name": "Échéances",
+                  "width": "fill_container",
+                  "effect": [
+                    {
+                      "type": "shadow",
+                      "shadowType": "outer",
+                      "color": "$ombre-claire",
+                      "offset": {
+                        "x": -6,
+                        "y": -6
+                      },
+                      "blur": 14
+                    },
+                    {
+                      "type": "shadow",
+                      "shadowType": "outer",
+                      "color": "$ombre-sombre",
+                      "offset": {
+                        "x": 8,
+                        "y": 8
+                      },
+                      "blur": 20
+                    }
+                  ],
+                  "stroke": "$trait-carte",
+                  "strokeWidth": 1,
+                  "fill": "$fond-surface",
+                  "cornerRadius": 20,
+                  "layout": "vertical",
+                  "padding": [
+                    4,
+                    16
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "URi0y",
+                      "name": "Échéance 16/12",
+                      "width": "fill_container",
+                      "stroke": "$trait-separateur",
+                      "strokeWidth": {
+                        "bottom": 1
+                      },
+                      "gap": 16,
+                      "padding": [
+                        12,
+                        0
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "i1LpXZ",
+                          "name": "Date",
+                          "width": 56,
+                          "height": 44,
+                          "fill": "$marque-teinte",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "kCqGM",
+                              "name": "Jour",
+                              "fill": "$marque-encre",
+                              "fontFamily": "$police",
+                              "fontSize": 13,
+                              "fontWeight": "700",
+                              "content": "16/12"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "iMUsv",
+                          "name": "Texte",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "XEqA8",
+                              "name": "Tâche",
+                              "width": "fill_container",
+                              "fill": "$texte-titre",
+                              "fontFamily": "$police",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "content": "Corriger le contraste du menu mobile",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "NZmRN",
+                              "name": "Détail",
+                              "fill": "$texte-secondaire",
+                              "fontFamily": "$police",
+                              "fontSize": 13,
+                              "fontWeight": "400",
+                              "content": "Refonte de l’intranet RH · Lucie S."
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "YQGZ1",
+                      "name": "Échéance 17/12",
+                      "width": "fill_container",
+                      "stroke": "$trait-separateur",
+                      "strokeWidth": {
+                        "bottom": 1
+                      },
+                      "gap": 16,
+                      "padding": [
+                        12,
+                        0
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "MpMax",
+                          "name": "Date",
+                          "width": 56,
+                          "height": 44,
+                          "fill": "$marque-teinte",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "vMW5d",
+                              "name": "Jour",
+                              "fill": "$marque-encre",
+                              "fontFamily": "$police",
+                              "fontSize": 13,
+                              "fontWeight": "700",
+                              "content": "17/12"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "JpPBs",
+                          "name": "Texte",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "IRUJe",
+                              "name": "Tâche",
+                              "width": "fill_container",
+                              "fill": "$texte-titre",
+                              "fontFamily": "$police",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "content": "Intégrer la page Procédures",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "DPMXJ",
+                              "name": "Détail",
+                              "fill": "$texte-secondaire",
+                              "fontFamily": "$police",
+                              "fontSize": 13,
+                              "fontWeight": "400",
+                              "content": "Refonte de l’intranet RH · Karim D."
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ckX6b",
+                      "name": "Échéance 18/12",
+                      "width": "fill_container",
+                      "gap": 16,
+                      "padding": [
+                        12,
+                        0
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Itzyy",
+                          "name": "Date",
+                          "width": 56,
+                          "height": 44,
+                          "fill": "$marque-teinte",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "RJeuT",
+                              "name": "Jour",
+                              "fill": "$marque-encre",
+                              "fontFamily": "$police",
+                              "fontSize": 13,
+                              "fontWeight": "700",
+                              "content": "18/12"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "hWuP0",
+                          "name": "Texte",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "NGfNf",
+                              "name": "Tâche",
+                              "width": "fill_container",
+                              "fill": "$texte-titre",
+                              "fontFamily": "$police",
+                              "fontSize": 15,
+                              "fontWeight": "600",
+                              "content": "Script de migration des comptes",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "winOv",
+                              "name": "Détail",
+                              "fill": "$texte-secondaire",
+                              "fontFamily": "$police",
+                              "fontSize": 13,
+                              "fontWeight": "400",
+                              "content": "Refonte de l’intranet RH · Karim D."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "NE9ov",
+                  "name": "Titre Activité récente",
+                  "width": "fill_container",
+                  "padding": [
+                    10,
+                    0,
+                    2,
+                    0
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "KINa5",
+                      "name": "Titre section",
+                      "fill": "$texte-titre",
+                      "fontFamily": "$police",
+                      "fontSize": 17,
+                      "fontWeight": "700",
+                      "content": "Activité récente"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "QDOqR",
+                  "name": "Activité",
+                  "width": "fill_container",
+                  "effect": [
+                    {
+                      "type": "shadow",
+                      "shadowType": "outer",
+                      "color": "$ombre-claire",
+                      "offset": {
+                        "x": -6,
+                        "y": -6
+                      },
+                      "blur": 14
+                    },
+                    {
+                      "type": "shadow",
+                      "shadowType": "outer",
+                      "color": "$ombre-sombre",
+                      "offset": {
+                        "x": 8,
+                        "y": 8
+                      },
+                      "blur": 20
+                    }
+                  ],
+                  "stroke": "$trait-carte",
+                  "strokeWidth": 1,
+                  "fill": "$fond-surface",
+                  "cornerRadius": 20,
+                  "layout": "vertical",
+                  "padding": [
+                    4,
+                    16
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Pf4K3",
+                      "name": "Entrée",
+                      "width": "fill_container",
+                      "stroke": "$trait-separateur",
+                      "strokeWidth": {
+                        "bottom": 1
+                      },
+                      "gap": 10,
+                      "padding": [
+                        12,
+                        0
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "FrqIa",
+                          "type": "ref",
+                          "ref": "uLJsC",
+                          "name": "Statut Validé",
+                          "variant": {
+                            "statut": "valide"
+                          },
+                          "descendants": {
+                            "RpLxY": {
+                              "content": "Validé"
+                            }
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "hJXk5",
+                          "name": "Texte",
+                          "width": "fill_container",
+                          "fill": "$texte-courant",
+                          "fontFamily": "$police",
+                          "fontSize": 13,
+                          "fontWeight": "500",
+                          "content": "LIV-02 · par Claire Vasseur",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "dQ7rY",
+                          "name": "Date",
+                          "fill": "$texte-secondaire",
+                          "fontFamily": "$police",
+                          "fontSize": 12,
+                          "fontWeight": "500",
+                          "content": "06/12"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "gHinI",
+                      "name": "Entrée",
+                      "width": "fill_container",
+                      "gap": 10,
+                      "padding": [
+                        12,
+                        0
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "WBVz6",
+                          "type": "ref",
+                          "ref": "uLJsC",
+                          "name": "Statut Révision",
+                          "variant": {
+                            "statut": "revision"
+                          },
+                          "descendants": {
+                            "KqCOv": {
+                              "content": "Révision"
+                            }
+                          }
+                        },
+                        {
+                          "type": "text",
+                          "id": "HW86o",
+                          "name": "Texte",
+                          "width": "fill_container",
+                          "fill": "$texte-courant",
+                          "fontFamily": "$police",
+                          "fontSize": 13,
+                          "fontWeight": "500",
+                          "content": "LIV-03 · par Claire Vasseur",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "WtgNQ",
+                          "name": "Date",
+                          "fill": "$texte-secondaire",
+                          "fontFamily": "$police",
+                          "fontSize": 12,
+                          "fontWeight": "500",
+                          "content": "10/12"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "OJsY3",
+              "name": "Barre d’onglets",
+              "width": "fill_container",
+              "height": 84,
+              "stroke": "$trait-separateur",
+              "strokeWidth": {
+                "top": 1
+              },
+              "fill": "$fond-surface",
+              "padding": [
+                8,
+                8,
+                24,
+                8
+              ],
+              "justifyContent": "space_around",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "G4sEz",
+                  "name": "Onglet Accueil",
+                  "width": 72,
+                  "fill": "$marque-teinte",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 4,
+                  "padding": [
+                    6,
+                    0
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "hgoFG",
+                      "name": "Icône",
+                      "width": 22,
+                      "height": 22,
+                      "library": "lucide",
+                      "icon": "house",
+                      "fill": "$marque-encre"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ZGpSt",
+                      "name": "Libellé",
+                      "fill": "$marque-encre",
+                      "fontFamily": "$police",
+                      "fontSize": 11,
+                      "fontWeight": "700",
+                      "content": "Accueil"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Ffkjq",
+                  "name": "Onglet Missions",
+                  "width": 72,
+                  "fill": "$marque-teinte",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 4,
+                  "padding": [
+                    6,
+                    0
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "i66MN7",
+                      "name": "Icône",
+                      "width": 22,
+                      "height": 22,
+                      "library": "lucide",
+                      "icon": "layout-grid",
+                      "fill": "$texte-courant"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ZeezF",
+                      "name": "Libellé",
+                      "fill": "$texte-courant",
+                      "fontFamily": "$police",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "content": "Missions"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "wcAUh",
+                  "name": "Onglet Clients",
+                  "width": 72,
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 4,
+                  "padding": [
+                    6,
+                    0
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "W4F5w",
+                      "name": "Icône",
+                      "width": 22,
+                      "height": 22,
+                      "library": "lucide",
+                      "icon": "building-2",
+                      "fill": "$texte-courant"
+                    },
+                    {
+                      "type": "text",
+                      "id": "obwlo",
+                      "name": "Libellé",
+                      "fill": "$texte-courant",
+                      "fontFamily": "$police",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "content": "Clients"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "iKB3G",
+                  "name": "Onglet Équipe",
+                  "width": 72,
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 4,
+                  "padding": [
+                    6,
+                    0
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "FWsla",
+                      "name": "Icône",
+                      "width": 22,
+                      "height": 22,
+                      "library": "lucide",
+                      "icon": "users",
+                      "fill": "$texte-courant"
+                    },
+                    {
+                      "type": "text",
+                      "id": "JOoV3",
+                      "name": "Libellé",
+                      "fill": "$texte-courant",
+                      "fontFamily": "$police",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "content": "Équipe"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "OvoUb",
+                  "name": "Onglet Plus",
+                  "width": 72,
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 4,
+                  "padding": [
+                    6,
+                    0
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "M0Lv5e",
+                      "name": "Icône",
+                      "width": 22,
+                      "height": 22,
+                      "library": "lucide",
+                      "icon": "ellipsis",
+                      "fill": "$texte-courant"
+                    },
+                    {
+                      "type": "text",
+                      "id": "b7s24d",
+                      "name": "Libellé",
+                      "fill": "$texte-courant",
+                      "fontFamily": "$police",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "content": "Plus"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     },

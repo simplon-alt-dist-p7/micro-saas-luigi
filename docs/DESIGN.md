@@ -273,7 +273,7 @@ La source de référence des maquettes est le fichier pen.dev `docs/maquettes/co
 
 - **Design system** : couleurs, contrastes, thèmes, typographie, relief, rayons, espacements, règles d’usage ;
 - **Composants** : bouton, badge de statut, code livrable, avatar, champ, élément de navigation, carte de tâche, barre latérale, en-tête et pied de page du portail ;
-- **Maquettes HD** : connexion, accueil transverse, écrans 01 à 07 (ordinateur et mobile), états (erreurs, confirmation, validé, menu « Plus » ouvert), démonstration des thèmes Forêt et Violet ;
+- **Maquettes HD** : connexion, accueil transverse et écrans 01 à 07 (ordinateur et mobile), états (erreurs, confirmation, validé, menu « Plus » ouvert), démonstration des thèmes Forêt et Violet ;
 - **Accessibilité (RGAA)** : écrans annotés (ordre de tabulation, structure, noms accessibles, erreurs) ;
 - **Wireframes** : les cinq écrans du parcours principal avec le thème `fidelite: wireframe` ;
 - **Parcours** : schéma d’enchaînement des écrans ;
