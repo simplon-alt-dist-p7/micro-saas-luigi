@@ -142,6 +142,17 @@
                 <mxCell id="legend" value="Lecture : relation · cardinalité source → cardinalité cible. Les entités grisées sont des références visuelles à une entité déjà décrite dans le panneau A." style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=10;fillColor=#fffbe6;strokeColor=#d6b656;fontSize=12;fontColor=#334155;" parent="1" vertex="1">
                     <mxGeometry x="40" y="1160" width="1920" height="50" as="geometry"/>
                 </mxCell>
+                <mxCell id="org_module" value="&lt;div style=&quot;font-size:14px;line-height:1.3&quot;&gt;&lt;div style=&quot;font-size:16px;font-weight:700;margin-bottom:6px&quot;&gt;ORGANIZATION_MODULE&lt;/div&gt;&lt;u style=&quot;text-decoration-style:dashed&quot;&gt;module_key&lt;/u&gt;&lt;br&gt;is_enabled&lt;br&gt;updated_at&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;fontColor=#172033;" parent="1" vertex="1">
+                    <mxGeometry x="360" y="950" width="240" height="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_org_module" value="&lt;div style=&quot;font-size:11px;font-weight:700;text-align:center&quot;&gt;ACTIVATES&lt;br&gt;0,N → (1,1)&lt;/div&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;startArrow=none;endArrow=none;strokeColor=#64748b;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontColor=#334155;exitX=0;exitY=0.9;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="org" target="org_module" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="45" y="372"/>
+                            <mxPoint x="45" y="1015"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
             </root>
         </mxGraphModel>
     </diagram>

@@ -29,6 +29,14 @@ create table organizations (
     check ((logo_type is null) = (logo_data is null))
 );
 
+create table organization_modules (
+  organization_id bigint not null references organizations (organization_id),
+  module_key text not null check (module_key in ('missions')),
+  is_enabled boolean not null default true,
+  updated_at timestamptz not null default now(),
+  primary key (organization_id, module_key)
+);
+
 create table users (
   user_id bigint generated always as identity primary key,
   email text not null check (char_length(email) between 3 and 320),
@@ -375,6 +383,13 @@ $$;
 alter table organizations enable row level security;
 alter table organizations force row level security;
 create policy organizations_tenant_policy on organizations
+  for all
+  using (organization_id = app_private.current_organization_id())
+  with check (organization_id = app_private.current_organization_id());
+
+alter table organization_modules enable row level security;
+alter table organization_modules force row level security;
+create policy organization_modules_tenant_policy on organization_modules
   for all
   using (organization_id = app_private.current_organization_id())
   with check (organization_id = app_private.current_organization_id());

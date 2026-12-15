@@ -2,8 +2,8 @@
 
 | Information | Valeur |
 | --- | --- |
-| Version | 0.2 |
-| Date | 14 décembre 2026 |
+| Version | 0.3 |
+| Date | 15 décembre 2026 |
 | Statut | Hypothèse produit à valider |
 | Phase | Conception — Phase 1 |
 
@@ -12,6 +12,8 @@
 Cockpit a vocation à devenir un espace de travail souverain pour les petites ESN et agences numériques françaises de 5 à 30 personnes. Le produit vise à centraliser progressivement le pilotage des missions clients afin de réduire la fragmentation et la dépendance à plusieurs solutions SaaS.
 
 La V1 reste volontairement limitée à un cockpit de suivi et de validation des livrables. L’équipe pilote les tâches et les livrables dans un Kanban interne. Le client accède à un portail authentifié présentant uniquement l’avancement utile, les échéances, les blocages et les livrables soumis. Il peut valider un livrable ou demander une révision avec un motif obligatoire.
+
+Cockpit est conçu comme un espace de travail **modulaire**. La V1 livre la coquille commune à tous les modules (accueil transverse, navigation, recherche « Aller à… », paramètres de l’organisation) et un premier module, **Missions**. D’autres modules, par exemple un espace documentaire, pourront s’y ajouter sans refonte de la navigation ni du modèle de données.
 
 Cette première fonctionnalité fournit une source de vérité commune entre l’équipe et son client sans exposer les détails internes du projet. La solution doit être utilisable dans le cloud et déployable sur l’infrastructure de l’ESN, sans dépendance obligatoire envers un service cloud propriétaire.
 
@@ -99,6 +101,8 @@ La fonctionnalité principale est le **suivi et la validation des livrables d’
 - historique des changements de statut ;
 - actualisation en temps réel des statuts utiles ;
 - personnalisation de l’apparence par l’administrateur : logo, couleur principale, couleur d’accent et style de navigation, appliqués à l’espace interne et au portail client ;
+- coquille multi-modules : accueil transverse (« À traiter » tous modules confondus), navigation commune limitée à cinq accès fixes et un menu « Plus », palette « Aller à… » au clavier ;
+- activation et désactivation des modules par l’administrateur de l’organisation, le module Missions étant activé par défaut ;
 - packaging compatible avec un déploiement cloud ou on-premise.
 
 ## 7. Règles métier principales
@@ -115,6 +119,8 @@ La fonctionnalité principale est le **suivi et la validation des livrables d’
 - Chaque changement de statut conserve son auteur, sa date et son état précédent.
 - Seul un administrateur peut modifier l’apparence de son organisation ; le logo est limité aux formats PNG et WebP et à 256 Kio.
 - La personnalisation ne peut pas dégrader l’accessibilité : la couleur principale est assombrie automatiquement à l’affichage jusqu’à un contraste de 4,5:1, et les couleurs des statuts ne sont pas personnalisables.
+- Seul un administrateur peut activer ou désactiver un module. La désactivation masque l’accès au module pour l’équipe et pour les clients, sans supprimer de données ; chaque changement est inscrit au journal d’audit.
+- L’API refuse toute requête vers un module désactivé pour l’organisation.
 
 ## 8. Métriques de succès
 
@@ -135,7 +141,7 @@ La V1 ne couvre pas :
 - le CRM commercial et la prospection ;
 - le suivi du temps, les budgets, la capacité et la rentabilité ;
 - le chat, la visioconférence et l’hébergement des emails ;
-- l’édition collaborative riche de documents ;
+- les autres modules, dont l’espace documentaire et l’édition collaborative riche de documents : la V1 prépare leur intégration (coquille, registre, activation) mais ne les livre pas ;
 - les vues Gantt, calendrier et portefeuille avancé ;
 - les champs personnalisés avancés ;
 - la personnalisation avancée de l’apparence : polices, feuilles de style, domaine personnalisé et courriels aux couleurs de l’ESN ;
@@ -174,6 +180,7 @@ Ces éléments pourront être réévalués après validation de la fonctionnalit
 La V1 est considérée comme fonctionnellement démontrable lorsqu’un chef de projet peut :
 
 - créer une mission et ses livrables ;
+- désactiver puis réactiver le module Missions sans perte de données, l’accès étant refusé pendant la désactivation ;
 - organiser les tâches internes sans les exposer au client ;
 - soumettre un livrable à validation ;
 - permettre au bon client de consulter uniquement sa mission ;

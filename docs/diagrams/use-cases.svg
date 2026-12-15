@@ -99,8 +99,14 @@
   <text x="460" y="934" class="usecase-text">Personnaliser l’apparence</text>
   <text x="460" y="956" class="usecase-text">de l’organisation</text>
 
+  <ellipse cx="480" cy="210" rx="150" ry="38" class="usecase"/>
+  <text x="480" y="196" class="issue">#49</text>
+  <text x="480" y="216" class="usecase-text">Activer ou désactiver</text>
+  <text x="480" y="236" class="usecase-text">un module</text>
+
   <!-- Associations acteurs / cas -->
-  <path d="M187 287 L625 220" class="link"/>
+  <path d="M187 300 L645 232" class="link"/>
+  <path d="M187 280 L330 212" class="link"/>
   <path d="M187 320 L335 330" class="link"/>
   <path d="M187 340 L318 912" class="link"/>
 

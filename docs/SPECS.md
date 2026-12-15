@@ -2,8 +2,8 @@
 
 | Information | Valeur |
 | --- | --- |
-| Version | 0.2 |
-| Date | 14 décembre 2026 |
+| Version | 0.3 |
+| Date | 15 décembre 2026 |
 | Statut | Spécifications de la V1 |
 | Epic | #41 — Spécifications & architecture |
 
@@ -197,6 +197,39 @@ Fonctionnalité: Personnalisation de l’apparence d’une organisation
     Et le thème existant reste inchangé
 ```
 
+### US7 — Activer ou désactiver un module (#49)
+
+> En tant qu’administrateur, je veux choisir les modules disponibles pour mon organisation, afin de ne proposer à mon équipe et à mes clients que les fonctionnalités que nous utilisons.
+
+```gherkin
+# language: fr
+Fonctionnalité: Activation des modules d’une organisation
+
+  Scénario: Désactiver un module sans perdre ses données
+    Étant donné un administrateur authentifié
+    Et le module Missions activé avec des missions existantes
+    Quand il désactive le module Missions et confirme
+    Alors l’accès au module disparaît de la navigation de l’équipe et du portail client
+    Et les missions existantes sont conservées
+    Et le changement est ajouté au journal d’audit
+
+  Scénario: Réactiver un module
+    Étant donné le module Missions désactivé
+    Quand l’administrateur le réactive
+    Alors les missions existantes sont de nouveau accessibles selon les droits habituels
+
+  Scénario: Refuser l’accès à un module désactivé
+    Étant donné le module Missions désactivé
+    Quand un utilisateur de l’organisation appelle l’API du module Missions
+    Alors la requête est refusée
+    Et aucune donnée du module n’est renvoyée
+
+  Scénario: Refuser l’activation à un rôle non administrateur
+    Étant donné un chef de projet authentifié
+    Quand il tente de modifier l’activation d’un module
+    Alors la modification est refusée
+```
+
 ## 5. Règles transverses
 
 ```gherkin
@@ -237,3 +270,4 @@ Fonctionnalité: Traçabilité des décisions
 | #11 | Valider un livrable en attente | Statut incompatible | Valider un livrable |
 | #32 | Demander une révision avec un motif | Motif absent | Demander une révision motivée |
 | #47 | Appliquer le logo et la couleur principale | Logo non conforme ou rôle non administrateur | Personnaliser l’apparence de l’organisation |
+| #49 | Désactiver un module sans perdre ses données | Rôle non administrateur ou module désactivé | Activer ou désactiver un module |

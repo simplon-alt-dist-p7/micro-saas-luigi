@@ -37,6 +37,19 @@ Représente une ESN ou une agence utilisant une installation de Cockpit.
 
 Contrainte de table : `organizations_logo_pair_check` impose que `logo_type` et `logo_data` soient tous deux renseignés ou tous deux absents. Seul un administrateur de l’organisation peut modifier ces champs (contrôle effectué par l’API) ; chaque modification produit un événement d’audit.
 
+## organization_modules
+
+Indique quels modules fonctionnels sont activés pour une organisation. Le catalogue des modules (nom, icône, routes, permissions) est défini dans le code ; la base ne conserve que l’état d’activation.
+
+| Champ | Type | Null | Clé ou référence | Définition et règle | Exemple |
+| --- | --- | --- | --- | --- | --- |
+| organization_id | bigint | non | PK, FK → organizations | Organisation concernée. | 42 |
+| module_key | text | non | PK, CHECK | Clé du module parmi les modules disponibles. Valeur autorisée en V1 : `missions`. Chaque nouveau module étend la contrainte par une migration. | missions |
+| is_enabled | boolean | non | — | Indique si le module est accessible à l’équipe et aux clients de l’organisation. Valeur initiale : `true`. Désactiver un module masque son accès sans supprimer ses données. | true |
+| updated_at | timestamptz | non | — | Date et heure du dernier changement d’état. | 2026-09-01T10:12:00Z |
+
+Seul un administrateur de l’organisation peut modifier `is_enabled` (contrôle effectué par l’API) ; chaque changement produit un événement d’audit. L’API refuse toute requête vers un module désactivé.
+
 ## users
 
 Représente l’identité globale d’une personne pouvant accéder à Cockpit.
