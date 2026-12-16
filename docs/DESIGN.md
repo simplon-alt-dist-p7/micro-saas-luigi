@@ -289,6 +289,8 @@ Les pages Maquettes HD, Wireframes et Accessibilité regroupent les écrans par 
 | Client invité | 04 portail, 05 à 05d décision sur un livrable, thèmes Forêt et Violet |
 | Administrateur | 06 apparence, 07 modules ; écrans prévus sur ordinateur uniquement |
 
+Les écrans sont exportés en PNG (échelle 1) dans [maquettes/exports/](maquettes/exports/README.md), dans le même classement ; le PDF destiné au dossier se régénère depuis pen.dev et n’est pas versionné.
+
 Les axes de thème `esn` (marine, foret, violet) et `fidelite` (hd, wireframe) appliquent la marque blanche et la basse fidélité sans dupliquer les écrans. Le prototype cliquable du parcours principal reste sur la toile Claude Design « Cockpit — Wireframes V1 » ; le fichier Figma est une étape antérieure conservée pour mémoire.
 
 ## 14. Référence d’accessibilité
