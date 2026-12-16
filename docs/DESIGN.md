@@ -276,7 +276,7 @@ La source de référence des maquettes est le fichier pen.dev `docs/maquettes/co
 - **Maquettes HD** : connexion, accueil transverse et écrans 01 à 07 (ordinateur et mobile), vue collaborateur de l’espace mission (03d), états (erreurs, confirmation, validé, menu « Plus » ouvert), démonstration des thèmes Forêt et Violet ;
 - **Accessibilité (RGAA)** : écrans annotés (ordre de tabulation, structure, noms accessibles, erreurs) ;
 - **Wireframes** : tous les écrans des maquettes HD (ordinateur, états et mobile), hors démonstration des thèmes, avec le thème `fidelite: wireframe` ;
-- **Parcours** : schéma d’enchaînement des écrans ;
+- **Parcours** : schéma d’enchaînement des écrans, puis un storyboard par utilisateur (chef de projet, client invité, collaborateur, administrateur, mobile) où chaque élément cliqué porte un repère numéroté relié par une flèche à l’écran suivant ;
 - **Dossier** : 17 planches A4 paysage (écrans, utilisateur, exigences couvertes et points d’accessibilité) destinées au dossier de projet ;
 - **Propositions mobile** et **Navigation évolutive** : options étudiées, intégration des futurs modules et liste de contrôle d’accessibilité des nouvelles fonctionnalités.
 
@@ -292,7 +292,7 @@ Les pages Maquettes HD, Wireframes et Accessibilité regroupent les écrans par 
 
 Les écrans sont exportés en PNG (échelle 1) dans [maquettes/exports/](maquettes/exports/README.md), dans le même classement ; le PDF destiné au dossier se régénère depuis pen.dev et n’est pas versionné.
 
-Les axes de thème `esn` (marine, foret, violet) et `fidelite` (hd, wireframe) appliquent la marque blanche et la basse fidélité sans dupliquer les écrans. Le prototype cliquable du parcours principal reste sur la toile Claude Design « Cockpit — Wireframes V1 » ; le fichier Figma est une étape antérieure conservée pour mémoire.
+Les axes de thème `esn` (marine, foret, violet) et `fidelite` (hd, wireframe) appliquent la marque blanche et la basse fidélité sans dupliquer les écrans. pen.dev ne proposant pas de mode prototype, la version cliquable du parcours, destinée à la démonstration, est sur la toile Claude Design « Cockpit — Wireframes V1 » (page « Prototype V1 ») ; le fichier Figma est une étape antérieure conservée pour mémoire.
 
 ## 14. Référence d’accessibilité
 
