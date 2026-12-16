@@ -273,11 +273,21 @@ La source de référence des maquettes est le fichier pen.dev `docs/maquettes/co
 
 - **Design system** : couleurs, contrastes, thèmes, typographie, relief, rayons, espacements, règles d’usage ;
 - **Composants** : bouton, badge de statut, code livrable, avatar, champ, élément de navigation, carte de tâche, barre latérale, en-tête et pied de page du portail ;
-- **Maquettes HD** : connexion, accueil transverse et écrans 01 à 07 (ordinateur et mobile), états (erreurs, confirmation, validé, menu « Plus » ouvert), démonstration des thèmes Forêt et Violet ;
+- **Maquettes HD** : connexion, accueil transverse et écrans 01 à 07 (ordinateur et mobile), vue collaborateur de l’espace mission (03d), états (erreurs, confirmation, validé, menu « Plus » ouvert), démonstration des thèmes Forêt et Violet ;
 - **Accessibilité (RGAA)** : écrans annotés (ordre de tabulation, structure, noms accessibles, erreurs) ;
 - **Wireframes** : tous les écrans des maquettes HD (ordinateur, états et mobile), hors démonstration des thèmes, avec le thème `fidelite: wireframe` ;
 - **Parcours** : schéma d’enchaînement des écrans ;
 - **Propositions mobile** et **Navigation évolutive** : options étudiées, intégration des futurs modules et liste de contrôle d’accessibilité des nouvelles fonctionnalités.
+
+Les pages Maquettes HD, Wireframes et Accessibilité regroupent les écrans par utilisateur, chaque écran mobile étant placé à côté de l’écran d’ordinateur correspondant :
+
+| Utilisateur | Écrans |
+| --- | --- |
+| Commun à tous les rôles | 00 connexion |
+| Chef de projet | 00b accueil, 01 tableau de bord, 02 et 02b création de mission, 03 et 03c espace mission |
+| Collaborateur | 03d espace mission en lecture seule hors de ses tâches : ni création de tâche, ni soumission de livrable |
+| Client invité | 04 portail, 05 à 05d décision sur un livrable, thèmes Forêt et Violet |
+| Administrateur | 06 apparence, 07 modules ; écrans prévus sur ordinateur uniquement |
 
 Les axes de thème `esn` (marine, foret, violet) et `fidelite` (hd, wireframe) appliquent la marque blanche et la basse fidélité sans dupliquer les écrans. Le prototype cliquable du parcours principal reste sur la toile Claude Design « Cockpit — Wireframes V1 » ; le fichier Figma est une étape antérieure conservée pour mémoire.
 
