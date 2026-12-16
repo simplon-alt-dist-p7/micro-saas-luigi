@@ -131,6 +131,7 @@ PostgreSQL applique les contraintes finales. Les migrations SQL sont versionnée
 | Travail interne | Kanban et tâches non visibles du client | tâche, assignation, ordre |
 | Livrables et validations | soumission, validation, révision et progression | livrable, décision |
 | Audit | historique immuable des transitions métier | événement d’audit |
+| Apparence de l’organisation | logo, couleurs et style de navigation appliqués à l’espace interne et au portail | organisation (logo, brand_color, accent_color, nav_style) |
 | Modules de l’organisation | catalogue des modules, activation par organisation, garde d’accès | activation de module |
 
 Chaque module possède ses règles et ses repositories. Une route ne lit pas directement les tables appartenant à un autre module sans passer par son contrat applicatif.
@@ -191,7 +192,7 @@ Ces mesures sont inspirées des bonnes pratiques de l’ANSSI ; elles ne constit
 - Fastify valide toutes les entrées avec des schémas stricts et rejette les propriétés inconnues.
 - Les identifiants, longueurs, formats et transitions de statut sont contrôlés avant toute écriture.
 - Les réponses utilisent des DTO dédiés ; une entité interne n’est jamais sérialisée directement vers le client.
-- La taille du corps HTTP est limitée à 1 Mio pour la V1, qui n’héberge pas de fichiers.
+- La taille du corps HTTP est limitée à 1 Mio pour la V1, qui n’héberge que le logo de l’organisation (256 Kio au maximum).
 
 ### Authentification et sessions
 
@@ -276,4 +277,4 @@ Ces composants seront ajoutés sur preuve d’un besoin. Fastify reste l’API p
 - mesurer le nombre de connexions WebSocket supporté par une instance ;
 - réaliser une installation sur un serveur Linux vierge ;
 - sauvegarder puis restaurer une instance complète ;
-- vérifier l’accessibilité du parcours principal selon RGAA 4.1.
+- vérifier l’accessibilité du parcours principal selon RGAA 4.1.2.

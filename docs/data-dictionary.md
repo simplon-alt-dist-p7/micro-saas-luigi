@@ -2,8 +2,8 @@
 
 | Information | Valeur |
 | --- | --- |
-| Version | 0.1 |
-| Date | 4 septembre 2026 |
+| Version | 0.3 |
+| Date | 15 décembre 2026 |
 | SGBD cible | PostgreSQL |
 | Périmètre | Fonctionnalités prévues pour la V1 |
 
@@ -46,7 +46,7 @@ Indique quels modules fonctionnels sont activés pour une organisation. Le catal
 | organization_id | bigint | non | PK, FK → organizations | Organisation concernée. | 42 |
 | module_key | text | non | PK, CHECK | Clé du module parmi les modules disponibles. Valeur autorisée en V1 : `missions`. Chaque nouveau module étend la contrainte par une migration. | missions |
 | is_enabled | boolean | non | — | Indique si le module est accessible à l’équipe et aux clients de l’organisation. Valeur initiale : `true`. Désactiver un module masque son accès sans supprimer ses données. | true |
-| updated_at | timestamptz | non | — | Date et heure du dernier changement d’état. | 2026-09-01T10:12:00Z |
+| updated_at | timestamptz | non | — | Date et heure du dernier changement d’état. | 2026-09-04T10:12:00Z |
 
 Seul un administrateur de l’organisation peut modifier `is_enabled` (contrôle effectué par l’API) ; chaque changement produit un événement d’audit. L’API refuse toute requête vers un module désactivé.
 

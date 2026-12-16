@@ -1,5 +1,11 @@
 # Recherche Jobs To Be Done
 
+| Information | Valeur |
+| --- | --- |
+| Version | 1.0 |
+| Date | 1er septembre 2026 |
+| Statut | Recherche terminée (étape A) |
+
 ## Contexte de la recherche
 
 Cette recherche vise à vérifier si les petites ESN et agences numériques rencontrent un problème de fragmentation lorsqu’elles pilotent plusieurs missions clients avec différents services SaaS.

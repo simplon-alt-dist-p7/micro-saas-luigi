@@ -15,9 +15,9 @@ Ces spécifications décrivent des comportements métier observables. Elles ne p
 
 ## 2. Acteurs
 
-- **Administrateur :** gère l’organisation, ses utilisateurs et ses clients.
+- **Administrateur :** gère l’organisation, ses utilisateurs et ses clients, son apparence et ses modules activés.
 - **Chef de projet :** crée les missions et livrables, organise le travail interne et soumet les livrables.
-- **Collaborateur :** consulte et met à jour les tâches internes auxquelles il est autorisé à accéder.
+- **Collaborateur :** consulte les tâches internes des missions auxquelles il est rattaché et met à jour celles qui lui sont assignées.
 - **Client invité :** consulte uniquement les missions auxquelles il est rattaché et répond aux demandes de validation.
 
 ## 3. Vocabulaire métier
@@ -173,7 +173,7 @@ Fonctionnalité: Personnalisation de l’apparence d’une organisation
 
   Scénario: Appliquer le logo et la couleur principale
     Étant donné un administrateur authentifié
-    Quand il enregistre un logo PNG de moins de 256 Kio et une couleur principale au format « #RRGGBB »
+    Quand il enregistre un logo PNG d’au plus 256 Kio et une couleur principale au format « #RRGGBB »
     Alors le thème est enregistré pour son organisation
     Et un client invité de cette organisation voit ce logo et cette couleur dans son portail
     Et une modification de l’apparence est ajoutée au journal d’audit
@@ -241,7 +241,10 @@ Fonctionnalité: Cloisonnement des organisations
     Quand chacun consulte ou modifie une ressource métier
     Alors chacun accède uniquement aux ressources de son organisation
     Et l’identifiant d’une ressource externe ne permet pas de contourner ce cloisonnement
+```
 
+```gherkin
+# language: fr
 Fonctionnalité: Traçabilité des décisions
 
   Scénario: Conserver une transition de statut
@@ -258,16 +261,16 @@ Fonctionnalité: Traçabilité des décisions
 - Les mises à jour utiles sont diffusées en temps réel sans interrogation fréquente du serveur.
 - Les listes sont paginées et ne renvoient que les données nécessaires au rôle courant.
 - Les erreurs d’autorisation ne révèlent pas l’existence d’une ressource d’une autre organisation.
-- Le parcours principal reste utilisable au clavier et vise la conformité RGAA 4.1.
+- Le parcours principal reste utilisable au clavier et vise la conformité RGAA 4.1.2.
 
 ## 7. Matrice de traçabilité
 
 | User Story | Scénario principal | Cas d’erreur principal | Cas d’utilisation UML |
 | --- | --- | --- | --- |
-| #8 | Créer une mission comportant des livrables | Mission sans livrable | Créer une mission et définir ses livrables |
-| #6 | Modifier le statut d’une tâche autorisée | Tâche non autorisée | Mettre à jour une tâche interne |
-| #16 | Consulter une mission autorisée | Mission non rattachée | Consulter l’avancement client |
-| #11 | Valider un livrable en attente | Statut incompatible | Valider un livrable |
-| #32 | Demander une révision avec un motif | Motif absent | Demander une révision motivée |
-| #47 | Appliquer le logo et la couleur principale | Logo non conforme ou rôle non administrateur | Personnaliser l’apparence de l’organisation |
-| #49 | Désactiver un module sans perdre ses données | Rôle non administrateur ou module désactivé | Activer ou désactiver un module |
+| US1 (#8) | Créer une mission comportant des livrables | Mission sans livrable | Créer une mission et définir ses livrables |
+| US2 (#6) | Modifier le statut d’une tâche autorisée | Tâche non autorisée | Mettre à jour une tâche interne |
+| US3 (#16) | Consulter une mission autorisée | Mission non rattachée | Consulter l’avancement client |
+| US4 (#11) | Valider un livrable en attente | Statut incompatible | Valider un livrable |
+| US5 (#32) | Demander une révision avec un motif | Motif absent | Demander une révision motivée |
+| US6 (#47) | Appliquer le logo et la couleur principale | Logo non conforme ou rôle non administrateur | Personnaliser l’apparence de l’organisation |
+| US7 (#49) | Désactiver un module sans perdre ses données | Rôle non administrateur ou module désactivé | Activer ou désactiver un module |

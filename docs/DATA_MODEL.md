@@ -35,7 +35,7 @@ Le modèle couvre toute la V1 définie dans le PRD. Il n’ajoute aucune table p
 
 ## 3. Conventions de nommage
 
-- Le MCD utilise des noms conceptuels singuliers en anglais et en capitales.
+- Le MCD utilise des noms conceptuels singuliers en anglais, écrits en capitales dans `diagrams/mcd.mcd` et en minuscules dans ce document.
 - Le MLD et le MPD utilisent des noms de tables pluriels en anglais et en snake_case.
 - Les clés primaires suivent la forme nom_singulier_id.
 - Les clés étrangères reprennent exactement le nom de la clé référencée, sauf lorsqu’un rôle doit être précisé, comme actor_membership_id ou assignee_membership_id.

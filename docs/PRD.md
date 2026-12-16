@@ -52,9 +52,9 @@ Ses objectifs sont :
 
 ### Autres acteurs
 
-- **Administrateur :** gère l’organisation, les utilisateurs et les paramètres de déploiement.
+- **Administrateur :** gère l’organisation, ses utilisateurs et ses clients, son apparence et ses modules activés.
 - **Chef de projet :** crée les missions, organise les tâches et soumet les livrables.
-- **Collaborateur :** met à jour les tâches qui lui sont assignées.
+- **Collaborateur :** consulte les tâches internes des missions auxquelles il est rattaché et met à jour celles qui lui sont assignées.
 - **Client invité :** consulte ses missions et répond aux demandes de validation.
 
 ## 4. Jobs To Be Done
@@ -65,7 +65,7 @@ Ses objectifs sont :
 
 > Un cockpit de mission auto-hébergeable qui transforme l’avancement interne d’une petite ESN en une vue client claire et directement validable.
 
-Le produit se différencie d’un gestionnaire de tâches généraliste par trois choix :
+Le produit se différencie d’un gestionnaire de tâches généraliste par quatre choix :
 
 - un parcours centré sur les missions et livrables client ;
 - une séparation stricte entre travail interne et information visible du client ;
@@ -101,7 +101,7 @@ La fonctionnalité principale est le **suivi et la validation des livrables d’
 - historique des changements de statut ;
 - actualisation en temps réel des statuts utiles ;
 - personnalisation de l’apparence par l’administrateur : logo, couleur principale, couleur d’accent et style de navigation, appliqués à l’espace interne et au portail client ;
-- coquille multi-modules : accueil transverse (« À traiter » tous modules confondus), navigation commune limitée à cinq accès fixes et un menu « Plus », palette « Aller à… » au clavier ;
+- coquille multi-modules : accueil transverse (« À traiter » tous modules confondus), navigation commune limitée à cinq accès fixes, dont un menu « Plus », palette « Aller à… » au clavier ;
 - activation et désactivation des modules par l’administrateur de l’organisation, le module Missions étant activé par défaut ;
 - packaging compatible avec un déploiement cloud ou on-premise.
 
@@ -161,7 +161,7 @@ Ces éléments pourront être réévalués après validation de la fonctionnalit
 - Les autorisations sont contrôlées côté API pour chaque ressource.
 - Les listes sont paginées et les charges utiles limitées.
 - Aucun mécanisme de polling fréquent n’est utilisé pour les mises à jour en temps réel.
-- Les interfaces principales visent la conformité RGAA 4.1.
+- Les interfaces principales visent la conformité RGAA 4.1.2.
 
 ## 11. Hypothèses et risques
 
@@ -177,14 +177,14 @@ Ces éléments pourront être réévalués après validation de la fonctionnalit
 
 ## 12. Critères d’acceptation produit
 
-La V1 est considérée comme fonctionnellement démontrable lorsqu’un chef de projet peut :
+La V1 est considérée comme fonctionnellement démontrable lorsque l’équipe d’une ESN peut, chacun selon son rôle :
 
 - créer une mission et ses livrables ;
-- désactiver puis réactiver le module Missions sans perte de données, l’accès étant refusé pendant la désactivation ;
+- désactiver puis réactiver le module Missions sans perte de données, l’accès étant refusé pendant la désactivation (administrateur) ;
 - organiser les tâches internes sans les exposer au client ;
 - soumettre un livrable à validation ;
 - permettre au bon client de consulter uniquement sa mission ;
 - recevoir une validation ou une demande de révision motivée ;
-- présenter le portail client avec le logo et la couleur de son organisation, sans perte de contraste ;
+- présenter le portail client avec le logo et la couleur de son organisation, sans perte de contraste (réglage par l’administrateur) ;
 - constater l’actualisation de la progression et de l’historique ;
 - exécuter ce parcours sur une installation ne nécessitant aucun service cloud propriétaire.

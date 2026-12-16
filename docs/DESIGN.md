@@ -19,7 +19,7 @@ Trois principes orientent les interfaces :
 
 Le socle reçoit un **relief modéré** (soft UI) : les panneaux se détachent du fond par des ombres doubles plutôt que par des bordures, et les zones de dépôt apparaissent en creux. Ce relief organise les plans de lecture sans ajouter de couleur, ce qui le rend compatible avec n’importe quelle charte d’organisation. Il ne porte jamais seul une information ni la reconnaissance d’un élément interactif (voir la section 9).
 
-Les versions précédentes de cette charte (« Signal » en v0.1, « Instrument » en v0.2) imposaient une identité propre à Cockpit. Elles ont été abandonnées : leur palette et leurs polices évoquaient des interfaces génériques et elles entraient en concurrence avec la marque de l’ESN. La v0.3 a posé le socle neutre et le thème d’organisation ; la v0.4 y ajoute le relief et met à jour les couleurs du socle en conséquence.
+Les versions précédentes de cette charte (« Signal » en v0.1, « Instrument » en v0.2) imposaient une identité propre à Cockpit. Elles ont été abandonnées : leur palette et leurs polices évoquaient des interfaces génériques et elles entraient en concurrence avec la marque de l’ESN. La v0.3 a posé le socle neutre et le thème d’organisation ; la v0.4 y ajoute le relief et met à jour les couleurs du socle en conséquence ; la v0.5 prépare la coquille multi-modules (accueil transverse, menu « Plus », paramètres des modules) sans modifier les couleurs.
 
 ## 2. Nom et expression de marque
 
@@ -87,7 +87,7 @@ Chaque badge associe une couleur, une icône et un libellé. Un changement d’�
 
 ## 6. Contrastes vérifiés
 
-Rapports calculés selon la méthode WCAG utilisée par le RGAA 4.1.2, sur les couleurs du socle v0.4 :
+Rapports calculés selon la méthode WCAG utilisée par le RGAA 4.1.2, sur les couleurs du socle (inchangées depuis la v0.4) :
 
 | Combinaison | Rapport |
 | --- | ---: |

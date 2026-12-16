@@ -50,86 +50,70 @@
   <path d="M1455 578 L1455 650 M1413 603 L1497 603 M1455 650 L1418 705 M1455 650 L1492 705" class="actor-line"/>
   <text x="1455" y="738" class="actor-text">Client invité</text>
 
-  <!-- Cas d'utilisation -->
-  <ellipse cx="800" cy="210" rx="175" ry="48" class="usecase"/>
-  <text x="800" y="216" class="usecase-text">S’authentifier</text>
-
-  <ellipse cx="505" cy="330" rx="170" ry="55" class="usecase"/>
-  <text x="505" y="324" class="usecase-text">Gérer les utilisateurs</text>
-  <text x="505" y="346" class="usecase-text">et les clients</text>
-
-  <ellipse cx="795" cy="360" rx="190" ry="60" class="usecase"/>
-  <text x="795" y="350" class="issue">#8</text>
-  <text x="795" y="377" class="usecase-text">Créer une mission</text>
-  <text x="795" y="399" class="usecase-text">et définir ses livrables</text>
-
-  <ellipse cx="500" cy="520" rx="175" ry="58" class="usecase"/>
-  <text x="500" y="512" class="usecase-text">Organiser les tâches</text>
-  <text x="500" y="535" class="usecase-text">dans le Kanban interne</text>
-
-  <ellipse cx="795" cy="560" rx="190" ry="60" class="usecase"/>
-  <text x="795" y="550" class="usecase-text">Soumettre un livrable</text>
-  <text x="795" y="574" class="usecase-text">à validation</text>
-
-  <ellipse cx="505" cy="740" rx="185" ry="62" class="usecase"/>
-  <text x="505" y="730" class="issue">#6</text>
-  <text x="505" y="758" class="usecase-text">Mettre à jour une tâche</text>
-  <text x="505" y="780" class="usecase-text">interne autorisée</text>
-
-  <ellipse cx="800" cy="880" rx="180" ry="55" class="usecase"/>
-  <text x="800" y="873" class="usecase-text">Consulter l’historique</text>
-  <text x="800" y="896" class="usecase-text">de la mission</text>
-
-  <ellipse cx="1090" cy="400" rx="180" ry="62" class="usecase-client"/>
-  <text x="1090" y="390" class="issue">#16</text>
-  <text x="1090" y="418" class="usecase-text">Consulter l’avancement</text>
-  <text x="1090" y="440" class="usecase-text">d’une mission autorisée</text>
-
-  <ellipse cx="1090" cy="590" rx="170" ry="58" class="usecase-client"/>
-  <text x="1090" y="581" class="issue">#11</text>
-  <text x="1090" y="612" class="usecase-text">Valider un livrable</text>
-
-  <ellipse cx="1085" cy="760" rx="190" ry="62" class="usecase-client"/>
-  <text x="1085" y="750" class="issue">#32</text>
-  <text x="1085" y="778" class="usecase-text">Demander une révision</text>
-  <text x="1085" y="800" class="usecase-text">avec un motif</text>
-
-  <ellipse cx="460" cy="920" rx="145" ry="50" class="usecase"/>
-  <text x="460" y="908" class="issue">#47</text>
-  <text x="460" y="934" class="usecase-text">Personnaliser l’apparence</text>
-  <text x="460" y="956" class="usecase-text">de l’organisation</text>
-
-  <ellipse cx="480" cy="210" rx="150" ry="38" class="usecase"/>
-  <text x="480" y="196" class="issue">#49</text>
-  <text x="480" y="216" class="usecase-text">Activer ou désactiver</text>
-  <text x="480" y="236" class="usecase-text">un module</text>
-
   <!-- Associations acteurs / cas -->
-  <path d="M187 300 L645 232" class="link"/>
-  <path d="M187 280 L330 212" class="link"/>
-  <path d="M187 320 L335 330" class="link"/>
-  <path d="M187 340 L318 912" class="link"/>
-
-  <path d="M187 545 L625 225" class="link"/>
-  <path d="M187 555 L605 380" class="link"/>
-  <path d="M187 570 L325 520" class="link"/>
-  <path d="M187 590 L605 560" class="link"/>
-  <path d="M187 610 L620 865" class="link"/>
-
-  <path d="M187 835 L625 230" class="link"/>
-  <path d="M187 850 L320 750" class="link"/>
-
-  <path d="M1413 600 L975 225" class="link"/>
-  <path d="M1413 610 L1270 415" class="link"/>
-  <path d="M1413 625 L1260 590" class="link"/>
-  <path d="M1413 640 L1275 760" class="link"/>
-
+  <path d="M187 280 L319 227" class="link"/>
+  <path d="M187 290 L651 222" class="link"/>
+  <path d="M187 305 L317 337" class="link"/>
+  <path d="M187 320 L334 449" class="link"/>
+  <path d="M187 540 L667 240" class="link"/>
+  <path d="M187 550 L658 362" class="link"/>
+  <path d="M187 565 L652 483" class="link"/>
+  <path d="M187 580 L316 600" class="link"/>
+  <path d="M187 610 L652 727" class="link"/>
+  <path d="M187 830 L694 253" class="link"/>
+  <path d="M187 850 L317 810" class="link"/>
+  <path d="M1413 595 L927 243" class="link"/>
+  <path d="M1413 605 L1256 432" class="link"/>
+  <path d="M1413 620 L1284 596" class="link"/>
+  <path d="M1413 640 L1269 756" class="link"/>
+  <!-- Cas d'utilisation -->
+  <ellipse cx="465" cy="215" rx="150" ry="54" class="usecase"/>
+  <text x="465" y="199" class="issue">#49</text>
+  <text x="465" y="221" class="usecase-text">Activer ou désactiver</text>
+  <text x="465" y="243" class="usecase-text">un module</text>
+  <ellipse cx="465" cy="345" rx="150" ry="54" class="usecase"/>
+  <text x="465" y="340" class="usecase-text">Gérer les utilisateurs</text>
+  <text x="465" y="362" class="usecase-text">et les clients</text>
+  <ellipse cx="465" cy="475" rx="150" ry="54" class="usecase"/>
+  <text x="465" y="459" class="issue">#47</text>
+  <text x="465" y="481" class="usecase-text">Personnaliser l’apparence</text>
+  <text x="465" y="503" class="usecase-text">de l’organisation</text>
+  <ellipse cx="465" cy="605" rx="150" ry="54" class="usecase"/>
+  <text x="465" y="600" class="usecase-text">Organiser les tâches</text>
+  <text x="465" y="622" class="usecase-text">dans le Kanban interne</text>
+  <ellipse cx="465" cy="800" rx="150" ry="54" class="usecase"/>
+  <text x="465" y="784" class="issue">#6</text>
+  <text x="465" y="806" class="usecase-text">Mettre à jour une tâche</text>
+  <text x="465" y="828" class="usecase-text">interne autorisée</text>
+  <ellipse cx="800" cy="215" rx="150" ry="54" class="usecase"/>
+  <text x="800" y="221" class="usecase-text">S’authentifier</text>
+  <ellipse cx="800" cy="345" rx="150" ry="54" class="usecase"/>
+  <text x="800" y="329" class="issue">#8</text>
+  <text x="800" y="351" class="usecase-text">Créer une mission</text>
+  <text x="800" y="373" class="usecase-text">et définir ses livrables</text>
+  <ellipse cx="800" cy="475" rx="150" ry="54" class="usecase"/>
+  <text x="800" y="470" class="usecase-text">Soumettre un livrable</text>
+  <text x="800" y="492" class="usecase-text">à validation</text>
+  <ellipse cx="800" cy="740" rx="150" ry="54" class="usecase"/>
+  <text x="800" y="735" class="usecase-text">Consulter l’historique</text>
+  <text x="800" y="757" class="usecase-text">de la mission</text>
+  <ellipse cx="1135" cy="400" rx="150" ry="54" class="usecase-client"/>
+  <text x="1135" y="384" class="issue">#16</text>
+  <text x="1135" y="406" class="usecase-text">Consulter l’avancement</text>
+  <text x="1135" y="428" class="usecase-text">d’une mission autorisée</text>
+  <ellipse cx="1135" cy="590" rx="150" ry="54" class="usecase-client"/>
+  <text x="1135" y="585" class="issue">#11</text>
+  <text x="1135" y="607" class="usecase-text">Valider un livrable</text>
+  <ellipse cx="1135" cy="780" rx="150" ry="54" class="usecase-client"/>
+  <text x="1135" y="764" class="issue">#32</text>
+  <text x="1135" y="786" class="usecase-text">Demander une révision</text>
+  <text x="1135" y="808" class="usecase-text">avec un motif</text>
   <!-- Includes -->
-  <path d="M1090 648 C1080 850 1010 890 980 890" class="include"/>
-  <text x="1055" y="860" class="include-text">« include » tracer la décision</text>
-  <path d="M1085 822 C1050 890 1010 900 980 900" class="include"/>
-  <path d="M980 890 L1003 879 L1003 901 Z" fill="#7a5aa6"/>
-
+  <path d="M985 600 C960 640 960 700 951 728" class="include"/>
+  <path d="M951 728 L944 704 L963 710 Z" fill="#7a5aa6"/>
+  <path d="M985 780 C970 770 965 760 952 752" class="include"/>
+  <path d="M952 752 L976 752 L967 770 Z" fill="#7a5aa6"/>
+  <text x="1000" y="880" class="include-text">« include » tracer la décision</text>
   <line x1="335" y1="1050" x2="395" y2="1050" class="link"/>
   <text x="410" y="1055" class="legend">association acteur / système</text>
   <line x1="755" y1="1050" x2="815" y2="1050" class="include"/>
