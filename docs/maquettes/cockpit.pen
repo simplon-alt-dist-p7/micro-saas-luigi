@@ -77298,6 +77298,5074 @@
           ]
         }
       ]
+    },
+    {
+      "type": "page",
+      "id": "rvsd0",
+      "name": "Dossier",
+      "children": [
+        {
+          "type": "frame",
+          "id": "f3lyl",
+          "x": 0,
+          "y": 0,
+          "name": "Planche 1 · Connexion",
+          "theme": {
+            "fidelite": "hd",
+            "esn": "marine"
+          },
+          "width": 1123,
+          "height": 794,
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 40,
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "yaGE0",
+              "name": "En-tête",
+              "width": "fill_container",
+              "gap": 16,
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "fImx7",
+                  "name": "Titres",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "UJlzR",
+                      "name": "Numéro",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "Figure 1"
+                    },
+                    {
+                      "type": "text",
+                      "id": "XJPD3",
+                      "name": "Titre",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 24,
+                      "fontWeight": "700",
+                      "content": "Connexion"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ZumrQ",
+                  "name": "Utilisateur",
+                  "fill": "#EEF0F3",
+                  "cornerRadius": 999,
+                  "padding": [
+                    6,
+                    12
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "OJ1MW",
+                      "name": "Libellé",
+                      "fill": "#27272A",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "Commun à tous les rôles"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "w2GWNx",
+              "name": "Écrans",
+              "width": "fill_container",
+              "height": 510,
+              "gap": 24,
+              "padding": [
+                8,
+                0,
+                0,
+                0
+              ],
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "k7XvW",
+                  "name": "Figure 00 · Connexion",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "oABZ1",
+                      "name": "00 · Connexion",
+                      "width": 693,
+                      "height": 462,
+                      "stroke": "#D3D7DD",
+                      "strokeWidth": 1,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "exports/png/hd/commun-a-tous-les-roles/00-connexion.png",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": 8,
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "H52BhN",
+                      "name": "Nom de l’écran",
+                      "width": "fill_container",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "textAlign": "center",
+                      "content": "00 · Connexion",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "jzvYh",
+                  "name": "Figure 00 · Connexion, mobile",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "z5qEK6",
+                      "name": "00 · Connexion, mobile",
+                      "width": 211,
+                      "height": 462,
+                      "stroke": "#D3D7DD",
+                      "strokeWidth": 1,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "exports/png/hd/commun-a-tous-les-roles/00-connexion-mobile.png",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": 8,
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "XNCGu",
+                      "name": "Nom de l’écran",
+                      "width": "fill_container",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "textAlign": "center",
+                      "content": "00 · Connexion, mobile",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "fWQXh",
+              "name": "Légende",
+              "width": "fill_container",
+              "height": "fill_container",
+              "stroke": "#DCDFE4",
+              "strokeWidth": {
+                "top": 1
+              },
+              "gap": 24,
+              "padding": [
+                14,
+                0,
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "nhYPR",
+                  "name": "Objectif de l’utilisateur",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "oRF61",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Objectif de l’utilisateur"
+                    },
+                    {
+                      "type": "text",
+                      "id": "XvfYP",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Tous les rôles accèdent à l’espace de leur organisation ; le logo de l’ESN est affiché, Cockpit n’apparaît qu’en pied de page.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ov85i",
+                  "name": "Exigences couvertes",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "o2Zs9",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Exigences couvertes"
+                    },
+                    {
+                      "type": "text",
+                      "id": "p2K2h1",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Authentification (règles transverses), marque blanche (US6).",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "WysWp",
+                  "name": "Accessibilité",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "e3D3m",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Accessibilité"
+                    },
+                    {
+                      "type": "text",
+                      "id": "AGaPn",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Étiquettes visibles au-dessus des champs, mot de passe affichable, lien d’aide explicite ; erreurs reliées aux champs (charte, section 12).",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "hO252",
+              "name": "Pied de planche",
+              "fill": "#52525B",
+              "fontFamily": "$police",
+              "fontSize": 11,
+              "fontWeight": "400",
+              "content": "Cockpit · Maquettes V1 · planche 1 sur 17"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "rvkLg",
+          "x": 1203,
+          "y": 0,
+          "name": "Planche 2 · Accueil transverse",
+          "theme": {
+            "fidelite": "hd",
+            "esn": "marine"
+          },
+          "width": 1123,
+          "height": 794,
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 40,
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "n62Ig",
+              "name": "En-tête",
+              "width": "fill_container",
+              "gap": 16,
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "lBjWV",
+                  "name": "Titres",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "uYaKc",
+                      "name": "Numéro",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "Figure 2"
+                    },
+                    {
+                      "type": "text",
+                      "id": "u3O8U",
+                      "name": "Titre",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 24,
+                      "fontWeight": "700",
+                      "content": "Accueil transverse"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "x481r",
+                  "name": "Utilisateur",
+                  "fill": "#EEF0F3",
+                  "cornerRadius": 999,
+                  "padding": [
+                    6,
+                    12
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "zjniN",
+                      "name": "Libellé",
+                      "fill": "#27272A",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "Chef de projet"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "AHADG",
+              "name": "Écrans",
+              "width": "fill_container",
+              "height": 510,
+              "gap": 24,
+              "padding": [
+                8,
+                0,
+                0,
+                0
+              ],
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "wN01r",
+                  "name": "Figure 00b · Accueil",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "LgZIY",
+                      "name": "00b · Accueil",
+                      "width": 638,
+                      "height": 462,
+                      "stroke": "#D3D7DD",
+                      "strokeWidth": 1,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "exports/png/hd/chef-de-projet/00b-accueil.png",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": 8,
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "qdqM9",
+                      "name": "Nom de l’écran",
+                      "width": "fill_container",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "textAlign": "center",
+                      "content": "00b · Accueil",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "NSGJy",
+                  "name": "Figure 00b · Accueil, mobile",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "R7AsV",
+                      "name": "00b · Accueil, mobile",
+                      "width": 211,
+                      "height": 462,
+                      "stroke": "#D3D7DD",
+                      "strokeWidth": 1,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "exports/png/hd/chef-de-projet/00b-accueil-mobile.png",
+                        "mode": "cover",
+                        "transform": [
+                          1,
+                          0,
+                          0,
+                          1.943127962085308,
+                          0,
+                          0
+                        ]
+                      },
+                      "cornerRadius": 8,
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "bcVgF",
+                      "name": "Nom de l’écran",
+                      "width": "fill_container",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "textAlign": "center",
+                      "content": "00b · Accueil, mobile",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "g5Y4R",
+              "name": "Légende",
+              "width": "fill_container",
+              "height": "fill_container",
+              "stroke": "#DCDFE4",
+              "strokeWidth": {
+                "top": 1
+              },
+              "gap": 24,
+              "padding": [
+                14,
+                0,
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "mzJ3r",
+                  "name": "Objectif de l’utilisateur",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "lzFS2",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Objectif de l’utilisateur"
+                    },
+                    {
+                      "type": "text",
+                      "id": "FGNge",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Retrouver en un écran ce qui attend une action, tous modules confondus, et ouvrir un module.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "FuZwq",
+                  "name": "Exigences couvertes",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "NYzTn",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Exigences couvertes"
+                    },
+                    {
+                      "type": "text",
+                      "id": "up5Lp",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Coquille multi-modules (#49) : « À traiter », modules activés, palette « Aller à… ».",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "pqrMh",
+                  "name": "Accessibilité",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "r0teX",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Accessibilité"
+                    },
+                    {
+                      "type": "text",
+                      "id": "AGGeC",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Cinq accès fixes au même endroit sur chaque écran (RGAA 12.2), second système de navigation par Ctrl ou ⌘ + K (12.1).",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "ueYxn",
+              "name": "Pied de planche",
+              "fill": "#52525B",
+              "fontFamily": "$police",
+              "fontSize": 11,
+              "fontWeight": "400",
+              "content": "Cockpit · Maquettes V1 · planche 2 sur 17 · écrans mobiles : partie haute"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "mhhEb",
+          "x": 2406,
+          "y": 0,
+          "name": "Planche 3 · Tableau de bord des missions",
+          "theme": {
+            "fidelite": "hd",
+            "esn": "marine"
+          },
+          "width": 1123,
+          "height": 794,
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 40,
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "GxjPK",
+              "name": "En-tête",
+              "width": "fill_container",
+              "gap": 16,
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ycn2N",
+                  "name": "Titres",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "h4KNke",
+                      "name": "Numéro",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "Figure 3"
+                    },
+                    {
+                      "type": "text",
+                      "id": "K7s5bQ",
+                      "name": "Titre",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 24,
+                      "fontWeight": "700",
+                      "content": "Tableau de bord des missions"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "jcIVz",
+                  "name": "Utilisateur",
+                  "fill": "#EEF0F3",
+                  "cornerRadius": 999,
+                  "padding": [
+                    6,
+                    12
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "yr9sB",
+                      "name": "Libellé",
+                      "fill": "#27272A",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "Chef de projet"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Uxyis",
+              "name": "Écrans",
+              "width": "fill_container",
+              "height": 510,
+              "gap": 24,
+              "padding": [
+                8,
+                0,
+                0,
+                0
+              ],
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "xkpHU",
+                  "name": "Figure 01 · Tableau de bord des missions",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Q5Sjud",
+                      "name": "01 · Tableau de bord des missions",
+                      "width": 638,
+                      "height": 462,
+                      "stroke": "#D3D7DD",
+                      "strokeWidth": 1,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "exports/png/hd/chef-de-projet/01-tableau-de-bord-des-missions.png",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": 8,
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "V1qm1",
+                      "name": "Nom de l’écran",
+                      "width": "fill_container",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "textAlign": "center",
+                      "content": "01 · Tableau de bord des missions",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "e2b7p",
+                  "name": "Figure 01 · Tableau de bord, mobile",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "GMsKG",
+                      "name": "01 · Tableau de bord, mobile",
+                      "width": 211,
+                      "height": 462,
+                      "stroke": "#D3D7DD",
+                      "strokeWidth": 1,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "exports/png/hd/chef-de-projet/01-tableau-de-bord-mobile.png",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": 8,
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "QmmkX",
+                      "name": "Nom de l’écran",
+                      "width": "fill_container",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "textAlign": "center",
+                      "content": "01 · Tableau de bord, mobile",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "E8CC8",
+              "name": "Légende",
+              "width": "fill_container",
+              "height": "fill_container",
+              "stroke": "#DCDFE4",
+              "strokeWidth": {
+                "top": 1
+              },
+              "gap": 24,
+              "padding": [
+                14,
+                0,
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "eyZzt",
+                  "name": "Objectif de l’utilisateur",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "L1YGrJ",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Objectif de l’utilisateur"
+                    },
+                    {
+                      "type": "text",
+                      "id": "d8WKJ",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Suivre l’état de toutes les missions et repérer les livrables en attente ou à reprendre.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "eSlOa",
+                  "name": "Exigences couvertes",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "SPRPI",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Exigences couvertes"
+                    },
+                    {
+                      "type": "text",
+                      "id": "hinNs",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "US1 (point d’entrée de la création), US3 (avancement calculé sur les livrables validés).",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "gpiXx",
+                  "name": "Accessibilité",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "E4xtn5",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Accessibilité"
+                    },
+                    {
+                      "type": "text",
+                      "id": "zJ44v",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Avancement doublé d’un texte (2/5 · 40 %), badges associant couleur, icône et libellé.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "s9zdO",
+              "name": "Pied de planche",
+              "fill": "#52525B",
+              "fontFamily": "$police",
+              "fontSize": 11,
+              "fontWeight": "400",
+              "content": "Cockpit · Maquettes V1 · planche 3 sur 17"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "LvK4K",
+          "x": 0,
+          "y": 874,
+          "name": "Planche 4 · Créer une mission",
+          "theme": {
+            "fidelite": "hd",
+            "esn": "marine"
+          },
+          "width": 1123,
+          "height": 794,
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 40,
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "r78nf",
+              "name": "En-tête",
+              "width": "fill_container",
+              "gap": 16,
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "O3kn2",
+                  "name": "Titres",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "RKTxQ",
+                      "name": "Numéro",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "Figure 4"
+                    },
+                    {
+                      "type": "text",
+                      "id": "gU92x",
+                      "name": "Titre",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 24,
+                      "fontWeight": "700",
+                      "content": "Créer une mission"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "LM1ym",
+                  "name": "Utilisateur",
+                  "fill": "#EEF0F3",
+                  "cornerRadius": 999,
+                  "padding": [
+                    6,
+                    12
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "KUM5c",
+                      "name": "Libellé",
+                      "fill": "#27272A",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "Chef de projet"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "N28RPS",
+              "name": "Écrans",
+              "width": "fill_container",
+              "height": 510,
+              "gap": 24,
+              "padding": [
+                8,
+                0,
+                0,
+                0
+              ],
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "vq9p4",
+                  "name": "Figure 02 · Créer une mission",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "X20Ip",
+                      "name": "02 · Créer une mission",
+                      "width": 509,
+                      "height": 388,
+                      "stroke": "#D3D7DD",
+                      "strokeWidth": 1,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "exports/png/hd/chef-de-projet/02-creer-une-mission.png",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": 8,
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "lt7bQ",
+                      "name": "Nom de l’écran",
+                      "width": "fill_container",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "textAlign": "center",
+                      "content": "02 · Créer une mission",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "RCRgb",
+                  "name": "Figure 02b · Créer une mission, erreur aucun livrable",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "x1BL8s",
+                      "name": "02b · Créer une mission, erreur aucun livrable",
+                      "width": 509,
+                      "height": 388,
+                      "stroke": "#D3D7DD",
+                      "strokeWidth": 1,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "exports/png/hd/chef-de-projet/02b-creer-une-mission-erreur-aucun-livrable.png",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": 8,
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "o4rl8",
+                      "name": "Nom de l’écran",
+                      "width": "fill_container",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "textAlign": "center",
+                      "content": "02b · Créer une mission, erreur aucun livrable",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "onrPB",
+              "name": "Légende",
+              "width": "fill_container",
+              "height": "fill_container",
+              "stroke": "#DCDFE4",
+              "strokeWidth": {
+                "top": 1
+              },
+              "gap": 24,
+              "padding": [
+                14,
+                0,
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "F88Ri",
+                  "name": "Objectif de l’utilisateur",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "pVHK1",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Objectif de l’utilisateur"
+                    },
+                    {
+                      "type": "text",
+                      "id": "l2pL9s",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Créer une mission, son client et ses livrables prévus en une seule étape.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "iqNOq",
+                  "name": "Exigences couvertes",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ZFyH7",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Exigences couvertes"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Zx4FO",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "US1 : une mission sans livrable est refusée et rien n’est enregistré.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "L2osv",
+                  "name": "Accessibilité",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "nNxG2",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Accessibilité"
+                    },
+                    {
+                      "type": "text",
+                      "id": "gCGFa",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Erreur annoncée en tête de formulaire et reliée au champ (aria-invalid, aria-describedby).",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "WsJCV",
+              "name": "Pied de planche",
+              "fill": "#52525B",
+              "fontFamily": "$police",
+              "fontSize": 11,
+              "fontWeight": "400",
+              "content": "Cockpit · Maquettes V1 · planche 4 sur 17"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "CGMPx",
+          "x": 1203,
+          "y": 874,
+          "name": "Planche 5 · Espace mission",
+          "theme": {
+            "fidelite": "hd",
+            "esn": "marine"
+          },
+          "width": 1123,
+          "height": 794,
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 40,
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "n6Q9F",
+              "name": "En-tête",
+              "width": "fill_container",
+              "gap": 16,
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "HSR8X",
+                  "name": "Titres",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "BAAhU",
+                      "name": "Numéro",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "Figure 5"
+                    },
+                    {
+                      "type": "text",
+                      "id": "uXnAJ",
+                      "name": "Titre",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 24,
+                      "fontWeight": "700",
+                      "content": "Espace mission"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "yrIZA",
+                  "name": "Utilisateur",
+                  "fill": "#EEF0F3",
+                  "cornerRadius": 999,
+                  "padding": [
+                    6,
+                    12
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "EBc8e",
+                      "name": "Libellé",
+                      "fill": "#27272A",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "Chef de projet"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "m3G20d",
+              "name": "Écrans",
+              "width": "fill_container",
+              "height": 510,
+              "gap": 24,
+              "padding": [
+                8,
+                0,
+                0,
+                0
+              ],
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "F4tmD6",
+                  "name": "Figure 03 · Espace mission",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "zlnwn",
+                      "name": "03 · Espace mission",
+                      "width": 597,
+                      "height": 431,
+                      "stroke": "#D3D7DD",
+                      "strokeWidth": 1,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "exports/png/hd/chef-de-projet/03-espace-mission.png",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": 8,
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "yFyRN",
+                      "name": "Nom de l’écran",
+                      "width": "fill_container",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "textAlign": "center",
+                      "content": "03 · Espace mission",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ywjoG",
+                  "name": "Figure 03 · Espace mission, mobile (tâches)",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "y0T9k",
+                      "name": "03 · Espace mission, mobile (tâches)",
+                      "width": 199,
+                      "height": 431,
+                      "stroke": "#D3D7DD",
+                      "strokeWidth": 1,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "exports/png/hd/chef-de-projet/03-espace-mission-mobile-taches.png",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": 8,
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "SAPtb",
+                      "name": "Nom de l’écran",
+                      "width": "fill_container",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "textAlign": "center",
+                      "content": "03 · Espace mission, mobile (tâches)",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "AsbT3",
+                  "name": "Figure 03 · Espace mission, mobile (livrables)",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "iWM7g",
+                      "name": "03 · Espace mission, mobile (livrables)",
+                      "width": 199,
+                      "height": 431,
+                      "stroke": "#D3D7DD",
+                      "strokeWidth": 1,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "exports/png/hd/chef-de-projet/03-espace-mission-mobile-livrables.png",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": 8,
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "X4Fzp",
+                      "name": "Nom de l’écran",
+                      "width": "fill_container",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "textAlign": "center",
+                      "content": "03 · Espace mission, mobile (livrables)",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "blHAb",
+              "name": "Légende",
+              "width": "fill_container",
+              "height": "fill_container",
+              "stroke": "#DCDFE4",
+              "strokeWidth": {
+                "top": 1
+              },
+              "gap": 24,
+              "padding": [
+                14,
+                0,
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "FHbfd",
+                  "name": "Objectif de l’utilisateur",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ZxmII",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Objectif de l’utilisateur"
+                    },
+                    {
+                      "type": "text",
+                      "id": "E52tc",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Organiser les tâches internes et soumettre les livrables au client.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "uoBzg",
+                  "name": "Exigences couvertes",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Ldbz4",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Exigences couvertes"
+                    },
+                    {
+                      "type": "text",
+                      "id": "YQFr8",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "US1, US2 ; soumission à validation réservée au chef de projet.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "GcDiA",
+                  "name": "Accessibilité",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "azsJu",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Accessibilité"
+                    },
+                    {
+                      "type": "text",
+                      "id": "o2Eob",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Glisser-déposer doublé du menu « Changer de statut » ; sur mobile, une colonne à la fois par onglets d’état.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "ClpAo",
+              "name": "Pied de planche",
+              "fill": "#52525B",
+              "fontFamily": "$police",
+              "fontSize": 11,
+              "fontWeight": "400",
+              "content": "Cockpit · Maquettes V1 · planche 5 sur 17"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "tevbg",
+          "x": 2406,
+          "y": 874,
+          "name": "Planche 6 · Menu « Plus »",
+          "theme": {
+            "fidelite": "hd",
+            "esn": "marine"
+          },
+          "width": 1123,
+          "height": 794,
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 40,
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "Qdqnu",
+              "name": "En-tête",
+              "width": "fill_container",
+              "gap": 16,
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "B6tkM",
+                  "name": "Titres",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "dR3pe",
+                      "name": "Numéro",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "Figure 6"
+                    },
+                    {
+                      "type": "text",
+                      "id": "pIMoP",
+                      "name": "Titre",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 24,
+                      "fontWeight": "700",
+                      "content": "Menu « Plus »"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "I9uo1",
+                  "name": "Utilisateur",
+                  "fill": "#EEF0F3",
+                  "cornerRadius": 999,
+                  "padding": [
+                    6,
+                    12
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "rUskh",
+                      "name": "Libellé",
+                      "fill": "#27272A",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "Chef de projet"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "DyFYc",
+              "name": "Écrans",
+              "width": "fill_container",
+              "height": 510,
+              "gap": 24,
+              "padding": [
+                8,
+                0,
+                0,
+                0
+              ],
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "aONLr",
+                  "name": "Figure 03c · Espace mission, menu Plus ouvert",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Z4PJT",
+                      "name": "03c · Espace mission, menu Plus ouvert",
+                      "width": 638,
+                      "height": 462,
+                      "stroke": "#D3D7DD",
+                      "strokeWidth": 1,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "exports/png/hd/chef-de-projet/03c-espace-mission-menu-plus-ouvert.png",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": 8,
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "NkmAQ",
+                      "name": "Nom de l’écran",
+                      "width": "fill_container",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "textAlign": "center",
+                      "content": "03c · Espace mission, menu Plus ouvert",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "QzHsj",
+              "name": "Légende",
+              "width": "fill_container",
+              "height": "fill_container",
+              "stroke": "#DCDFE4",
+              "strokeWidth": {
+                "top": 1
+              },
+              "gap": 24,
+              "padding": [
+                14,
+                0,
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "qSp9L",
+                  "name": "Objectif de l’utilisateur",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "KAaX5",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Objectif de l’utilisateur"
+                    },
+                    {
+                      "type": "text",
+                      "id": "BaovN",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Accéder aux modules activés et aux outils sans surcharger la navigation.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "tHORL",
+                  "name": "Exigences couvertes",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "W1LWkM",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Exigences couvertes"
+                    },
+                    {
+                      "type": "text",
+                      "id": "uHSf9",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Coquille multi-modules (#49) : tout nouveau module apparaît dans « Plus ».",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "kiomO",
+                  "name": "Accessibilité",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "biLbk",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Accessibilité"
+                    },
+                    {
+                      "type": "text",
+                      "id": "QNuyb",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Bouton aria-expanded et aria-controls ; Échap ferme le menu et rend le focus au bouton (RGAA 10.13).",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "pg6OI",
+              "name": "Pied de planche",
+              "fill": "#52525B",
+              "fontFamily": "$police",
+              "fontSize": 11,
+              "fontWeight": "400",
+              "content": "Cockpit · Maquettes V1 · planche 6 sur 17"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "ko3vZ",
+          "x": 0,
+          "y": 1748,
+          "name": "Planche 7 · Espace mission, vue collaborateur",
+          "theme": {
+            "fidelite": "hd",
+            "esn": "marine"
+          },
+          "width": 1123,
+          "height": 794,
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 40,
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "w9ehvR",
+              "name": "En-tête",
+              "width": "fill_container",
+              "gap": 16,
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "IVJBv",
+                  "name": "Titres",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "N99Nx",
+                      "name": "Numéro",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "Figure 7"
+                    },
+                    {
+                      "type": "text",
+                      "id": "wItUv",
+                      "name": "Titre",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 24,
+                      "fontWeight": "700",
+                      "content": "Espace mission, vue collaborateur"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "rzRED",
+                  "name": "Utilisateur",
+                  "fill": "#EEF0F3",
+                  "cornerRadius": 999,
+                  "padding": [
+                    6,
+                    12
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "daQph",
+                      "name": "Libellé",
+                      "fill": "#27272A",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "Collaborateur"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "G1ouA",
+              "name": "Écrans",
+              "width": "fill_container",
+              "height": 510,
+              "gap": 24,
+              "padding": [
+                8,
+                0,
+                0,
+                0
+              ],
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "M1uDG",
+                  "name": "Figure 03d · Espace mission, vue collaborateur",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "GcIEf",
+                      "name": "03d · Espace mission, vue collaborateur",
+                      "width": 638,
+                      "height": 462,
+                      "stroke": "#D3D7DD",
+                      "strokeWidth": 1,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "exports/png/hd/collaborateur/03d-espace-mission-vue-collaborateur.png",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": 8,
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "Zo7XX",
+                      "name": "Nom de l’écran",
+                      "width": "fill_container",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "textAlign": "center",
+                      "content": "03d · Espace mission, vue collaborateur",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "jfFsp",
+                  "name": "Figure 03d · Espace mission, vue collaborateur, mobile (tâches)",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "J6bvi",
+                      "name": "03d · Espace mission, vue collaborateur, mobile (tâches)",
+                      "width": 211,
+                      "height": 462,
+                      "stroke": "#D3D7DD",
+                      "strokeWidth": 1,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "exports/png/hd/collaborateur/03d-espace-mission-vue-collaborateur-mobile-taches.png",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": 8,
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "HPnJs",
+                      "name": "Nom de l’écran",
+                      "width": "fill_container",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "textAlign": "center",
+                      "content": "03d · Espace mission, vue collaborateur, mobile (tâches)",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "s4mt8",
+              "name": "Légende",
+              "width": "fill_container",
+              "height": "fill_container",
+              "stroke": "#DCDFE4",
+              "strokeWidth": {
+                "top": 1
+              },
+              "gap": 24,
+              "padding": [
+                14,
+                0,
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "vwteX",
+                  "name": "Objectif de l’utilisateur",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "aOtEc",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Objectif de l’utilisateur"
+                    },
+                    {
+                      "type": "text",
+                      "id": "BNiH0",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Mettre à jour ses propres tâches ; les autres sont en lecture seule.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "B3zuwj",
+                  "name": "Exigences couvertes",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "s6Usyn",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Exigences couvertes"
+                    },
+                    {
+                      "type": "text",
+                      "id": "AjWsa",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "US2 : modification refusée hors de ses tâches ; ni création de tâche ni soumission de livrable.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "d5Cb6",
+                  "name": "Accessibilité",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "vBfpQ",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Accessibilité"
+                    },
+                    {
+                      "type": "text",
+                      "id": "a7zn4",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Droits énoncés en texte, actions absentes plutôt que grisées, mention « Interne, jamais visible du client ».",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "mSD9v",
+              "name": "Pied de planche",
+              "fill": "#52525B",
+              "fontFamily": "$police",
+              "fontSize": 11,
+              "fontWeight": "400",
+              "content": "Cockpit · Maquettes V1 · planche 7 sur 17"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "RwYZs",
+          "x": 1203,
+          "y": 1748,
+          "name": "Planche 8 · Portail client",
+          "theme": {
+            "fidelite": "hd",
+            "esn": "marine"
+          },
+          "width": 1123,
+          "height": 794,
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 40,
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "JAkIW",
+              "name": "En-tête",
+              "width": "fill_container",
+              "gap": 16,
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "q5wL2",
+                  "name": "Titres",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "sxZhY",
+                      "name": "Numéro",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "Figure 8"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Q5pAN",
+                      "name": "Titre",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 24,
+                      "fontWeight": "700",
+                      "content": "Portail client"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Zwr14",
+                  "name": "Utilisateur",
+                  "fill": "#EEF0F3",
+                  "cornerRadius": 999,
+                  "padding": [
+                    6,
+                    12
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "DUmcf",
+                      "name": "Libellé",
+                      "fill": "#27272A",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "Client invité"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "cP5D9",
+              "name": "Écrans",
+              "width": "fill_container",
+              "height": 510,
+              "gap": 24,
+              "padding": [
+                8,
+                0,
+                0,
+                0
+              ],
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "y7GIdy",
+                  "name": "Figure 04 · Portail client, vue mission",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "WQ2iz",
+                      "name": "04 · Portail client, vue mission",
+                      "width": 577,
+                      "height": 462,
+                      "stroke": "#D3D7DD",
+                      "strokeWidth": 1,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "exports/png/hd/client-invite/04-portail-client-vue-mission.png",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": 8,
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "F7Pai8",
+                      "name": "Nom de l’écran",
+                      "width": "fill_container",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "textAlign": "center",
+                      "content": "04 · Portail client, vue mission",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "cWIGA",
+                  "name": "Figure 04 · Portail client, mobile",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "UMceD",
+                      "name": "04 · Portail client, mobile",
+                      "width": 211,
+                      "height": 462,
+                      "stroke": "#D3D7DD",
+                      "strokeWidth": 1,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "exports/png/hd/client-invite/04-portail-client-mobile.png",
+                        "mode": "cover",
+                        "transform": [
+                          1,
+                          0,
+                          0,
+                          1.9609004739336493,
+                          0,
+                          0
+                        ]
+                      },
+                      "cornerRadius": 8,
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "j3a4o1",
+                      "name": "Nom de l’écran",
+                      "width": "fill_container",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "textAlign": "center",
+                      "content": "04 · Portail client, mobile",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "UykWb",
+              "name": "Légende",
+              "width": "fill_container",
+              "height": "fill_container",
+              "stroke": "#DCDFE4",
+              "strokeWidth": {
+                "top": 1
+              },
+              "gap": 24,
+              "padding": [
+                14,
+                0,
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Sx8RR",
+                  "name": "Objectif de l’utilisateur",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "yrSRM",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Objectif de l’utilisateur"
+                    },
+                    {
+                      "type": "text",
+                      "id": "SzmOg",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Comprendre où en est sa mission et ce qui est attendu de lui.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "meOYb",
+                  "name": "Exigences couvertes",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "k8t1Vt",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Exigences couvertes"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ocZlL",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "US3 : avancement, prochaine échéance, interlocuteur et livrables, sans les données internes.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "z7QMTq",
+                  "name": "Accessibilité",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "TlWrH",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Accessibilité"
+                    },
+                    {
+                      "type": "text",
+                      "id": "J26hpC",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Logo avec texte alternatif, progression en texte, largeur de lecture limitée à 1 200 px.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "z4c6xJ",
+              "name": "Pied de planche",
+              "fill": "#52525B",
+              "fontFamily": "$police",
+              "fontSize": 11,
+              "fontWeight": "400",
+              "content": "Cockpit · Maquettes V1 · planche 8 sur 17 · écrans mobiles : partie haute"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "puAB1",
+          "x": 2406,
+          "y": 1748,
+          "name": "Planche 9 · Marque blanche",
+          "theme": {
+            "fidelite": "hd",
+            "esn": "marine"
+          },
+          "width": 1123,
+          "height": 794,
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 40,
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "S9JmNd",
+              "name": "En-tête",
+              "width": "fill_container",
+              "gap": 16,
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "z9JOd",
+                  "name": "Titres",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "qej4R",
+                      "name": "Numéro",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "Figure 9"
+                    },
+                    {
+                      "type": "text",
+                      "id": "SAYmm",
+                      "name": "Titre",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 24,
+                      "fontWeight": "700",
+                      "content": "Marque blanche"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Y63gq",
+                  "name": "Utilisateur",
+                  "fill": "#EEF0F3",
+                  "cornerRadius": 999,
+                  "padding": [
+                    6,
+                    12
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "kdfTK",
+                      "name": "Libellé",
+                      "fill": "#27272A",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "Client invité"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "w7E7hr",
+              "name": "Écrans",
+              "width": "fill_container",
+              "height": 510,
+              "gap": 24,
+              "padding": [
+                8,
+                0,
+                0,
+                0
+              ],
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "JEDWr",
+                  "name": "Figure 04 · Portail client, thème Forêt",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "vzoO2",
+                      "name": "04 · Portail client, thème Forêt",
+                      "width": 509,
+                      "height": 407,
+                      "stroke": "#D3D7DD",
+                      "strokeWidth": 1,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "exports/png/hd/client-invite/04-portail-client-theme-foret.png",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": 8,
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "Opj8Y",
+                      "name": "Nom de l’écran",
+                      "width": "fill_container",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "textAlign": "center",
+                      "content": "04 · Portail client, thème Forêt",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "XRYrQ",
+                  "name": "Figure 04 · Portail client, thème Violet",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ElDnu",
+                      "name": "04 · Portail client, thème Violet",
+                      "width": 509,
+                      "height": 407,
+                      "stroke": "#D3D7DD",
+                      "strokeWidth": 1,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "exports/png/hd/client-invite/04-portail-client-theme-violet.png",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": 8,
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "XniNs",
+                      "name": "Nom de l’écran",
+                      "width": "fill_container",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "textAlign": "center",
+                      "content": "04 · Portail client, thème Violet",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "O2B0nL",
+              "name": "Légende",
+              "width": "fill_container",
+              "height": "fill_container",
+              "stroke": "#DCDFE4",
+              "strokeWidth": {
+                "top": 1
+              },
+              "gap": 24,
+              "padding": [
+                14,
+                0,
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "yECbv",
+                  "name": "Objectif de l’utilisateur",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "QNnub",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Objectif de l’utilisateur"
+                    },
+                    {
+                      "type": "text",
+                      "id": "tJ3dv",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Reconnaître son prestataire : logo et couleurs de l’ESN, pas ceux de l’outil.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "HgLzA",
+                  "name": "Exigences couvertes",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "FSZZ7",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Exigences couvertes"
+                    },
+                    {
+                      "type": "text",
+                      "id": "P4RXhT",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "US6 : couleur principale et style de navigation réglés par l’administrateur.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "i0fUh",
+                  "name": "Accessibilité",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "COdC1",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Accessibilité"
+                    },
+                    {
+                      "type": "text",
+                      "id": "AFHLQ",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Couleur assombrie jusqu’à 4,5:1 (brand-ink) ; couleurs des statuts fixes quel que soit le thème.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "ytWQy",
+              "name": "Pied de planche",
+              "fill": "#52525B",
+              "fontFamily": "$police",
+              "fontSize": 11,
+              "fontWeight": "400",
+              "content": "Cockpit · Maquettes V1 · planche 9 sur 17"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "kK4v0",
+          "x": 0,
+          "y": 2622,
+          "name": "Planche 10 · Décision sur un livrable",
+          "theme": {
+            "fidelite": "hd",
+            "esn": "marine"
+          },
+          "width": 1123,
+          "height": 794,
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 40,
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "qqJNt",
+              "name": "En-tête",
+              "width": "fill_container",
+              "gap": 16,
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "d2Yahk",
+                  "name": "Titres",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "wovyI",
+                      "name": "Numéro",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "Figure 10"
+                    },
+                    {
+                      "type": "text",
+                      "id": "VjG9Z",
+                      "name": "Titre",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 24,
+                      "fontWeight": "700",
+                      "content": "Décision sur un livrable"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "sSb3R",
+                  "name": "Utilisateur",
+                  "fill": "#EEF0F3",
+                  "cornerRadius": 999,
+                  "padding": [
+                    6,
+                    12
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "LrBGu",
+                      "name": "Libellé",
+                      "fill": "#27272A",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "Client invité"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "sYTrg",
+              "name": "Écrans",
+              "width": "fill_container",
+              "height": 510,
+              "gap": 24,
+              "padding": [
+                8,
+                0,
+                0,
+                0
+              ],
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "IS9yQ",
+                  "name": "Figure 05 · Décision sur un livrable",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "JrfWP",
+                      "name": "05 · Décision sur un livrable",
+                      "width": 494,
+                      "height": 462,
+                      "stroke": "#D3D7DD",
+                      "strokeWidth": 1,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "exports/png/hd/client-invite/05-decision-sur-un-livrable.png",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": 8,
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "lMGkE",
+                      "name": "Nom de l’écran",
+                      "width": "fill_container",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "textAlign": "center",
+                      "content": "05 · Décision sur un livrable",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ov8bv",
+                  "name": "Figure 05 · Décision sur un livrable, mobile",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "jI3QH",
+                      "name": "05 · Décision sur un livrable, mobile",
+                      "width": 211,
+                      "height": 462,
+                      "stroke": "#D3D7DD",
+                      "strokeWidth": 1,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "exports/png/hd/client-invite/05-decision-sur-un-livrable-mobile.png",
+                        "mode": "cover",
+                        "transform": [
+                          1,
+                          0,
+                          0,
+                          1.8838862559241707,
+                          0,
+                          0
+                        ]
+                      },
+                      "cornerRadius": 8,
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "yZQba",
+                      "name": "Nom de l’écran",
+                      "width": "fill_container",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "textAlign": "center",
+                      "content": "05 · Décision sur un livrable, mobile",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "QwcpU",
+              "name": "Légende",
+              "width": "fill_container",
+              "height": "fill_container",
+              "stroke": "#DCDFE4",
+              "strokeWidth": {
+                "top": 1
+              },
+              "gap": 24,
+              "padding": [
+                14,
+                0,
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "PqSjd",
+                  "name": "Objectif de l’utilisateur",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "DfSNM",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Objectif de l’utilisateur"
+                    },
+                    {
+                      "type": "text",
+                      "id": "GnXXs",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Valider le livrable ou demander une révision, en connaissant l’effet sur l’avancement.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "SMgED",
+                  "name": "Exigences couvertes",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "dwh7S",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Exigences couvertes"
+                    },
+                    {
+                      "type": "text",
+                      "id": "RZiUk",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "US4 (valider), US5 (demander une révision motivée).",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "mf38C",
+                  "name": "Accessibilité",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "BMwtl",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Accessibilité"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ovKGh",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Deux actions explicites aux libellés distincts, une seule action principale par zone.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "Jr4h6",
+              "name": "Pied de planche",
+              "fill": "#52525B",
+              "fontFamily": "$police",
+              "fontSize": 11,
+              "fontWeight": "400",
+              "content": "Cockpit · Maquettes V1 · planche 10 sur 17 · écrans mobiles : partie haute"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "s851vi",
+          "x": 1203,
+          "y": 2622,
+          "name": "Planche 11 · Confirmation et motif obligatoire",
+          "theme": {
+            "fidelite": "hd",
+            "esn": "marine"
+          },
+          "width": 1123,
+          "height": 794,
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 40,
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "xvf00",
+              "name": "En-tête",
+              "width": "fill_container",
+              "gap": 16,
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "h4VF9",
+                  "name": "Titres",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "FZwoo",
+                      "name": "Numéro",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "Figure 11"
+                    },
+                    {
+                      "type": "text",
+                      "id": "n4e40",
+                      "name": "Titre",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 24,
+                      "fontWeight": "700",
+                      "content": "Confirmation et motif obligatoire"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "c5fjR",
+                  "name": "Utilisateur",
+                  "fill": "#EEF0F3",
+                  "cornerRadius": 999,
+                  "padding": [
+                    6,
+                    12
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "GO0Od",
+                      "name": "Libellé",
+                      "fill": "#27272A",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "Client invité"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "TCBC1",
+              "name": "Écrans",
+              "width": "fill_container",
+              "height": 510,
+              "gap": 24,
+              "padding": [
+                8,
+                0,
+                0,
+                0
+              ],
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "PJRFR",
+                  "name": "Figure 05b · Décision, confirmation",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "wPz9o",
+                      "name": "05b · Décision, confirmation",
+                      "width": 494,
+                      "height": 462,
+                      "stroke": "#D3D7DD",
+                      "strokeWidth": 1,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "exports/png/hd/client-invite/05b-decision-confirmation.png",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": 8,
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "ck6oy",
+                      "name": "Nom de l’écran",
+                      "width": "fill_container",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "textAlign": "center",
+                      "content": "05b · Décision, confirmation",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "T6V1m",
+                  "name": "Figure 05c · Décision, motif obligatoire",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "sDgbU",
+                      "name": "05c · Décision, motif obligatoire",
+                      "width": 494,
+                      "height": 462,
+                      "stroke": "#D3D7DD",
+                      "strokeWidth": 1,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "exports/png/hd/client-invite/05c-decision-motif-obligatoire.png",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": 8,
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "BOcxX",
+                      "name": "Nom de l’écran",
+                      "width": "fill_container",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "textAlign": "center",
+                      "content": "05c · Décision, motif obligatoire",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "hTSY7",
+              "name": "Légende",
+              "width": "fill_container",
+              "height": "fill_container",
+              "stroke": "#DCDFE4",
+              "strokeWidth": {
+                "top": 1
+              },
+              "gap": 24,
+              "padding": [
+                14,
+                0,
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "k5954m",
+                  "name": "Objectif de l’utilisateur",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "m6NsC",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Objectif de l’utilisateur"
+                    },
+                    {
+                      "type": "text",
+                      "id": "lHMrC",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Confirmer une décision engageante ; motiver toute demande de révision.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "F44XY",
+                  "name": "Exigences couvertes",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "MiBfK",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Exigences couvertes"
+                    },
+                    {
+                      "type": "text",
+                      "id": "HLoHK",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "US4 : confirmation explicite ; US5 : la révision exige un motif.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "cgmPX",
+                  "name": "Accessibilité",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "OP0Wq",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Accessibilité"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Lpac9",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Encart de confirmation à l’emplacement de l’action, erreur de motif reliée au champ.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "iGRGu",
+              "name": "Pied de planche",
+              "fill": "#52525B",
+              "fontFamily": "$police",
+              "fontSize": 11,
+              "fontWeight": "400",
+              "content": "Cockpit · Maquettes V1 · planche 11 sur 17"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "pDJxc",
+          "x": 2406,
+          "y": 2622,
+          "name": "Planche 12 · Livrable validé",
+          "theme": {
+            "fidelite": "hd",
+            "esn": "marine"
+          },
+          "width": 1123,
+          "height": 794,
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 40,
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "yPX5g",
+              "name": "En-tête",
+              "width": "fill_container",
+              "gap": 16,
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "OzSIF",
+                  "name": "Titres",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "fowYP",
+                      "name": "Numéro",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "Figure 12"
+                    },
+                    {
+                      "type": "text",
+                      "id": "cFjn4",
+                      "name": "Titre",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 24,
+                      "fontWeight": "700",
+                      "content": "Livrable validé"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Q1cjev",
+                  "name": "Utilisateur",
+                  "fill": "#EEF0F3",
+                  "cornerRadius": 999,
+                  "padding": [
+                    6,
+                    12
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "aom1X",
+                      "name": "Libellé",
+                      "fill": "#27272A",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "Client invité"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Rr1KI",
+              "name": "Écrans",
+              "width": "fill_container",
+              "height": 510,
+              "gap": 24,
+              "padding": [
+                8,
+                0,
+                0,
+                0
+              ],
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ZqvCM",
+                  "name": "Figure 05d · Livrable validé",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ki7Ht",
+                      "name": "05d · Livrable validé",
+                      "width": 494,
+                      "height": 462,
+                      "stroke": "#D3D7DD",
+                      "strokeWidth": 1,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "exports/png/hd/client-invite/05d-livrable-valide.png",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": 8,
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "I5APD",
+                      "name": "Nom de l’écran",
+                      "width": "fill_container",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "textAlign": "center",
+                      "content": "05d · Livrable validé",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "hTGvq",
+              "name": "Légende",
+              "width": "fill_container",
+              "height": "fill_container",
+              "stroke": "#DCDFE4",
+              "strokeWidth": {
+                "top": 1
+              },
+              "gap": 24,
+              "padding": [
+                14,
+                0,
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "fj4rW",
+                  "name": "Objectif de l’utilisateur",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "e0ohIh",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Objectif de l’utilisateur"
+                    },
+                    {
+                      "type": "text",
+                      "id": "aI8uJ",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Constater la prise en compte de sa décision et le nouvel avancement.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "VDPxz",
+                  "name": "Exigences couvertes",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "TaCYM",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Exigences couvertes"
+                    },
+                    {
+                      "type": "text",
+                      "id": "nk9Rw",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "US4 : décision horodatée (« Validé le 15/12/2026 »), avancement recalculé, équipe de l’ESN prévenue.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "U4CkX",
+                  "name": "Accessibilité",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "bD6NB",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Accessibilité"
+                    },
+                    {
+                      "type": "text",
+                      "id": "TIriK",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Succès annoncé par une zone role=\"status\" sans déplacer le focus ; nouvel avancement donné en texte (3/5 · 60 %).",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "XUYsA",
+              "name": "Pied de planche",
+              "fill": "#52525B",
+              "fontFamily": "$police",
+              "fontSize": 11,
+              "fontWeight": "400",
+              "content": "Cockpit · Maquettes V1 · planche 12 sur 17"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "R1oYzb",
+          "x": 0,
+          "y": 3496,
+          "name": "Planche 13 · Apparence de l’organisation",
+          "theme": {
+            "fidelite": "hd",
+            "esn": "marine"
+          },
+          "width": 1123,
+          "height": 794,
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 40,
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "v97p8t",
+              "name": "En-tête",
+              "width": "fill_container",
+              "gap": 16,
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "vcp3s",
+                  "name": "Titres",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "wQfUe",
+                      "name": "Numéro",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "Figure 13"
+                    },
+                    {
+                      "type": "text",
+                      "id": "OJdcn",
+                      "name": "Titre",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 24,
+                      "fontWeight": "700",
+                      "content": "Apparence de l’organisation"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "wrXmp",
+                  "name": "Utilisateur",
+                  "fill": "#EEF0F3",
+                  "cornerRadius": 999,
+                  "padding": [
+                    6,
+                    12
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "irH2d",
+                      "name": "Libellé",
+                      "fill": "#27272A",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "Administrateur"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "F6ljpu",
+              "name": "Écrans",
+              "width": "fill_container",
+              "height": 510,
+              "gap": 24,
+              "padding": [
+                8,
+                0,
+                0,
+                0
+              ],
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "HdURV",
+                  "name": "Figure 06 · Paramètres, apparence de l’organisation",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "jwbgi",
+                      "name": "06 · Paramètres, apparence de l’organisation",
+                      "width": 604,
+                      "height": 462,
+                      "stroke": "#D3D7DD",
+                      "strokeWidth": 1,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "exports/png/hd/administrateur/06-parametres-apparence-de-l-organisation.png",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": 8,
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "SO5qk",
+                      "name": "Nom de l’écran",
+                      "width": "fill_container",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "textAlign": "center",
+                      "content": "06 · Paramètres, apparence de l’organisation",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "gnFPJ",
+              "name": "Légende",
+              "width": "fill_container",
+              "height": "fill_container",
+              "stroke": "#DCDFE4",
+              "strokeWidth": {
+                "top": 1
+              },
+              "gap": 24,
+              "padding": [
+                14,
+                0,
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "tKtUW",
+                  "name": "Objectif de l’utilisateur",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "GCCSI",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Objectif de l’utilisateur"
+                    },
+                    {
+                      "type": "text",
+                      "id": "pBADf",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Appliquer le logo et les couleurs de l’ESN à l’espace interne et au portail.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "TIKdv",
+                  "name": "Exigences couvertes",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "DomBt",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Exigences couvertes"
+                    },
+                    {
+                      "type": "text",
+                      "id": "VZrJV",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "US6 : PNG ou WebP de 256 Kio au plus ; réservé à l’administrateur.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Ednkr",
+                  "name": "Accessibilité",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "c7i6f",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Accessibilité"
+                    },
+                    {
+                      "type": "text",
+                      "id": "uoSWi",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Contraste calculé et affiché, assombrissement automatique, aperçu du portail.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "Z0NsS",
+              "name": "Pied de planche",
+              "fill": "#52525B",
+              "fontFamily": "$police",
+              "fontSize": 11,
+              "fontWeight": "400",
+              "content": "Cockpit · Maquettes V1 · planche 13 sur 17"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "gprcy",
+          "x": 1203,
+          "y": 3496,
+          "name": "Planche 14 · Modules de l’organisation",
+          "theme": {
+            "fidelite": "hd",
+            "esn": "marine"
+          },
+          "width": 1123,
+          "height": 794,
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 40,
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "C1Jq5B",
+              "name": "En-tête",
+              "width": "fill_container",
+              "gap": 16,
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "m5iZHz",
+                  "name": "Titres",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "W8Ene3",
+                      "name": "Numéro",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "Figure 14"
+                    },
+                    {
+                      "type": "text",
+                      "id": "lXjNW",
+                      "name": "Titre",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 24,
+                      "fontWeight": "700",
+                      "content": "Modules de l’organisation"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "STQMM",
+                  "name": "Utilisateur",
+                  "fill": "#EEF0F3",
+                  "cornerRadius": 999,
+                  "padding": [
+                    6,
+                    12
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "RVRGc",
+                      "name": "Libellé",
+                      "fill": "#27272A",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "Administrateur"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "YZL97",
+              "name": "Écrans",
+              "width": "fill_container",
+              "height": 510,
+              "gap": 24,
+              "padding": [
+                8,
+                0,
+                0,
+                0
+              ],
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Blczz",
+                  "name": "Figure 07 · Paramètres, modules de l’organisation",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "MEyCJ",
+                      "name": "07 · Paramètres, modules de l’organisation",
+                      "width": 604,
+                      "height": 462,
+                      "stroke": "#D3D7DD",
+                      "strokeWidth": 1,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "exports/png/hd/administrateur/07-parametres-modules-de-l-organisation.png",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": 8,
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "SanDl",
+                      "name": "Nom de l’écran",
+                      "width": "fill_container",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "textAlign": "center",
+                      "content": "07 · Paramètres, modules de l’organisation",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "FZSIr",
+              "name": "Légende",
+              "width": "fill_container",
+              "height": "fill_container",
+              "stroke": "#DCDFE4",
+              "strokeWidth": {
+                "top": 1
+              },
+              "gap": 24,
+              "padding": [
+                14,
+                0,
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "F87Nv",
+                  "name": "Objectif de l’utilisateur",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "xoZJz",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Objectif de l’utilisateur"
+                    },
+                    {
+                      "type": "text",
+                      "id": "yAO9y",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Activer ou désactiver un module sans supprimer de données.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "gnevx",
+                  "name": "Exigences couvertes",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "y8MWRC",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Exigences couvertes"
+                    },
+                    {
+                      "type": "text",
+                      "id": "QE2ws",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "US7 (#49) : réservé à l’administrateur, inscrit au journal d’audit.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "h3FIzl",
+                  "name": "Accessibilité",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "VNxBo",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Accessibilité"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jMSVn",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Interrupteur role=\"switch\" avec aria-checked ; désactivation confirmée puis annoncée (role=\"status\").",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "jdvl1",
+              "name": "Pied de planche",
+              "fill": "#52525B",
+              "fontFamily": "$police",
+              "fontSize": 11,
+              "fontWeight": "400",
+              "content": "Cockpit · Maquettes V1 · planche 14 sur 17"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "zOKQK",
+          "x": 2406,
+          "y": 3496,
+          "name": "Planche 15 · Annotations RGAA, portail",
+          "theme": {
+            "fidelite": "hd",
+            "esn": "marine"
+          },
+          "width": 1123,
+          "height": 794,
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 40,
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "FpwPj",
+              "name": "En-tête",
+              "width": "fill_container",
+              "gap": 16,
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "rRq2P",
+                  "name": "Titres",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "XU7NN",
+                      "name": "Numéro",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "Figure 15"
+                    },
+                    {
+                      "type": "text",
+                      "id": "QB5yh",
+                      "name": "Titre",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 24,
+                      "fontWeight": "700",
+                      "content": "Annotations RGAA, portail"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "E99ic",
+                  "name": "Utilisateur",
+                  "fill": "#EEF0F3",
+                  "cornerRadius": 999,
+                  "padding": [
+                    6,
+                    12
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ZoxFF",
+                      "name": "Libellé",
+                      "fill": "#27272A",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "Client invité"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Q7kUE4",
+              "name": "Écrans",
+              "width": "fill_container",
+              "height": 510,
+              "gap": 24,
+              "padding": [
+                8,
+                0,
+                0,
+                0
+              ],
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "M4sFh",
+                  "name": "Figure 04 · Annotations RGAA",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "p8Mxq",
+                      "name": "04 · Annotations RGAA",
+                      "width": 832,
+                      "height": 462,
+                      "stroke": "#D3D7DD",
+                      "strokeWidth": 1,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "exports/png/rgaa/client-invite/04-annotations-rgaa.png",
+                        "mode": "cover",
+                        "transform": [
+                          1,
+                          0,
+                          0,
+                          1.3020833333333333,
+                          0,
+                          0
+                        ]
+                      },
+                      "cornerRadius": 8,
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "PGiAu",
+                      "name": "Nom de l’écran",
+                      "width": "fill_container",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "textAlign": "center",
+                      "content": "04 · Annotations RGAA",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "C9WW9",
+              "name": "Légende",
+              "width": "fill_container",
+              "height": "fill_container",
+              "stroke": "#DCDFE4",
+              "strokeWidth": {
+                "top": 1
+              },
+              "gap": 24,
+              "padding": [
+                14,
+                0,
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "bNIEx",
+                  "name": "Objectif de l’utilisateur",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "DbGbg",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Objectif de l’utilisateur"
+                    },
+                    {
+                      "type": "text",
+                      "id": "u2wLc",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Documenter l’accessibilité du portail avant implémentation.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "qsc4S",
+                  "name": "Exigences couvertes",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "QZ5p3",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Exigences couvertes"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Iopco",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "RGAA 4.1.2, exigences non fonctionnelles d’accessibilité.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "gLmH7",
+                  "name": "Accessibilité",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "W8m4rs",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Accessibilité"
+                    },
+                    {
+                      "type": "text",
+                      "id": "wd7WB",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Lien d’évitement, ordre de tabulation, titres h1 et h2, avancement doublé d’un texte, zone aria-live pour les statuts.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "XOWkO",
+              "name": "Pied de planche",
+              "fill": "#52525B",
+              "fontFamily": "$police",
+              "fontSize": 11,
+              "fontWeight": "400",
+              "content": "Cockpit · Maquettes V1 · planche 15 sur 17"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "A5Hbq",
+          "x": 0,
+          "y": 4370,
+          "name": "Planche 16 · Annotations RGAA, décision",
+          "theme": {
+            "fidelite": "hd",
+            "esn": "marine"
+          },
+          "width": 1123,
+          "height": 794,
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 40,
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "osj3L",
+              "name": "En-tête",
+              "width": "fill_container",
+              "gap": 16,
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Wn0TJ",
+                  "name": "Titres",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "dmlrC",
+                      "name": "Numéro",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "Figure 16"
+                    },
+                    {
+                      "type": "text",
+                      "id": "NpmYa",
+                      "name": "Titre",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 24,
+                      "fontWeight": "700",
+                      "content": "Annotations RGAA, décision"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Qx25n",
+                  "name": "Utilisateur",
+                  "fill": "#EEF0F3",
+                  "cornerRadius": 999,
+                  "padding": [
+                    6,
+                    12
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ZkIHz",
+                      "name": "Libellé",
+                      "fill": "#27272A",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "Client invité"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ttUXe",
+              "name": "Écrans",
+              "width": "fill_container",
+              "height": 510,
+              "gap": 24,
+              "padding": [
+                8,
+                0,
+                0,
+                0
+              ],
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "j7MTRb",
+                  "name": "Figure 05 · Annotations RGAA",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ecJ9A",
+                      "name": "05 · Annotations RGAA",
+                      "width": 712,
+                      "height": 462,
+                      "stroke": "#D3D7DD",
+                      "strokeWidth": 1,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "exports/png/rgaa/client-invite/05-annotations-rgaa.png",
+                        "mode": "cover",
+                        "transform": [
+                          1,
+                          0,
+                          0,
+                          1.1144130757800892,
+                          0,
+                          0
+                        ]
+                      },
+                      "cornerRadius": 8,
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "iROvp",
+                      "name": "Nom de l’écran",
+                      "width": "fill_container",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "textAlign": "center",
+                      "content": "05 · Annotations RGAA",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "X4dhk9",
+              "name": "Légende",
+              "width": "fill_container",
+              "height": "fill_container",
+              "stroke": "#DCDFE4",
+              "strokeWidth": {
+                "top": 1
+              },
+              "gap": 24,
+              "padding": [
+                14,
+                0,
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "CqRtA",
+                  "name": "Objectif de l’utilisateur",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "v4MQQ",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Objectif de l’utilisateur"
+                    },
+                    {
+                      "type": "text",
+                      "id": "neAS8",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Documenter l’accessibilité de la décision sur un livrable.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "zRKNy",
+                  "name": "Exigences couvertes",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "WdRfy",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Exigences couvertes"
+                    },
+                    {
+                      "type": "text",
+                      "id": "nLEVE",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "RGAA 4.1.2 ; US4 et US5.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "BBixp",
+                  "name": "Accessibilité",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "WtNGM",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Accessibilité"
+                    },
+                    {
+                      "type": "text",
+                      "id": "s1ORI",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Décision atteinte en deux tabulations, focus déplacé vers la confirmation, avancement « si vous validez » énoncé.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "kHV7a",
+              "name": "Pied de planche",
+              "fill": "#52525B",
+              "fontFamily": "$police",
+              "fontSize": 11,
+              "fontWeight": "400",
+              "content": "Cockpit · Maquettes V1 · planche 16 sur 17"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "w5M0WP",
+          "x": 1203,
+          "y": 4370,
+          "name": "Planche 17 · Annotations RGAA, erreur de saisie",
+          "theme": {
+            "fidelite": "hd",
+            "esn": "marine"
+          },
+          "width": 1123,
+          "height": 794,
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 40,
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "J6cKFU",
+              "name": "En-tête",
+              "width": "fill_container",
+              "gap": 16,
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "r7QwPx",
+                  "name": "Titres",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "eMSvp",
+                      "name": "Numéro",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "content": "Figure 17"
+                    },
+                    {
+                      "type": "text",
+                      "id": "P38AZ2",
+                      "name": "Titre",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 24,
+                      "fontWeight": "700",
+                      "content": "Annotations RGAA, erreur de saisie"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "IJb6D",
+                  "name": "Utilisateur",
+                  "fill": "#EEF0F3",
+                  "cornerRadius": 999,
+                  "padding": [
+                    6,
+                    12
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "TWRO3",
+                      "name": "Libellé",
+                      "fill": "#27272A",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "Client invité"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "cT9tg",
+              "name": "Écrans",
+              "width": "fill_container",
+              "height": 510,
+              "gap": 24,
+              "padding": [
+                8,
+                0,
+                0,
+                0
+              ],
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "c2PvsA",
+                  "name": "Figure 05c · Annotations RGAA, erreur de saisie",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Y78Sop",
+                      "name": "05c · Annotations RGAA, erreur de saisie",
+                      "width": 712,
+                      "height": 462,
+                      "stroke": "#D3D7DD",
+                      "strokeWidth": 1,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "exports/png/rgaa/client-invite/05c-annotations-rgaa-erreur-de-saisie.png",
+                        "mode": "cover",
+                        "transform": [
+                          1,
+                          0,
+                          0,
+                          1.1144130757800892,
+                          0,
+                          0
+                        ]
+                      },
+                      "cornerRadius": 8,
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "PWofm",
+                      "name": "Nom de l’écran",
+                      "width": "fill_container",
+                      "fill": "#52525B",
+                      "fontFamily": "$police",
+                      "fontSize": 11,
+                      "fontWeight": "500",
+                      "textAlign": "center",
+                      "content": "05c · Annotations RGAA, erreur de saisie",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "k49L16",
+              "name": "Légende",
+              "width": "fill_container",
+              "height": "fill_container",
+              "stroke": "#DCDFE4",
+              "strokeWidth": {
+                "top": 1
+              },
+              "gap": 24,
+              "padding": [
+                14,
+                0,
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "W3SlXK",
+                  "name": "Objectif de l’utilisateur",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "dXHTo",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Objectif de l’utilisateur"
+                    },
+                    {
+                      "type": "text",
+                      "id": "cKyO7",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "Documenter la gestion de l’erreur de motif.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "y8rQY2",
+                  "name": "Exigences couvertes",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "FPPL7",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Exigences couvertes"
+                    },
+                    {
+                      "type": "text",
+                      "id": "K33XEc",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "RGAA 4.1.2 ; US5.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "F3M2Mg",
+                  "name": "Accessibilité",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "cCJRL",
+                      "name": "Intitulé",
+                      "fill": "#18181B",
+                      "fontFamily": "$police",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "content": "Accessibilité"
+                    },
+                    {
+                      "type": "text",
+                      "id": "IDlq4",
+                      "name": "Texte",
+                      "width": "fill_container",
+                      "fill": "#3F3F46",
+                      "fontFamily": "$police",
+                      "fontSize": 13,
+                      "fontWeight": "400",
+                      "lineHeight": 1.4,
+                      "content": "aria-invalid et aria-describedby, message commençant par « Erreur : », focus rendu au champ (RGAA 11.11).",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "n8TYpr",
+              "name": "Pied de planche",
+              "fill": "#52525B",
+              "fontFamily": "$police",
+              "fontSize": 11,
+              "fontWeight": "400",
+              "content": "Cockpit · Maquettes V1 · planche 17 sur 17"
+            }
+          ]
+        }
+      ]
     }
   ],
   "themes": {

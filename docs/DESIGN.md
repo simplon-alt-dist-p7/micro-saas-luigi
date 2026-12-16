@@ -277,6 +277,7 @@ La source de référence des maquettes est le fichier pen.dev `docs/maquettes/co
 - **Accessibilité (RGAA)** : écrans annotés (ordre de tabulation, structure, noms accessibles, erreurs) ;
 - **Wireframes** : tous les écrans des maquettes HD (ordinateur, états et mobile), hors démonstration des thèmes, avec le thème `fidelite: wireframe` ;
 - **Parcours** : schéma d’enchaînement des écrans ;
+- **Dossier** : 17 planches A4 paysage (écrans, utilisateur, exigences couvertes et points d’accessibilité) destinées au dossier de projet ;
 - **Propositions mobile** et **Navigation évolutive** : options étudiées, intégration des futurs modules et liste de contrôle d’accessibilité des nouvelles fonctionnalités.
 
 Les pages Maquettes HD, Wireframes et Accessibilité regroupent les écrans par utilisateur, chaque écran mobile étant placé à côté de l’écran d’ordinateur correspondant :
