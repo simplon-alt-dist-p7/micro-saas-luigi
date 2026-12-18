@@ -92,8 +92,9 @@
   <text x="800" y="351" class="usecase-text">Créer une mission</text>
   <text x="800" y="373" class="usecase-text">et définir ses livrables</text>
   <ellipse cx="800" cy="475" rx="150" ry="54" class="usecase"/>
-  <text x="800" y="470" class="usecase-text">Soumettre un livrable</text>
-  <text x="800" y="492" class="usecase-text">à validation</text>
+  <text x="800" y="459" class="issue">#50</text>
+  <text x="800" y="481" class="usecase-text">Soumettre un livrable</text>
+  <text x="800" y="503" class="usecase-text">à validation</text>
   <ellipse cx="800" cy="740" rx="150" ry="54" class="usecase"/>
   <text x="800" y="735" class="usecase-text">Consulter l’historique</text>
   <text x="800" y="757" class="usecase-text">de la mission</text>

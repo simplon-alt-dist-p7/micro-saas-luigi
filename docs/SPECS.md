@@ -24,16 +24,17 @@ Ces spécifications décrivent des comportements métier observables. Elles ne p
 
 ### Statuts d’une tâche interne
 
-- `À faire`
-- `En cours`
-- `Terminé`
+- `À faire` (`todo`)
+- `En cours` (`in_progress`)
+- `Terminé` (`done`)
 
 ### Statuts d’un livrable
 
-- `Brouillon` : le livrable est préparé par l’équipe.
-- `À valider` : le chef de projet attend une décision du client.
-- `À réviser` : le client a demandé une correction motivée.
-- `Validé` : le client a accepté le livrable.
+- `Brouillon` (`draft`) : le livrable est prévu, mais son travail n’a pas commencé.
+- `En préparation` (`in_progress`) : l’équipe produit le livrable.
+- `À valider` (`to_validate`) : le chef de projet attend une décision du client.
+- `À réviser` (`to_revise`) : le client a demandé une correction motivée.
+- `Validé` (`validated`) : le client a accepté le livrable.
 
 ### Progression d’une mission
 
@@ -230,6 +231,35 @@ Fonctionnalité: Activation des modules d’une organisation
     Alors la modification est refusée
 ```
 
+### US8 — Soumettre un livrable à validation (#50)
+
+> En tant que chef de projet, je veux soumettre un livrable à validation, afin que le client puisse décider.
+
+```gherkin
+# language: fr
+Fonctionnalité: Soumission d’un livrable à validation
+
+  Scénario: Soumettre un livrable prêt
+    Étant donné un livrable au statut « Brouillon », « En préparation » ou « À réviser »
+    Et un chef de projet autorisé sur sa mission
+    Quand il soumet ce livrable à validation
+    Alors le livrable passe au statut « À valider »
+    Et le changement est ajouté à l’historique avec son auteur et sa date
+    Et le client invité de la mission voit le livrable en attente de décision
+
+  Scénario: Refuser la soumission par un collaborateur
+    Étant donné un collaborateur authentifié sur la mission
+    Quand il tente de soumettre un livrable à validation
+    Alors la soumission est refusée
+    Et le statut du livrable reste inchangé
+
+  Scénario: Refuser la soumission d’un livrable déjà soumis ou validé
+    Étant donné un livrable au statut « À valider » ou « Validé »
+    Quand le chef de projet tente de le soumettre
+    Alors la soumission est refusée
+    Et le statut du livrable reste inchangé
+```
+
 ## 5. Règles transverses
 
 ```gherkin
@@ -274,3 +304,4 @@ Fonctionnalité: Traçabilité des décisions
 | US5 (#32) | Demander une révision avec un motif | Motif absent | Demander une révision motivée |
 | US6 (#47) | Appliquer le logo et la couleur principale | Logo non conforme ou rôle non administrateur | Personnaliser l’apparence de l’organisation |
 | US7 (#49) | Désactiver un module sans perdre ses données | Rôle non administrateur ou module désactivé | Activer ou désactiver un module |
+| US8 (#50) | Soumettre un livrable prêt | Rôle collaborateur ou livrable déjà soumis | Soumettre un livrable à validation |

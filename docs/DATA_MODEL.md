@@ -95,7 +95,7 @@ Un événement d’audit appartient toujours à une organisation. Son acteur est
 | organizations.logo_type | image/png, image/webp |
 | organization_modules.module_key | missions |
 | missions.status | draft, active, completed, archived |
-| tasks.status | backlog, todo, in_progress, done |
+| tasks.status | todo, in_progress, done |
 | deliverables.status | draft, in_progress, to_validate, validated, to_revise |
 
 Les libellés techniques restent en anglais dans la base. L’interface fournit leur traduction française.

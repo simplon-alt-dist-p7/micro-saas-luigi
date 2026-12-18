@@ -178,13 +178,13 @@ create table tasks (
   assignee_membership_id bigint,
   title text not null check (char_length(btrim(title)) between 1 and 200),
   description text,
-  status text not null default 'backlog',
+  status text not null default 'todo',
   position bigint not null default 0 check (position >= 0),
   due_date date,
   created_at timestamptz not null default now(),
   updated_at timestamptz not null default now(),
   constraint tasks_status_ck
-    check (status in ('backlog', 'todo', 'in_progress', 'done')),
+    check (status in ('todo', 'in_progress', 'done')),
   constraint tasks_mission_fk
     foreign key (organization_id, mission_id)
     references missions (organization_id, mission_id)
@@ -213,9 +213,9 @@ create table task_status_changes (
   new_status text not null,
   changed_at timestamptz not null default now(),
   constraint task_status_changes_previous_status_ck
-    check (previous_status in ('backlog', 'todo', 'in_progress', 'done')),
+    check (previous_status in ('todo', 'in_progress', 'done')),
   constraint task_status_changes_new_status_ck
-    check (new_status in ('backlog', 'todo', 'in_progress', 'done')),
+    check (new_status in ('todo', 'in_progress', 'done')),
   constraint task_status_changes_transition_ck
     check (previous_status <> new_status),
   constraint task_status_changes_task_fk
