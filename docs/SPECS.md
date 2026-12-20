@@ -2,8 +2,8 @@
 
 | Information | Valeur |
 | --- | --- |
-| Version | 0.2 |
-| Date | 14 décembre 2026 |
+| Version | 0.3 |
+| Date | 15 décembre 2026 |
 | Statut | Spécifications de la V1 |
 | Epic | #41 — Spécifications & architecture |
 
@@ -15,25 +15,26 @@ Ces spécifications décrivent des comportements métier observables. Elles ne p
 
 ## 2. Acteurs
 
-- **Administrateur :** gère l’organisation, ses utilisateurs et ses clients.
+- **Administrateur :** gère l’organisation, ses utilisateurs et ses clients, son apparence et ses modules activés.
 - **Chef de projet :** crée les missions et livrables, organise le travail interne et soumet les livrables.
-- **Collaborateur :** consulte et met à jour les tâches internes auxquelles il est autorisé à accéder.
+- **Collaborateur :** consulte les tâches internes des missions auxquelles il est rattaché et met à jour celles qui lui sont assignées.
 - **Client invité :** consulte uniquement les missions auxquelles il est rattaché et répond aux demandes de validation.
 
 ## 3. Vocabulaire métier
 
 ### Statuts d’une tâche interne
 
-- `À faire`
-- `En cours`
-- `Terminé`
+- `À faire` (`todo`)
+- `En cours` (`in_progress`)
+- `Terminé` (`done`)
 
 ### Statuts d’un livrable
 
-- `Brouillon` : le livrable est préparé par l’équipe.
-- `À valider` : le chef de projet attend une décision du client.
-- `À réviser` : le client a demandé une correction motivée.
-- `Validé` : le client a accepté le livrable.
+- `Brouillon` (`draft`) : le livrable est prévu, mais son travail n’a pas commencé.
+- `En préparation` (`in_progress`) : l’équipe produit le livrable.
+- `À valider` (`to_validate`) : le chef de projet attend une décision du client.
+- `À réviser` (`to_revise`) : le client a demandé une correction motivée.
+- `Validé` (`validated`) : le client a accepté le livrable.
 
 ### Progression d’une mission
 
@@ -173,7 +174,7 @@ Fonctionnalité: Personnalisation de l’apparence d’une organisation
 
   Scénario: Appliquer le logo et la couleur principale
     Étant donné un administrateur authentifié
-    Quand il enregistre un logo PNG de moins de 256 Kio et une couleur principale au format « #RRGGBB »
+    Quand il enregistre un logo PNG d’au plus 256 Kio et une couleur principale au format « #RRGGBB »
     Alors le thème est enregistré pour son organisation
     Et un client invité de cette organisation voit ce logo et cette couleur dans son portail
     Et une modification de l’apparence est ajoutée au journal d’audit
@@ -197,6 +198,68 @@ Fonctionnalité: Personnalisation de l’apparence d’une organisation
     Et le thème existant reste inchangé
 ```
 
+### US7 — Activer ou désactiver un module (#49)
+
+> En tant qu’administrateur, je veux choisir les modules disponibles pour mon organisation, afin de ne proposer à mon équipe et à mes clients que les fonctionnalités que nous utilisons.
+
+```gherkin
+# language: fr
+Fonctionnalité: Activation des modules d’une organisation
+
+  Scénario: Désactiver un module sans perdre ses données
+    Étant donné un administrateur authentifié
+    Et le module Missions activé avec des missions existantes
+    Quand il désactive le module Missions et confirme
+    Alors l’accès au module disparaît de la navigation de l’équipe et du portail client
+    Et les missions existantes sont conservées
+    Et le changement est ajouté au journal d’audit
+
+  Scénario: Réactiver un module
+    Étant donné le module Missions désactivé
+    Quand l’administrateur le réactive
+    Alors les missions existantes sont de nouveau accessibles selon les droits habituels
+
+  Scénario: Refuser l’accès à un module désactivé
+    Étant donné le module Missions désactivé
+    Quand un utilisateur de l’organisation appelle l’API du module Missions
+    Alors la requête est refusée
+    Et aucune donnée du module n’est renvoyée
+
+  Scénario: Refuser l’activation à un rôle non administrateur
+    Étant donné un chef de projet authentifié
+    Quand il tente de modifier l’activation d’un module
+    Alors la modification est refusée
+```
+
+### US8 — Soumettre un livrable à validation (#50)
+
+> En tant que chef de projet, je veux soumettre un livrable à validation, afin que le client puisse décider.
+
+```gherkin
+# language: fr
+Fonctionnalité: Soumission d’un livrable à validation
+
+  Scénario: Soumettre un livrable prêt
+    Étant donné un livrable au statut « Brouillon », « En préparation » ou « À réviser »
+    Et un chef de projet autorisé sur sa mission
+    Quand il soumet ce livrable à validation
+    Alors le livrable passe au statut « À valider »
+    Et le changement est ajouté à l’historique avec son auteur et sa date
+    Et le client invité de la mission voit le livrable en attente de décision
+
+  Scénario: Refuser la soumission par un collaborateur
+    Étant donné un collaborateur authentifié sur la mission
+    Quand il tente de soumettre un livrable à validation
+    Alors la soumission est refusée
+    Et le statut du livrable reste inchangé
+
+  Scénario: Refuser la soumission d’un livrable déjà soumis ou validé
+    Étant donné un livrable au statut « À valider » ou « Validé »
+    Quand le chef de projet tente de le soumettre
+    Alors la soumission est refusée
+    Et le statut du livrable reste inchangé
+```
+
 ## 5. Règles transverses
 
 ```gherkin
@@ -208,7 +271,10 @@ Fonctionnalité: Cloisonnement des organisations
     Quand chacun consulte ou modifie une ressource métier
     Alors chacun accède uniquement aux ressources de son organisation
     Et l’identifiant d’une ressource externe ne permet pas de contourner ce cloisonnement
+```
 
+```gherkin
+# language: fr
 Fonctionnalité: Traçabilité des décisions
 
   Scénario: Conserver une transition de statut
@@ -225,15 +291,17 @@ Fonctionnalité: Traçabilité des décisions
 - Les mises à jour utiles sont diffusées en temps réel sans interrogation fréquente du serveur.
 - Les listes sont paginées et ne renvoient que les données nécessaires au rôle courant.
 - Les erreurs d’autorisation ne révèlent pas l’existence d’une ressource d’une autre organisation.
-- Le parcours principal reste utilisable au clavier et vise la conformité RGAA 4.1.
+- Le parcours principal reste utilisable au clavier et vise la conformité RGAA 4.1.2.
 
 ## 7. Matrice de traçabilité
 
 | User Story | Scénario principal | Cas d’erreur principal | Cas d’utilisation UML |
 | --- | --- | --- | --- |
-| #8 | Créer une mission comportant des livrables | Mission sans livrable | Créer une mission et définir ses livrables |
-| #6 | Modifier le statut d’une tâche autorisée | Tâche non autorisée | Mettre à jour une tâche interne |
-| #16 | Consulter une mission autorisée | Mission non rattachée | Consulter l’avancement client |
-| #11 | Valider un livrable en attente | Statut incompatible | Valider un livrable |
-| #32 | Demander une révision avec un motif | Motif absent | Demander une révision motivée |
-| #47 | Appliquer le logo et la couleur principale | Logo non conforme ou rôle non administrateur | Personnaliser l’apparence de l’organisation |
+| US1 (#8) | Créer une mission comportant des livrables | Mission sans livrable | Créer une mission et définir ses livrables |
+| US2 (#6) | Modifier le statut d’une tâche autorisée | Tâche non autorisée | Mettre à jour une tâche interne |
+| US3 (#16) | Consulter une mission autorisée | Mission non rattachée | Consulter l’avancement client |
+| US4 (#11) | Valider un livrable en attente | Statut incompatible | Valider un livrable |
+| US5 (#32) | Demander une révision avec un motif | Motif absent | Demander une révision motivée |
+| US6 (#47) | Appliquer le logo et la couleur principale | Logo non conforme ou rôle non administrateur | Personnaliser l’apparence de l’organisation |
+| US7 (#49) | Désactiver un module sans perdre ses données | Rôle non administrateur ou module désactivé | Activer ou désactiver un module |
+| US8 (#50) | Soumettre un livrable prêt | Rôle collaborateur ou livrable déjà soumis | Soumettre un livrable à validation |

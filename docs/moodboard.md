@@ -1,6 +1,6 @@
 # Moodboard — Cockpit « Signal »
 
-> **Note (14 décembre 2026) :** ce moodboard documente la direction « Signal » de la charte v0.1. Elle est remplacée par un socle neutre sur lequel chaque organisation applique son logo et ses couleurs, décrit dans [DESIGN.md](DESIGN.md) v0.3. Le document est conservé pour retracer la démarche ; ses couleurs et la mention de Figma ne s’appliquent plus.
+> **Note (14 décembre 2026) :** ce moodboard documente la direction « Signal » de la charte v0.1. Elle est remplacée par un socle neutre sur lequel chaque organisation applique son logo et ses couleurs, décrit dans [DESIGN.md](DESIGN.md) v0.5. Le document est conservé pour retracer la démarche ; ses couleurs et la mention de Figma ne s’appliquent plus, et la proscription du néomorphisme ci-dessous est levée depuis la v0.4 (relief modéré, avec bordures obligatoires sur les éléments interactifs).
 
 ## Intention générale
 

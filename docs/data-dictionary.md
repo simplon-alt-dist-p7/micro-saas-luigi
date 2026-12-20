@@ -2,8 +2,8 @@
 
 | Information | Valeur |
 | --- | --- |
-| Version | 0.1 |
-| Date | 4 septembre 2026 |
+| Version | 0.3 |
+| Date | 15 décembre 2026 |
 | SGBD cible | PostgreSQL |
 | Périmètre | Fonctionnalités prévues pour la V1 |
 
@@ -36,6 +36,19 @@ Représente une ESN ou une agence utilisant une installation de Cockpit.
 | updated_at | timestamptz | non | — | Date et heure de dernière modification. | 2026-09-04T09:15:00Z |
 
 Contrainte de table : `organizations_logo_pair_check` impose que `logo_type` et `logo_data` soient tous deux renseignés ou tous deux absents. Seul un administrateur de l’organisation peut modifier ces champs (contrôle effectué par l’API) ; chaque modification produit un événement d’audit.
+
+## organization_modules
+
+Indique quels modules fonctionnels sont activés pour une organisation. Le catalogue des modules (nom, icône, routes, permissions) est défini dans le code ; la base ne conserve que l’état d’activation.
+
+| Champ | Type | Null | Clé ou référence | Définition et règle | Exemple |
+| --- | --- | --- | --- | --- | --- |
+| organization_id | bigint | non | PK, FK → organizations | Organisation concernée. | 42 |
+| module_key | text | non | PK, CHECK | Clé du module parmi les modules disponibles. Valeur autorisée en V1 : `missions`. Chaque nouveau module étend la contrainte par une migration. | missions |
+| is_enabled | boolean | non | — | Indique si le module est accessible à l’équipe et aux clients de l’organisation. Valeur initiale : `true`. Désactiver un module masque son accès sans supprimer ses données. | true |
+| updated_at | timestamptz | non | — | Date et heure du dernier changement d’état. | 2026-09-04T10:12:00Z |
+
+Seul un administrateur de l’organisation peut modifier `is_enabled` (contrôle effectué par l’API) ; chaque changement produit un événement d’audit. L’API refuse toute requête vers un module désactivé.
 
 ## users
 
@@ -130,7 +143,7 @@ Représente une tâche affichée dans le Kanban interne d’une mission.
 | assignee_membership_id | bigint | oui | FK composite → organization_memberships | Adhésion responsable de la tâche, si elle est affectée. | 205 |
 | title | text | non | CHECK | Intitulé de 1 à 200 caractères après suppression des espaces périphériques. | Valider les contenus |
 | description | text | oui | — | Détails nécessaires à la réalisation. | Contrôler les textes avec le client. |
-| status | text | non | CHECK | Colonne parmi `backlog`, `todo`, `in_progress`, `done`. Valeur initiale : `backlog`. | in_progress |
+| status | text | non | CHECK | Colonne parmi `todo` (À faire), `in_progress` (En cours), `done` (Terminé). Valeur initiale : `todo`. | in_progress |
 | position | bigint | non | CHECK | Ordre de la carte dans sa colonne, supérieur ou égal à zéro. | 2048 |
 | due_date | date | oui | — | Échéance civile de la tâche. | 2026-09-18 |
 | created_at | timestamptz | non | — | Date et heure de création. | 2026-09-04T09:10:00Z |
@@ -162,7 +175,7 @@ Représente un livrable attendu ou soumis dans une mission.
 | title | text | non | CHECK | Intitulé de 1 à 200 caractères après suppression des espaces périphériques. | Maquette du tableau de bord |
 | description | text | oui | — | Description du résultat attendu. | Écrans desktop et mobile finalisés. |
 | reference_url | text | oui | — | Adresse externe du fichier ou de la ressource ; le binaire n’est pas stocké dans la V1. | https://files.example.fr/maquette |
-| status | text | non | CHECK | État parmi `draft`, `in_progress`, `to_validate`, `validated`, `to_revise`. Valeur initiale : `draft`. | to_validate |
+| status | text | non | CHECK | État parmi `draft` (Brouillon), `in_progress` (En préparation), `to_validate` (À valider), `validated` (Validé), `to_revise` (À réviser). Valeur initiale : `draft`. | to_validate |
 | version | integer | non | CHECK | Numéro de version supérieur ou égal à 1. | 2 |
 | due_date | date | oui | — | Échéance civile du livrable. | 2026-09-25 |
 | submitted_at | timestamptz | oui | CHECK | Date de soumission ; obligatoire lorsque le statut est `to_validate`. | 2026-09-20T14:00:00Z |

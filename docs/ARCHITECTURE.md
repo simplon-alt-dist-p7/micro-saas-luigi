@@ -2,8 +2,8 @@
 
 | Information | Valeur |
 | --- | --- |
-| Version | 0.1 |
-| Date | 2 septembre 2026 |
+| Version | 0.2 |
+| Date | 15 décembre 2026 |
 | Statut | Architecture logique de Phase 1 |
 | Périmètre | V1 définie dans le PRD |
 
@@ -131,8 +131,22 @@ PostgreSQL applique les contraintes finales. Les migrations SQL sont versionnée
 | Travail interne | Kanban et tâches non visibles du client | tâche, assignation, ordre |
 | Livrables et validations | soumission, validation, révision et progression | livrable, décision |
 | Audit | historique immuable des transitions métier | événement d’audit |
+| Apparence de l’organisation | logo, couleurs et style de navigation appliqués à l’espace interne et au portail | organisation (logo, brand_color, accent_color, nav_style) |
+| Modules de l’organisation | catalogue des modules, activation par organisation, garde d’accès | activation de module |
 
 Chaque module possède ses règles et ses repositories. Une route ne lit pas directement les tables appartenant à un autre module sans passer par son contrat applicatif.
+
+### Coquille commune et modules fonctionnels
+
+Cockpit distingue le **socle**, toujours présent, des **modules fonctionnels**, activables par organisation.
+
+- **Socle :** identité et organisations, clients, équipe, apparence, modules de l’organisation, audit, accueil transverse et navigation.
+- **Module Missions (V1) :** missions, travail interne, livrables et validations.
+- **Modules futurs :** par exemple un espace documentaire, ajoutés sans modifier le socle.
+
+Chaque module fonctionnel déclare un **manifeste** dans `packages/contracts` : clé (`missions`), nom, icône, routes du frontend, préfixe d’API, permissions par rôle et contributions à l’accueil transverse (éléments « À traiter », résultats de la palette « Aller à… »). Le frontend construit la navigation et l’accueil à partir des manifestes des modules activés ; le backend enregistre les routes de chaque module derrière une garde commune qui vérifie, pour l’organisation de la session, que le module est activé dans `organization_modules`. Une requête vers un module désactivé est refusée sans révéler ses données.
+
+La structure cible de Phase 2 s’en trouve précisée : `apps/web/src/modules/<clé>/` et `apps/api/src/modules/<clé>/` pour chaque module fonctionnel, le socle restant dans `apps/*/src/core/`.
 
 ## 7. Flux critiques
 
@@ -178,7 +192,7 @@ Ces mesures sont inspirées des bonnes pratiques de l’ANSSI ; elles ne constit
 - Fastify valide toutes les entrées avec des schémas stricts et rejette les propriétés inconnues.
 - Les identifiants, longueurs, formats et transitions de statut sont contrôlés avant toute écriture.
 - Les réponses utilisent des DTO dédiés ; une entité interne n’est jamais sérialisée directement vers le client.
-- La taille du corps HTTP est limitée à 1 Mio pour la V1, qui n’héberge pas de fichiers.
+- La taille du corps HTTP est limitée à 1 Mio pour la V1, qui n’héberge que le logo de l’organisation (256 Kio au maximum).
 
 ### Authentification et sessions
 
@@ -263,4 +277,4 @@ Ces composants seront ajoutés sur preuve d’un besoin. Fastify reste l’API p
 - mesurer le nombre de connexions WebSocket supporté par une instance ;
 - réaliser une installation sur un serveur Linux vierge ;
 - sauvegarder puis restaurer une instance complète ;
-- vérifier l’accessibilité du parcours principal selon RGAA 4.1.
+- vérifier l’accessibilité du parcours principal selon RGAA 4.1.2.

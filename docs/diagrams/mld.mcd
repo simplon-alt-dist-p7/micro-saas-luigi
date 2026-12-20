@@ -10,6 +10,7 @@ ORGANIZATION_MEMBERSHIPS: membership_id, #organization_id > ORGANIZATIONS > orga
 MISSION_ACCESSES: organization_id PK FK, _#mission_id > MISSIONS > mission_id, _#membership_id > ORGANIZATION_MEMBERSHIPS > membership_id, granted_at
 :
 
+ORGANIZATION_MODULES: #organization_id > ORGANIZATIONS > organization_id, _module_key, is_enabled, updated_at
 ORGANIZATIONS: organization_id, name, brand_color, accent_color, nav_style, logo_type, logo_data, created_at, updated_at
 CLIENTS: client_id, #organization_id > ORGANIZATIONS > organization_id, name, created_at, updated_at
 MISSIONS: mission_id, organization_id FK, #client_id > CLIENTS > client_id, name, description, status, start_date, due_date, created_at, updated_at

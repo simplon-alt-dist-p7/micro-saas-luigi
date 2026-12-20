@@ -2,8 +2,8 @@
 
 | Information | Valeur |
 | --- | --- |
-| Version | 0.2 |
-| Date | 14 décembre 2026 |
+| Version | 0.3 |
+| Date | 15 décembre 2026 |
 | SGBD cible | PostgreSQL |
 | Périmètre | Ensemble des fonctionnalités prévues pour la V1 |
 
@@ -19,6 +19,7 @@
 | Fonction de la V1 | Entités ou relations principales |
 | --- | --- |
 | Organisations et comptes authentifiés | organization, user_account, organization_membership, session |
+| Modules activés par organisation | organization_module |
 | Apparence propre à chaque organisation | organization (brand_color, accent_color, nav_style, logo_type, logo_data) |
 | Rôles et rattachement client | organization_membership, client, represents |
 | Clients et missions | client, mission |
@@ -34,7 +35,7 @@ Le modèle couvre toute la V1 définie dans le PRD. Il n’ajoute aucune table p
 
 ## 3. Conventions de nommage
 
-- Le MCD utilise des noms conceptuels singuliers en anglais et en capitales.
+- Le MCD utilise des noms conceptuels singuliers en anglais, écrits en capitales dans `diagrams/mcd.mcd` et en minuscules dans ce document.
 - Le MLD et le MPD utilisent des noms de tables pluriels en anglais et en snake_case.
 - Les clés primaires suivent la forme nom_singulier_id.
 - Les clés étrangères reprennent exactement le nom de la clé référencée, sauf lorsqu’un rôle doit être précisé, comme actor_membership_id ou assignee_membership_id.
@@ -61,6 +62,15 @@ mission_accesses associe une adhésion d’organisation à une mission. Le rôle
 
 La progression n’est pas persistée. Elle correspond au nombre de livrables validés divisé par le nombre total de livrables prévus. Ce calcul évite qu’une valeur stockée diverge de l’état réel.
 
+### Modules de l’organisation
+
+Cockpit est un espace de travail modulaire. Le catalogue des modules (clé, nom, icône, routes, permissions) est défini dans le code et versionné avec lui ; la base ne conserve que l’état d’activation par organisation dans `organization_modules`, dont la clé primaire est le couple `(organization_id, module_key)`.
+
+- La V1 ne connaît qu’un module, `missions`, activé par défaut à la création de l’organisation. Chaque nouveau module étend la contrainte `CHECK` de `module_key` par une migration.
+- Désactiver un module ne supprime aucune donnée : les tables du module restent intactes et redeviennent accessibles à la réactivation.
+- Les données propres à un module (missions, tâches, livrables) restent rattachées à l’organisation, et non à l’activation, ce qui évite toute cascade de suppression.
+- La politique RLS de cloisonnement s’applique comme pour les autres tables. La modification est réservée au rôle `admin` par l’API et donne lieu à un événement d’audit.
+
 ### Thème d’organisation
 
 Chaque organisation peut personnaliser l’apparence de son espace et du portail de ses clients : logo, couleur principale, couleur d’accent et style de navigation (`light` ou `brand`). Ces attributs restent dans `organizations`, car ils dépendent uniquement de l’organisation et ne justifient pas une entité distincte en troisième forme normale.
@@ -83,8 +93,9 @@ Un événement d’audit appartient toujours à une organisation. Son acteur est
 | organization_memberships.role | admin, project_manager, collaborator, client_guest |
 | organizations.nav_style | light, brand |
 | organizations.logo_type | image/png, image/webp |
+| organization_modules.module_key | missions |
 | missions.status | draft, active, completed, archived |
-| tasks.status | backlog, todo, in_progress, done |
+| tasks.status | todo, in_progress, done |
 | deliverables.status | draft, in_progress, to_validate, validated, to_revise |
 
 Les libellés techniques restent en anglais dans la base. L’interface fournit leur traduction française.

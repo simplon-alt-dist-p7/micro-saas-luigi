@@ -2,7 +2,7 @@
 
 | Information | Valeur |
 | --- | --- |
-| Version | 0.4 |
+| Version | 0.5 |
 | Date | 15 décembre 2026 |
 | Direction | Socle neutre, thème par organisation (marque blanche) et relief modéré (soft UI) |
 | Périmètre | Interface interne et portail client de la V1 |
@@ -19,7 +19,7 @@ Trois principes orientent les interfaces :
 
 Le socle reçoit un **relief modéré** (soft UI) : les panneaux se détachent du fond par des ombres doubles plutôt que par des bordures, et les zones de dépôt apparaissent en creux. Ce relief organise les plans de lecture sans ajouter de couleur, ce qui le rend compatible avec n’importe quelle charte d’organisation. Il ne porte jamais seul une information ni la reconnaissance d’un élément interactif (voir la section 9).
 
-Les versions précédentes de cette charte (« Signal » en v0.1, « Instrument » en v0.2) imposaient une identité propre à Cockpit. Elles ont été abandonnées : leur palette et leurs polices évoquaient des interfaces génériques et elles entraient en concurrence avec la marque de l’ESN. La v0.3 a posé le socle neutre et le thème d’organisation ; la v0.4 y ajoute le relief et met à jour les couleurs du socle en conséquence.
+Les versions précédentes de cette charte (« Signal » en v0.1, « Instrument » en v0.2) imposaient une identité propre à Cockpit. Elles ont été abandonnées : leur palette et leurs polices évoquaient des interfaces génériques et elles entraient en concurrence avec la marque de l’ESN. La v0.3 a posé le socle neutre et le thème d’organisation ; la v0.4 y ajoute le relief et met à jour les couleurs du socle en conséquence ; la v0.5 prépare la coquille multi-modules (accueil transverse, menu « Plus », paramètres des modules) sans modifier les couleurs.
 
 ## 2. Nom et expression de marque
 
@@ -87,7 +87,7 @@ Chaque badge associe une couleur, une icône et un libellé. Un changement d’�
 
 ## 6. Contrastes vérifiés
 
-Rapports calculés selon la méthode WCAG utilisée par le RGAA 4.1.2, sur les couleurs du socle v0.4 :
+Rapports calculés selon la méthode WCAG utilisée par le RGAA 4.1.2, sur les couleurs du socle (inchangées depuis la v0.4) :
 
 | Combinaison | Rapport |
 | --- | ---: |
@@ -241,7 +241,11 @@ Les motifs suivants sont exclus, car ils alourdissent l’interface ou la renden
 
 L’espace de l’équipe privilégie la densité et l’efficacité : barre latérale étroite, Kanban horizontal et métadonnées compactes. Les tâches, estimations et informations internes y sont visibles selon les permissions, et une mention « Interne, jamais visible du client » le rappelle.
 
-La barre latérale mesure `80 px` et prend la forme d’une pilule flottante en relief, détachée de `16 px` des bords (logo de l’organisation, puis icône et libellé toujours visibles). L’entrée « Missions » ouvre un volet contextuel de `272 px` (favorites, récentes, création) au survol, au focus ou au clic. Le volet s’affiche par-dessus le contenu, reste ouvert tant que le pointeur ou le focus s’y trouve, se ferme avec Échap et peut être épinglé, auquel cas il décale le contenu (RGAA, critère 10.13).
+La barre latérale mesure `80 px` et prend la forme d’une pilule flottante en relief, détachée de `16 px` des bords. Elle contient le logo de l’organisation, puis au plus **cinq accès fixes** à icône et libellé toujours visibles (Accueil, Missions, Clients, Équipe, Plus), et en bas Paramètres et le compte. Cockpit étant modulaire, tout nouveau module apparaît dans le menu **« Plus »**, qui liste les modules activés et les outils (« Aller à… », aide, déclaration d’accessibilité) ; un module très utilisé peut ensuite devenir un accès fixe. La position et l’ordre des accès ne changent jamais d’un écran à l’autre (RGAA, critère 12.2). La palette « Aller à… » (Ctrl ou ⌘ + K) constitue le second système de navigation (critère 12.1).
+
+Les menus et volets s’ouvrent au clic ou au clavier, s’affichent par-dessus le contenu, restent ouverts tant que le pointeur ou le focus s’y trouve, se ferment avec Échap en rendant le focus au bouton d’origine (`aria-expanded`, `aria-controls`, RGAA 10.13).
+
+Sur mobile, la barre latérale devient une barre d’onglets en bas d’écran avec les mêmes cinq accès (Accueil, Missions, Clients, Équipe, Plus). Le Kanban s’affiche une colonne à la fois, par des onglets d’état avec compteurs ; le changement de statut passe par le menu de la carte, le glissement n’étant jamais obligatoire.
 
 ### Portail client
 
@@ -265,13 +269,30 @@ La conformité ne pourra être déclarée qu’après contrôle des maquettes pu
 
 ## 13. Répartition des livrables
 
-Les wireframes, les maquettes haute fidélité et le prototype interactif du parcours principal sont réalisés dans Claude Design, sur la toile « Cockpit — Wireframes V1 » :
+La source de référence des maquettes est le fichier pen.dev `docs/maquettes/cockpit.pen`, versionné dans le dépôt :
 
-- page **Wireframes** : les cinq écrans en basse fidélité, le composant de barre latérale et le schéma d’enchaînement des écrans ;
-- page **Maquettes HD** : les cinq écrans plats en marque blanche (`HD-*-Theme`), les cinq écrans en soft UI (`HD-*-Soft`, version de référence, reliés entre eux en mode prototype), et deux explorations antérieures de l’écran de décision conservées pour retracer la démarche.
+- **Design system** : couleurs, contrastes, thèmes, typographie, relief, rayons, espacements, règles d’usage ;
+- **Composants** : bouton, badge de statut, code livrable, avatar, champ, élément de navigation, carte de tâche, barre latérale, en-tête et pied de page du portail ;
+- **Maquettes HD** : connexion, accueil transverse et écrans 01 à 07 (ordinateur et mobile), vue collaborateur de l’espace mission (03d), états (erreurs, confirmation, validé, menu « Plus » ouvert), démonstration des thèmes Forêt et Violet ;
+- **Accessibilité (RGAA)** : écrans annotés (ordre de tabulation, structure, noms accessibles, erreurs) ;
+- **Wireframes** : tous les écrans des maquettes HD (ordinateur, états et mobile), hors démonstration des thèmes, avec le thème `fidelite: wireframe` ;
+- **Parcours** : schéma d’enchaînement des écrans, puis un storyboard par utilisateur (chef de projet, client invité, collaborateur, administrateur, mobile) où chaque élément cliqué porte un repère numéroté relié par une flèche à l’écran suivant ;
+- **Dossier** : 17 planches A4 paysage (écrans, utilisateur, exigences couvertes et points d’accessibilité) destinées au dossier de projet ;
+- **Propositions mobile** et **Navigation évolutive** : options étudiées, intégration des futurs modules et liste de contrôle d’accessibilité des nouvelles fonctionnalités.
 
-Le fichier Figma « Cockpit — Maquettes HD soft UI » reprend les cinq écrans soft UI en calques modifiables, avec les variables de couleur (collections « Socle » et « Thème ESN »), les styles d’ombre et de texte, et les composants de base (icônes, bouton, badge de statut, code de livrable, avatar, champ, élément de navigation, carte de tâche) :
-[figma.com/design/x9JXBH7vZPwMg0C6tKJ98V](https://www.figma.com/design/x9JXBH7vZPwMg0C6tKJ98V).
+Les pages Maquettes HD, Wireframes et Accessibilité regroupent les écrans par utilisateur, chaque écran mobile étant placé à côté de l’écran d’ordinateur correspondant :
+
+| Utilisateur | Écrans |
+| --- | --- |
+| Commun à tous les rôles | 00 connexion |
+| Chef de projet | 00b accueil, 01 tableau de bord, 02 et 02b création de mission, 03 et 03c espace mission |
+| Collaborateur | 03d espace mission en lecture seule hors de ses tâches : ni création de tâche, ni soumission de livrable |
+| Client invité | 04 portail, 05 à 05d décision sur un livrable, thèmes Forêt et Violet |
+| Administrateur | 06 apparence, 07 modules ; écrans prévus sur ordinateur uniquement |
+
+Les écrans sont exportés en PNG (échelle 1) dans [maquettes/exports/](maquettes/exports/README.md), dans le même classement ; le PDF destiné au dossier se régénère depuis pen.dev et n’est pas versionné.
+
+Les axes de thème `esn` (marine, foret, violet) et `fidelite` (hd, wireframe) appliquent la marque blanche et la basse fidélité sans dupliquer les écrans. pen.dev ne proposant pas de mode prototype, la version cliquable du parcours, destinée à la démonstration, est sur la toile Claude Design « Cockpit — Wireframes V1 » (page « Prototype V1 ») ; le fichier Figma est une étape antérieure conservée pour mémoire.
 
 ## 14. Référence d’accessibilité
 
