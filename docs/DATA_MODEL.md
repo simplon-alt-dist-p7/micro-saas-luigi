@@ -2,8 +2,8 @@
 
 | Information | Valeur |
 | --- | --- |
-| Version | 0.1 |
-| Date | 3 septembre 2026 |
+| Version | 0.2 |
+| Date | 14 décembre 2026 |
 | SGBD cible | PostgreSQL |
 | Périmètre | Ensemble des fonctionnalités prévues pour la V1 |
 
@@ -19,6 +19,7 @@
 | Fonction de la V1 | Entités ou relations principales |
 | --- | --- |
 | Organisations et comptes authentifiés | organization, user_account, organization_membership, session |
+| Apparence propre à chaque organisation | organization (brand_color, accent_color, nav_style, logo_type, logo_data) |
 | Rôles et rattachement client | organization_membership, client, represents |
 | Clients et missions | client, mission |
 | Autorisations par mission | mission_access |
@@ -50,7 +51,7 @@ Les clés primaires utilisent bigint generated always as identity. Cockpit fonct
 
 ### Cloisonnement
 
-Les tables métier portent organization_id dans le MPD. Les clés étrangères composites empêchent une tâche, un livrable ou un accès d’être relié à une ressource d’une autre organisation. Les politiques Row-Level Security utilisent l’organisation placée dans le contexte de la transaction par l’API.
+Les tables métier portent organization_id dans le MPD. Les clés étrangères composites empêchent une tâche, un livrable ou un accès d’être relié à une ressource d’une autre organisation. Les politiques Row-Level Security utilisent l’organisation placée dans le contexte de la transaction par l’API. Lors de la connexion initiale, avant que le contexte d’organisation ne soit connu, la résolution de l’adhésion passe exclusivement par la fonction dédiée `app_private.resolve_login_membership`.
 
 ### Accès aux missions
 
@@ -59,6 +60,15 @@ mission_accesses associe une adhésion d’organisation à une mission. Le rôle
 ### Progression
 
 La progression n’est pas persistée. Elle correspond au nombre de livrables validés divisé par le nombre total de livrables prévus. Ce calcul évite qu’une valeur stockée diverge de l’état réel.
+
+### Thème d’organisation
+
+Chaque organisation peut personnaliser l’apparence de son espace et du portail de ses clients : logo, couleur principale, couleur d’accent et style de navigation (`light` ou `brand`). Ces attributs restent dans `organizations`, car ils dépendent uniquement de l’organisation et ne justifient pas une entité distincte en troisième forme normale.
+
+- Les couleurs sont stockées telles que choisies, au format `#RRGGBB`. La version assombrie qui garantit un contraste de 4,5:1 avec le blanc est calculée à l’affichage et n’est pas persistée, selon le même principe que la progression.
+- Le logo est stocké en base (`bytea`, 256 Kio au maximum) afin d’être couvert par les sauvegardes PostgreSQL et par le cloisonnement RLS, sans dépendre d’un service de stockage externe. Seuls les formats PNG et WebP sont acceptés : le SVG est exclu car il peut embarquer du code exécutable.
+- Les couleurs des statuts de livrables ne sont pas personnalisables, pour que leur signification reste identique d’une organisation à l’autre.
+- La politique RLS existante permet au client invité de lire le thème de l’organisation qui l’a invité. La modification est réservée au rôle `admin` par l’API et donne lieu à un événement d’audit.
 
 ### Historique
 
@@ -71,6 +81,8 @@ Un événement d’audit appartient toujours à une organisation. Son acteur est
 | Attribut | Valeurs |
 | --- | --- |
 | organization_memberships.role | admin, project_manager, collaborator, client_guest |
+| organizations.nav_style | light, brand |
+| organizations.logo_type | image/png, image/webp |
 | missions.status | draft, active, completed, archived |
 | tasks.status | backlog, todo, in_progress, done |
 | deliverables.status | draft, in_progress, to_validate, validated, to_revise |

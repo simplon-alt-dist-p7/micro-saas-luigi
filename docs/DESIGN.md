@@ -2,150 +2,183 @@
 
 | Information | Valeur |
 | --- | --- |
-| Version | 0.1 |
-| Date | 3 septembre 2026 |
-| Direction | Signal |
+| Version | 0.3 |
+| Date | 14 décembre 2026 |
+| Direction | Socle neutre et thème par organisation (marque blanche) |
 | Périmètre | Interface interne et portail client de la V1 |
 
 ## 1. Intention
 
-Cockpit doit inspirer la maîtrise, la clarté et la confiance. L’identité « Signal » traduit le pilotage d’une mission sans reprendre l’accumulation visuelle des plateformes généralistes. Elle privilégie une interface calme, structurée et suffisamment dense pour le travail quotidien d’une petite ESN.
+Cockpit est utilisé par des ESN qui présentent le portail à leurs propres clients. Le client doit reconnaître son prestataire, pas l’outil. L’interface repose donc sur un **socle neutre**, sans identité forte, sur lequel chaque organisation applique **son logo et ses couleurs**.
 
 Trois principes orientent les interfaces :
 
 - rendre immédiatement visibles l’état d’une mission et les actions attendues ;
 - distinguer clairement l’espace de travail interne du portail client ;
-- ne jamais transmettre une information uniquement par la couleur.
+- garantir l’accessibilité quelle que soit la charte de l’organisation : aucune personnalisation ne peut dégrader un contraste ni le sens d’un statut.
+
+Les versions précédentes de cette charte (« Signal » en v0.1, « Instrument » en v0.2) imposaient une identité propre à Cockpit. Elles ont été abandonnées : leur palette et leurs polices évoquaient des interfaces génériques et elles entraient en concurrence avec la marque de l’ESN.
 
 ## 2. Nom et expression de marque
 
-Le produit s’appelle **Cockpit**.
-
-La signature recommandée est : **« Vos missions, clairement. »**
+Le produit s’appelle **Cockpit**. Il n’apparaît dans le portail client que sous la forme d’une mention discrète en pied de page : « Propulsé par Cockpit ».
 
 Le ton éditorial est direct, rassurant et professionnel. Les libellés utilisent des verbes précis, par exemple `Soumettre à validation`, `Valider le livrable` et `Demander une révision`. Le vocabulaire technique et les formulations promotionnelles sont évités dans l’interface.
 
-### Piste de symbole
-
-Le symbole associe un `C` ouvert à un cadran de progression. Sa forme doit rester reconnaissable en monochrome et à une taille de 24 pixels. Le mot-symbole `Cockpit` reste lisible sans le pictogramme.
-
-## 3. Palette principale
+## 3. Socle neutre
 
 | Token | Couleur | Usage |
 | --- | --- | --- |
-| `color-brand-900` | `#0F172A` | navigation principale, titres forts |
-| `color-brand-700` | `#0F766E` | actions principales, liens importants |
-| `color-brand-100` | `#CCFBF1` | sélection et mise en évidence légère |
-| `color-neutral-950` | `#111827` | texte principal |
-| `color-neutral-600` | `#475569` | texte secondaire |
-| `color-neutral-300` | `#CBD5E1` | bordures et séparateurs |
-| `color-neutral-50` | `#F8FAFC` | fond général |
-| `color-surface` | `#FFFFFF` | cartes, panneaux et boîtes de dialogue |
-| `color-focus` | `#2563EB` | indicateur de focus visible |
+| `color-bg` | `#F7F7F8` | fond général |
+| `color-surface` | `#FFFFFF` | cartes, panneaux, boîtes de dialogue |
+| `color-sunken` | `#F4F4F5` | zones en creux, survol des boutons secondaires, citations |
+| `color-column` | `#EFEFF1` | colonnes du Kanban |
+| `color-text-strong` | `#18181B` | titres, focus |
+| `color-text` | `#27272A` | texte courant |
+| `color-text-muted` | `#52525B` | texte secondaire et métadonnées |
+| `color-line` | `#E4E4E7` | séparateurs décoratifs |
+| `color-line-strong` | `#8E8E96` | bordures de champs et de boutons secondaires |
 
-Le turquoise clair est réservé aux surfaces et aux éléments décoratifs. Il ne sert pas de couleur de texte sur fond clair.
+Le socle n’utilise que des gris purs, sans teinte chaude ni froide, pour s’accorder avec n’importe quelle couleur d’organisation.
 
-## 4. Couleurs sémantiques
+## 4. Thème d’organisation
 
-| État | Texte et icône | Fond | Libellé recommandé |
+L’administrateur de l’organisation règle quatre éléments, stockés dans la table `organizations` (voir [DATA_MODEL.md](DATA_MODEL.md)) :
+
+| Réglage | Champ | Règle |
+| --- | --- | --- |
+| Logo | `logo_type`, `logo_data` | PNG ou WebP, 256 Kio au maximum ; affiché dans l’en-tête du portail et en haut de la barre latérale. |
+| Couleur principale | `brand_color` | Boutons principaux, avancement, élément de navigation actif, avatars, fonds teintés. |
+| Couleur d’accent | `accent_color` | Usage décoratif uniquement ; ne porte jamais de texte ni d’information. |
+| Style de navigation | `nav_style` | `light` : en-tête et barre latérale blancs. `brand` : en-tête et barre latérale à la couleur principale. |
+
+Sans réglage, l’interface utilise le socle neutre avec `#18181B` comme couleur principale.
+
+### Tokens dérivés
+
+Les couleurs saisies ne sont jamais utilisées telles quelles pour du texte ou un fond portant du texte. L’interface calcule à l’affichage trois tokens, non stockés :
+
+| Token dérivé | Calcul | Usage |
+| --- | --- | --- |
+| `brand-ink` | La couleur principale est assombrie par paliers de 8 % jusqu’à atteindre un contraste de 4,5:1 avec le blanc. | Fond des boutons principaux (texte blanc), liens de marque, barres d’avancement. |
+| `brand-soft` | Mélange de 10 % de la couleur principale et de 90 % de blanc. | Fonds teintés : encart d’action, élément actif, avatars. |
+| `brand-on` | Blanc ou `#18181B`, selon le meilleur contraste avec le fond de navigation. | Texte de l’en-tête et de la barre latérale en style `brand`. |
+
+Exemple : la couleur `#004069` atteint déjà 10,84:1 avec le blanc et reste inchangée. Une couleur claire comme `#FFE066` est assombrie automatiquement pour les boutons.
+
+## 5. Couleurs des statuts
+
+Les couleurs des statuts sont fixes et ne dépendent pas du thème, pour que leur sens reste le même d’une organisation à l’autre.
+
+| État | Texte et icône | Fond | Libellés |
 | --- | --- | --- | --- |
-| Information | `#1D4ED8` | `#DBEAFE` | Information |
-| Succès | `#166534` | `#DCFCE7` | Validé |
-| Attention | `#92400E` | `#FEF3C7` | À valider |
-| Erreur | `#B91C1C` | `#FEE2E2` | À réviser |
+| En attente de décision | `#8A4B00` | `#FFF0D9` | À valider |
+| Succès | `#09663A` | `#E2F2E9` | Validé, Terminée |
+| Révision | `#B5360B` | `#FDE5DC` | À réviser, En révision, Révision demandée |
+| Neutre | `#52525B` | `#F4F4F5` | Brouillon, En préparation |
 
-Chaque badge associe une couleur, une icône et un libellé. Un changement d’état reste donc compréhensible en niveaux de gris ou sans perception des couleurs.
+Chaque badge associe une couleur, une icône et un libellé. Un changement d’état reste compréhensible en niveaux de gris ou sans perception des couleurs.
 
-## 5. Contrastes vérifiés
+## 6. Contrastes vérifiés
 
-Les rapports suivants ont été calculés selon la méthode WCAG utilisée par le RGAA 4.1.2 :
+Rapports calculés selon la méthode WCAG utilisée par le RGAA 4.1.2 :
 
 | Combinaison | Rapport |
 | --- | ---: |
-| blanc sur turquoise principal | `5,47:1` |
-| texte principal sur fond général | `16,96:1` |
-| texte secondaire sur fond général | `7,24:1` |
-| indicateur de focus sur fond général | `4,94:1` |
-| succès sur son fond | `6,49:1` |
-| attention sur son fond | `6,37:1` |
-| erreur sur son fond | `5,30:1` |
-| information sur son fond | `5,49:1` |
+| titres sur fond général | `16,55:1` |
+| texte courant sur surface | `14,89:1` |
+| texte courant sur fond général | `13,91:1` |
+| texte secondaire sur surface | `7,73:1` |
+| texte secondaire sur fond général | `7,22:1` |
+| bordure forte sur surface | `3,25:1` |
+| bordure forte sur fond général | `3,04:1` |
+| statut en attente sur son fond | `6,06:1` |
+| statut succès sur son fond | `6,09:1` |
+| statut révision sur son fond | `4,98:1` |
+| statut neutre sur son fond | `7,03:1` |
+| blanc sur `brand-ink` | `4,5:1` au minimum, par construction |
 
-Ces combinaisons dépassent le rapport de `4,5:1` prévu pour le texte courant. Les composants, bordures porteuses d’information et états de focus visent au minimum `3:1` avec les couleurs adjacentes.
+Le texte atteint au minimum `4,5:1`. Les bordures porteuses d’information et l’indicateur de focus atteignent au minimum `3:1` avec les couleurs adjacentes.
 
-## 6. Typographie
+## 7. Typographie
 
-La famille principale est **Inter Variable**, distribuée avec l’application afin de ne pas dépendre d’un CDN. Les polices système `system-ui`, `-apple-system`, `BlinkMacSystemFont` et `sans-serif` constituent la pile de repli.
+L’interface utilise la **pile de polices système** : `-apple-system`, `BlinkMacSystemFont`, `Segoe UI`, `Roboto`, `Helvetica Neue`, `Arial`, `sans-serif`. Aucun fichier de police n’est téléchargé, ce qui allège les pages, supprime toute dépendance à un CDN et laisse la police d’entreprise de l’ESN hors du périmètre de licence de Cockpit.
 
 | Token | Taille / interligne | Graisse | Usage |
 | --- | --- | --- | --- |
-| `text-display` | `32 / 40 px` | 700 | titre d’un tableau de bord |
-| `text-heading-1` | `24 / 32 px` | 700 | titre de page |
-| `text-heading-2` | `20 / 28 px` | 600 | titre de section |
-| `text-heading-3` | `16 / 24 px` | 600 | titre de carte |
-| `text-body` | `16 / 24 px` | 400 | contenu courant |
+| `text-display` | `44 / 52 px` | 700 | titre d’une mission ou d’un livrable dans le portail |
+| `text-heading-1` | `30–32 / 38–40 px` | 700 | titre de page interne |
+| `text-heading-2` | `18–22 / 28 px` | 700 | titre de section |
+| `text-heading-3` | `14–16 / 20–24 px` | 600 | titre de carte ou de colonne |
+| `text-body` | `15–16 / 22–24 px` | 400 | contenu courant |
 | `text-body-small` | `14 / 20 px` | 400 | métadonnées |
-| `text-label` | `14 / 20 px` | 600 | boutons et champs |
+| `text-label` | `14–15 / 20 px` | 600 | boutons et champs |
 
-Le texte courant ne descend pas sous 14 pixels. Les intitulés fonctionnels ne sont pas écrits intégralement en capitales.
+Les codes, dates et pourcentages utilisent des chiffres à chasse fixe (`font-variant-numeric: tabular-nums`) pour rester alignés, sans police à chasse fixe.
 
-## 7. Grille, espaces et formes
+Le texte courant ne descend pas sous 14 pixels. Exceptions : les mentions d’aide, les codes de livrables et les libellés de la barre latérale (12 à 13 px), toujours associés à une icône ou à un libellé principal.
 
-L’espacement repose sur une unité de 4 pixels :
+## 8. Grille, espaces et formes
 
-| Token | Valeur |
-| --- | ---: |
-| `space-1` | `4 px` |
-| `space-2` | `8 px` |
-| `space-3` | `12 px` |
-| `space-4` | `16 px` |
-| `space-6` | `24 px` |
-| `space-8` | `32 px` |
-| `space-12` | `48 px` |
+L’espacement repose sur une unité de 4 pixels (`4`, `8`, `12`, `16`, `24`, `32`, `48` px).
 
-Les cartes utilisent un rayon de `12 px`, les champs et boutons `8 px`, et les badges un rayon complet. Les ombres restent discrètes ; une bordure visible structure prioritairement les surfaces.
+Les cartes et panneaux utilisent un rayon de `8 px`, les champs et boutons `6 px`, et les badges un rayon complet. Une bordure de `1 px` structure les surfaces ; les ombres sont réservées aux éléments superposés (volet de navigation, panneau de décision).
 
-La largeur de lecture du portail client est limitée à environ `1120 px`. Le Kanban interne peut occuper toute la largeur disponible afin de préserver la visibilité des colonnes.
+La largeur de lecture du portail client est limitée à `1200 px`. L’espace interne occupe toute la largeur disponible afin de préserver la visibilité des colonnes du Kanban.
 
-## 8. Composants et interactions
+## 9. Composants et interactions
 
-- La hauteur minimale des cibles interactives est de `44 px` sur les parcours principaux.
-- Le bouton principal utilise le turquoise `#0F766E` avec un texte blanc.
+- La hauteur minimale des cibles interactives est de `44 px`.
+- Le bouton principal utilise `brand-ink` avec un texte blanc ; le bouton secondaire est blanc avec une bordure forte.
 - Une seule action principale est mise en avant par zone.
-- Les actions destructives ou engageantes demandent une confirmation explicite.
-- Le focus clavier utilise un contour bleu de `2 px` avec un décalage de `2 px`.
-- Les animations fonctionnelles durent de `120` à `200 ms` et respectent la préférence de réduction des mouvements.
+- Les actions engageantes demandent une confirmation explicite (`Valider le livrable`, `Soumettre à validation`).
+- Le focus clavier utilise un double anneau : contour `#18181B` de `2 px`, décalé de `2 px`, doublé d’un halo blanc de `4 px`. Il reste visible sur toutes les couleurs d’organisation.
+- Les animations fonctionnelles durent de `120` à `200 ms` et sont désactivées lorsque l’utilisateur demande la réduction des mouvements.
 - Les états chargement, vide, erreur, succès, accès refusé et données obsolètes sont prévus pour chaque écran concerné.
 
-## 9. Différenciation des deux espaces
+### Motifs proscrits
+
+Les motifs suivants sont exclus, car ils alourdissent l’interface ou la rendent générique :
+
+- liserés colorés sur un seul côté d’une carte ou d’une citation ;
+- dégradés décoratifs en fond ;
+- émojis utilisés comme icônes ;
+- couleur utilisée seule pour transmettre une information.
+
+## 10. Différenciation des deux espaces
 
 ### Espace interne
 
-L’espace de l’équipe privilégie la densité et l’efficacité : navigation latérale, raccourcis clavier, Kanban horizontal et métadonnées compactes. Les tâches, estimations et informations internes y sont visibles selon les permissions.
+L’espace de l’équipe privilégie la densité et l’efficacité : barre latérale étroite, Kanban horizontal et métadonnées compactes. Les tâches, estimations et informations internes y sont visibles selon les permissions, et une mention « Interne, jamais visible du client » le rappelle.
+
+La barre latérale mesure `80 px` (logo de l’organisation, puis icône et libellé toujours visibles). L’entrée « Missions » ouvre un volet contextuel de `272 px` (favorites, récentes, création) au survol, au focus ou au clic. Le volet s’affiche par-dessus le contenu, reste ouvert tant que le pointeur ou le focus s’y trouve, se ferme avec Échap et peut être épinglé, auquel cas il décale le contenu (RGAA, critère 10.13).
 
 ### Portail client
 
-Le portail client privilégie la compréhension : progression de la mission, échéances, livrables et actions de validation. Il ne reprend ni le Kanban interne ni ses données. Les décisions `Valider` et `Demander une révision` sont présentées sans ambiguïté.
+Le portail client privilégie la compréhension : logo et couleur de l’ESN, avancement, prochaine échéance, interlocuteur, livrables et décisions attendues. Il ne reprend ni le Kanban interne ni ses données. Les décisions `Valider le livrable` et `Demander une révision` sont présentées sans ambiguïté, et le panneau de décision indique l’effet de la validation sur l’avancement.
 
-## 10. Accessibilité des futures maquettes
+## 11. Accessibilité des maquettes
 
-Les maquettes et le prototype doivent documenter :
+Les maquettes et le prototype documentent :
 
 - l’ordre de tabulation et le focus visible ;
 - les intitulés accessibles des boutons comportant uniquement une icône ;
-- les textes alternatifs des images informatives ;
-- les erreurs de formulaire associées à leurs champs ;
-- l’état courant des onglets, menus et éléments sélectionnés ;
+- les textes alternatifs des images informatives, dont le logo de l’organisation ;
+- les erreurs de formulaire associées à leurs champs (`aria-invalid`, `aria-describedby`) ;
+- l’état courant des onglets, menus et éléments sélectionnés (`aria-current`, `aria-expanded`, `aria-pressed`) ;
 - une alternative textuelle à toute progression graphique ;
 - le comportement à un zoom de 200 % et aux largeurs mobiles ;
-- l’absence de gestes complexes obligatoires.
+- l’absence de gestes complexes obligatoires (le glisser-déposer du Kanban a une alternative par menu).
 
-La conformité ne pourra être déclarée qu’après contrôle des maquettes puis de l’interface implémentée. La charte établit les conditions graphiques initiales, mais ne constitue pas à elle seule un audit RGAA.
+La conformité ne pourra être déclarée qu’après contrôle des maquettes puis de l’interface implémentée. En attendant, le portail affiche la mention « Accessibilité : partiellement conforme ».
 
-## 11. Répartition des livrables
+## 12. Répartition des livrables
 
-La présente charte fournit les couleurs, la typographie, les tokens et les règles d’accessibilité de référence. Le porteur de projet réalise dans Figma les wireframes, les maquettes haute fidélité et le prototype interactif du parcours principal en appliquant ces règles.
+Les wireframes, les maquettes haute fidélité et le prototype interactif du parcours principal sont réalisés dans Claude Design, sur la toile « Cockpit — Wireframes V1 » :
 
-## 12. Référence d’accessibilité
+- page **Wireframes** : les cinq écrans en basse fidélité, le composant de barre latérale et le schéma d’enchaînement des écrans ;
+- page **Maquettes HD** : les cinq écrans sur le socle neutre avec thème configurable, ainsi que deux exemples de thème de l’écran de décision (direction « Instrument » et charte d’une ESN existante).
+
+## 13. Référence d’accessibilité
 
 - [RGAA 4.1.2 — critères et tests](https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/)

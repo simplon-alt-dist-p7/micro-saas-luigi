@@ -4,7 +4,7 @@ SESSIONS: session_id BIGINT PK, organization_id BIGINT FK, #membership_id BIGINT
 AUDIT_EVENTS: audit_event_id BIGINT PK, #organization_id BIGINT FK > ORGANIZATIONS > organization_id BIGINT PK, #actor_membership_id BIGINT FK NULL? > ORGANIZATION_MEMBERSHIPS > membership_id BIGINT PK, event_type TEXT, resource_type TEXT, resource_id BIGINT NULL, occurred_at TIMESTAMPTZ
 :
 
-ORGANIZATIONS: organization_id BIGINT PK, name TEXT, created_at TIMESTAMPTZ, updated_at TIMESTAMPTZ
+ORGANIZATIONS: organization_id BIGINT PK, name TEXT, brand_color TEXT NULL, accent_color TEXT NULL, nav_style TEXT, logo_type TEXT NULL, logo_data BYTEA NULL, created_at TIMESTAMPTZ, updated_at TIMESTAMPTZ
 CLIENTS: client_id BIGINT PK, #organization_id BIGINT FK > ORGANIZATIONS > organization_id BIGINT PK, name TEXT, created_at TIMESTAMPTZ, updated_at TIMESTAMPTZ
 MISSIONS: mission_id BIGINT PK, organization_id BIGINT FK, #client_id BIGINT FK > CLIENTS > client_id BIGINT PK, name TEXT, description TEXT NULL, status TEXT, start_date DATE NULL, due_date DATE NULL, created_at TIMESTAMPTZ, updated_at TIMESTAMPTZ
 MISSION_ACCESSES: organization_id BIGINT PK FK, _#mission_id BIGINT PK FK > MISSIONS > mission_id BIGINT PK, _#membership_id BIGINT PK FK > ORGANIZATION_MEMBERSHIPS > membership_id BIGINT PK, granted_at TIMESTAMPTZ
