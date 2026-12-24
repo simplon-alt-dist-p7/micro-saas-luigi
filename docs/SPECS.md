@@ -36,6 +36,8 @@ Ces spécifications décrivent des comportements métier observables. Elles ne p
 - `À réviser` (`to_revise`) : le client a demandé une correction motivée.
 - `Validé` (`validated`) : le client a accepté le livrable.
 
+Dans le portail client, un livrable `Brouillon` s’affiche `En préparation`. Les autres libellés sont identiques pour l’équipe et le client.
+
 ### Progression d’une mission
 
 La progression visible par le client est le nombre de livrables au statut `Validé` divisé par le nombre total de livrables prévus. Une mission sans livrable affiche une progression de 0 %.
