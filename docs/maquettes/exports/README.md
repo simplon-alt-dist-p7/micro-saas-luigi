@@ -68,6 +68,10 @@ Images générées depuis [cockpit.pen](../cockpit.pen) (échelle 1), rangées p
 
 ![05d-livrable-valide](png/hd/client-invite/05d-livrable-valide.png)
 
+![05e-decision-revision-demandee](png/hd/client-invite/05e-decision-revision-demandee.png)
+
+![05f-livrable-rouvert-lecture-seule](png/hd/client-invite/05f-livrable-rouvert-lecture-seule.png)
+
 ## Administrateur
 
 ![06-parametres-apparence-de-l-organisation](png/hd/administrateur/06-parametres-apparence-de-l-organisation.png)

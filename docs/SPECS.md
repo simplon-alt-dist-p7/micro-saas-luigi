@@ -112,6 +112,13 @@ Fonctionnalité: Consultation du portail client
     Mais il ne voit ni les tâches internes ni leurs estimations
     Et aucune autre mission ne lui est accessible
 
+  Scénario: Rouvrir un livrable déjà traité
+    Étant donné un client invité autorisé sur une mission
+    Et un livrable au statut « Validé » ou « À réviser »
+    Quand le client ouvre ce livrable
+    Alors il voit ses fichiers, son historique et la décision prise
+    Mais aucune décision ne lui est proposée
+
   Scénario: Refuser l’accès à une mission non rattachée
     Étant donné un client invité authentifié
     Et une mission à laquelle il n’est pas rattaché
@@ -143,6 +150,13 @@ Fonctionnalité: Validation d’un livrable
     Quand le client tente de valider ce livrable
     Alors la décision est refusée
     Et le statut et la progression restent inchangés
+
+  Scénario: Demander une confirmation avant de valider
+    Étant donné un livrable au statut « À valider »
+    Et un client invité autorisé sur sa mission
+    Quand le client choisit « Valider le livrable »
+    Alors l’effet de la validation est rappelé et une confirmation lui est demandée
+    Et le statut reste « À valider » tant qu’il n’a pas confirmé
 ```
 
 ### US5 — Demander une révision motivée (#32)
