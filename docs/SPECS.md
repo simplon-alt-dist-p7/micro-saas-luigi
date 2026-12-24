@@ -89,6 +89,20 @@ Fonctionnalité: Suivi du travail interne
     Et la mise à jour est transmise aux membres autorisés
     Mais la tâche reste invisible pour le client
 
+  Scénario: Changer le statut d’une tâche au clavier
+    Étant donné un collaborateur autorisé sur une mission
+    Et une tâche interne qui lui est assignée
+    Quand il ouvre le menu de cette tâche au clavier et choisit un autre statut
+    Alors le nouveau statut est enregistré comme après un glisser-déposer
+    Et le changement est annoncé aux technologies d’assistance
+
+  Scénario: Consulter la tâche d’un autre membre
+    Étant donné un collaborateur autorisé sur une mission
+    Et une tâche de cette mission assignée à un autre membre
+    Quand il consulte le Kanban
+    Alors cette tâche est signalée en lecture seule
+    Et aucun changement de statut ne lui est proposé
+
   Scénario: Refuser la modification d’une tâche non autorisée
     Étant donné un collaborateur authentifié
     Et une tâche appartenant à une mission à laquelle il n’a pas accès
