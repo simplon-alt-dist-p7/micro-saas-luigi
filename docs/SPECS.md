@@ -38,6 +38,10 @@ Ces spécifications décrivent des comportements métier observables. Elles ne p
 
 Dans le portail client, un livrable `Brouillon` s’affiche `En préparation`. Les autres libellés sont identiques pour l’équipe et le client.
 
+### Avancement interne d’un livrable
+
+Dans l’espace interne, chaque livrable affiche le nombre de tâches terminées sur le nombre de tâches rattachées. Ce compteur n’est jamais transmis au portail client. Il informe l’équipe : il ne modifie pas le statut du livrable et ne bloque pas sa soumission.
+
 ### Progression d’une mission
 
 La progression visible par le client est le nombre de livrables au statut `Validé` divisé par le nombre total de livrables prévus. Une mission sans livrable affiche une progression de 0 %.
@@ -248,6 +252,18 @@ Fonctionnalité: Soumission d’un livrable à validation
     Alors le livrable passe au statut « À valider »
     Et le changement est ajouté à l’historique avec son auteur et sa date
     Et le client invité de la mission voit le livrable en attente de décision
+
+  Scénario: Demander une confirmation avant la soumission
+    Étant donné un livrable dont toutes les tâches sont terminées
+    Quand le chef de projet choisit de le soumettre
+    Alors une confirmation lui est demandée
+    Et le statut du livrable reste inchangé tant qu’il n’a pas confirmé
+
+  Scénario: Avertir quand des tâches restent ouvertes
+    Étant donné un livrable dont au moins une tâche n’est pas terminée
+    Quand le chef de projet choisit de le soumettre
+    Alors un avertissement indique le nombre de tâches ouvertes et leur nom
+    Et il peut annuler ou soumettre quand même
 
   Scénario: Refuser la soumission par un collaborateur
     Étant donné un collaborateur authentifié sur la mission

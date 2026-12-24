@@ -30,6 +30,18 @@ Images générées depuis [cockpit.pen](../cockpit.pen) (échelle 1), rangées p
 
 ![03c-espace-mission-menu-plus-ouvert](png/hd/chef-de-projet/03c-espace-mission-menu-plus-ouvert.png)
 
+![03e-soumission-confirmation](png/hd/chef-de-projet/03e-soumission-confirmation.png)
+
+![03e-soumission-confirmation-mobile](png/hd/chef-de-projet/03e-soumission-confirmation-mobile.png)
+
+![03f-soumission-taches-ouvertes](png/hd/chef-de-projet/03f-soumission-taches-ouvertes.png)
+
+![03f-soumission-taches-ouvertes-mobile](png/hd/chef-de-projet/03f-soumission-taches-ouvertes-mobile.png)
+
+![03g-soumission-livrable-soumis](png/hd/chef-de-projet/03g-soumission-livrable-soumis.png)
+
+![03g-soumission-livrable-soumis-mobile](png/hd/chef-de-projet/03g-soumission-livrable-soumis-mobile.png)
+
 ## Collaborateur
 
 ![03d-espace-mission-vue-collaborateur](png/hd/collaborateur/03d-espace-mission-vue-collaborateur.png)
