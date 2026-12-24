@@ -2,8 +2,8 @@
 
 | Information | Valeur |
 | --- | --- |
-| Version | 0.5 |
-| Date | 15 décembre 2026 |
+| Version | 0.6 |
+| Date | 24 décembre 2026 |
 | Direction | Socle neutre, thème par organisation (marque blanche) et relief modéré (soft UI) |
 | Périmètre | Interface interne et portail client de la V1 |
 
@@ -19,7 +19,7 @@ Trois principes orientent les interfaces :
 
 Le socle reçoit un **relief modéré** (soft UI) : les panneaux se détachent du fond par des ombres doubles plutôt que par des bordures, et les zones de dépôt apparaissent en creux. Ce relief organise les plans de lecture sans ajouter de couleur, ce qui le rend compatible avec n’importe quelle charte d’organisation. Il ne porte jamais seul une information ni la reconnaissance d’un élément interactif (voir la section 9).
 
-Les versions précédentes de cette charte (« Signal » en v0.1, « Instrument » en v0.2) imposaient une identité propre à Cockpit. Elles ont été abandonnées : leur palette et leurs polices évoquaient des interfaces génériques et elles entraient en concurrence avec la marque de l’ESN. La v0.3 a posé le socle neutre et le thème d’organisation ; la v0.4 y ajoute le relief et met à jour les couleurs du socle en conséquence ; la v0.5 prépare la coquille multi-modules (accueil transverse, menu « Plus », paramètres des modules) sans modifier les couleurs.
+Les versions précédentes de cette charte (« Signal » en v0.1, « Instrument » en v0.2) imposaient une identité propre à Cockpit. Elles ont été abandonnées : leur palette et leurs polices évoquaient des interfaces génériques et elles entraient en concurrence avec la marque de l’ESN. La v0.3 a posé le socle neutre et le thème d’organisation ; la v0.4 y ajoute le relief et met à jour les couleurs du socle en conséquence ; la v0.5 prépare la coquille multi-modules (accueil transverse, menu « Plus », paramètres des modules) sans modifier les couleurs ; la v0.6 fixe les indices qui rendent un élément cliquable reconnaissable et pose le portail client sur le fond général.
 
 ## 2. Nom et expression de marque
 
@@ -51,12 +51,14 @@ L’administrateur de l’organisation règle quatre éléments, stockés dans l
 
 | Réglage | Champ | Règle |
 | --- | --- | --- |
-| Logo | `logo_type`, `logo_data` | PNG ou WebP, 256 Kio au maximum ; affiché dans l’en-tête du portail et en haut de la barre latérale. |
+| Logo | `logo_type`, `logo_data` | PNG ou WebP, 256 Kio au maximum, format carré conseillé ; affiché sans déformation dans l’en-tête du portail (`40 px`) et en haut de la barre latérale (`48 px`). |
 | Couleur principale | `brand_color` | Boutons principaux, avancement, élément de navigation actif, avatars, fonds teintés. |
 | Couleur d’accent | `accent_color` | Usage décoratif uniquement ; ne porte jamais de texte ni d’information. |
 | Style de navigation | `nav_style` | `light` : en-tête et barre latérale à la couleur de surface. `brand` : en-tête et barre latérale à la couleur principale. |
 
 Sans réglage, l’interface utilise le socle neutre avec `#18181B` comme couleur principale.
+
+Le nom de l’organisation est écrit à côté du logo dès que la place le permet (portail, connexion) : le logo est alors décoratif (`alt=""`). Dans la barre latérale, où il est seul, son alternative est le nom de l’organisation. Le logo est une image : il ne change pas avec les couleurs du thème. Les maquettes utilisent un emblème fictif, celui de Studio Lumen.
 
 ### Tokens dérivés
 
@@ -128,6 +130,18 @@ Rapports calculés selon la méthode WCAG utilisée par le RGAA 4.1.2, sur les c
 
 Le texte atteint au minimum `4,5:1`. Les bordures porteuses d’information et l’indicateur de focus atteignent au minimum `3:1` avec les couleurs adjacentes. L’ancienne bordure forte (`#8E8E96`) ne donnerait que `2,72:1` sur la surface soft UI : c’est la raison de son remplacement par `#73737C`.
 
+### Contraste entre les plans
+
+| Plans adjacents | Rapport |
+| --- | ---: |
+| surface sur fond général | `1,09:1` |
+| carte sur surface | `1,05:1` |
+| carte sur fond général | `1,14:1` |
+
+**Décision (24 décembre 2026) : les trois gris sont conservés.** Un fond plus sombre et des surfaces plus claires ont été évalués (`#D8DCE2`, `#EEF0F3`, `#F7F8FA`) : le rapport ne dépasse pas `1,30:1`, très loin des `3:1` qui feraient du plan un repère fiable, et le relief perd sa douceur. L’interface ne compte donc jamais sur la différence entre deux plans pour signaler une action ou une information : ce rôle revient aux règles de la section 9 (« Reconnaître un élément cliquable ») et, sur demande, au mode de contraste renforcé.
+
+Une correction accompagne cette décision : le portail client repose désormais sur le fond général `#DFE2E7`. Il utilisait la couleur de surface, si bien que ses panneaux avaient exactement la couleur de la page (`1,00:1`).
+
 ## 7. Typographie
 
 L’interface utilise la **pile de polices système** : `-apple-system`, `BlinkMacSystemFont`, `Segoe UI`, `Roboto`, `Helvetica Neue`, `Arial`, `sans-serif`. Aucun fichier de police n’est téléchargé, ce qui allège les pages, supprime toute dépendance à un CDN et laisse la police d’entreprise de l’ESN hors du périmètre de licence de Cockpit.
@@ -178,10 +192,10 @@ La lumière vient du coin supérieur gauche. Un élément en relief porte une om
 
 | Plan | Couleur | Traitement | Éléments |
 | --- | --- | --- | --- |
-| Fond | `color-bg` `#DFE2E7` | aucun | arrière-plan de la fenêtre |
+| Fond | `color-bg` `#DFE2E7` | aucun | arrière-plan de la fenêtre, page du portail client et des écrans mobiles |
 | Surface en relief | `color-surface` `#E9EBEE` | `shadow-raised-lg` | barre latérale, zone de contenu, volet, panneau des livrables et de décision |
 | Creux | `color-surface` `#E9EBEE` | `shadow-inset` | colonnes du Kanban, champs, citations, encart de confirmation |
-| Carte | `color-raised` `#EEF0F3` | `shadow-raised` | cartes de tâche posées dans une colonne |
+| Carte | `color-raised` `#EEF0F3` | `shadow-raised` | cartes de tâche posées dans une colonne, pièces jointes, missions et livrables sur mobile |
 
 Les colonnes du Kanban sont en creux : elles se lisent comme des zones de dépôt dans lesquelles les cartes, en relief, sont posées.
 
@@ -194,6 +208,24 @@ Les colonnes du Kanban sont en creux : elles se lisent comme des zones de dépô
 | `shadow-inset` | `inset 3px 3px 8px rgba(110,118,132,0.28), inset -3px -3px 8px rgba(255,255,255,0.85)` | creux, survol et appui d’un bouton secondaire |
 | `shadow-primary` | `4px 4px 10px rgba(110,118,132,0.35)` | bouton principal (ombre portée simple, sans reflet clair) |
 
+### Reconnaître un élément cliquable
+
+Le relief regroupe, il n’invite jamais à cliquer. Un élément cliquable se reconnaît **sans survol**, à l’un de ces indices :
+
+| Élément | Indice visible en permanence |
+| --- | --- |
+| Commande | bouton plein (principal) ou bordé (secondaire) |
+| Ligne ou carte qui ouvre un écran | chevron `›` en `brand-ink`, à droite ; toute la ligne est cliquable |
+| Lien d’action qui ouvre un écran | texte `brand-ink`, graisse `600`, suivi d’un chevron (« Consulter › », « Ouvrir › ») |
+| Autre lien ou action en texte | texte souligné (« Écrire à Antoine », « Télécharger », « Afficher 7 tâches de plus », pied de page) |
+| Navigation | position constante, icône et libellé, élément actif signalé (barre latérale, onglets, fil d’Ariane) |
+
+À l’inverse :
+
+- une **information n’a pas sa propre tuile** : les chiffres et repères sont réunis dans une seule surface, en colonnes (ou en lignes sur mobile) séparées par un filet, sans ombre ;
+- une ligne ou une carte qui n’ouvre rien n’a **pas de chevron** ; dans une liste de cartes ouvrables, elle est aussi à plat, avec un filet (livrable `En préparation` sur mobile) ;
+- une ligne ne contient qu’**un seul lien**, porté par son titre et étendu à toute la ligne ; le chevron est décoratif (`aria-hidden`). Au survol, la ligne s’éclaircit et son titre est souligné.
+
 ### Bordures obligatoires sur les éléments interactifs
 
 Une ombre claire sur un fond gris clair n’atteint pas `3:1` : le relief ne permet pas, à lui seul, de repérer un champ ou un bouton (RGAA, critère 3.3 ; WCAG 1.4.11). D’où les règles suivantes :
@@ -201,7 +233,7 @@ Une ombre claire sur un fond gris clair n’atteint pas `3:1` : le relief ne per
 - les **champs** et les **boutons secondaires** ont une bordure `1 px` `color-line-strong` (`#73737C`), en plus de leur relief ou de leur creux ;
 - le **bouton principal** est plein, en `brand-ink`, avec un texte blanc ;
 - les boutons d’icône sans bordure (épingler, fermer) ont une cible de `44 px` et un intitulé accessible, et changent de fond au survol et au focus ;
-- les cartes et colonnes, qui ne sont pas des commandes, n’ont pas de bordure, sauf le filet décoratif des cartes en lecture seule ; leurs commandes internes (titre en lien, menu « Changer de statut ») portent leurs propres indicateurs.
+- les cartes et colonnes, qui ne sont pas des commandes, n’ont pas de bordure, sauf le filet décoratif des cartes en lecture seule ou non ouvrables ; leurs commandes internes (menu « Changer de statut », lien) portent leurs propres indicateurs.
 
 En mode de couleurs forcées (`forced-colors: active`), les navigateurs suppriment les ombres : les bordures garantissent alors que les champs et boutons restent identifiables.
 
@@ -227,7 +259,8 @@ Ce mode ne modifie ni les couleurs de texte, déjà au-dessus de `4,5:1`, ni les
 - ombres colorées ou ombres à la couleur de l’organisation ;
 - relief ou creux sur un badge de statut ou sur un bloc de texte long ;
 - plus de trois plans superposés (fond, surface, carte) ;
-- élément interactif sans bordure ni fond plein, signalé par le seul relief.
+- élément interactif signalé par le seul relief ;
+- tuile en relief autour d’une simple information.
 
 ## 10. Composants et interactions
 
