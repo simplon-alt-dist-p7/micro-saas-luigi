@@ -4164,7 +4164,7 @@
                                         {
                                           "type": "frame",
                                           "id": "We7Rg",
-                                          "name": "En révision",
+                                          "name": "À réviser",
                                           "gap": 6,
                                           "alignItems": "center",
                                           "children": [
@@ -4185,7 +4185,7 @@
                                               "fontFamily": "$police",
                                               "fontSize": 12,
                                               "fontWeight": "500",
-                                              "content": "En révision"
+                                              "content": "À réviser"
                                             }
                                           ]
                                         },
@@ -5018,13 +5018,13 @@
                                               "id": "Wclrh",
                                               "type": "ref",
                                               "ref": "uLJsC",
-                                              "name": "Statut En révision",
+                                              "name": "Statut À réviser",
                                               "variant": {
                                                 "statut": "revision"
                                               },
                                               "descendants": {
                                                 "KqCOv": {
-                                                  "content": "En révision"
+                                                  "content": "À réviser"
                                                 }
                                               }
                                             }
@@ -5049,7 +5049,7 @@
                                               "fontFamily": "$police",
                                               "fontSize": 14,
                                               "fontWeight": "400",
-                                              "content": "Demandée le 10/12/2026"
+                                              "content": "Révision demandée le 10/12/2026"
                                             }
                                           ]
                                         },
@@ -5328,7 +5328,7 @@
                                   "fontFamily": "$police",
                                   "fontSize": 14,
                                   "fontWeight": "400",
-                                  "content": "Avancement = livrables validés ÷ livrables prévus. Un livrable en révision revient à « À valider » quand une nouvelle version est soumise.",
+                                  "content": "Avancement = livrables validés ÷ livrables prévus. Un livrable « À réviser » repasse « À valider » quand une nouvelle version est soumise.",
                                   "textGrowth": "fixed-width"
                                 }
                               ]
@@ -6689,13 +6689,13 @@
                                       "id": "OKJSP",
                                       "type": "ref",
                                       "ref": "uLJsC",
-                                      "name": "Statut En attente de votre décision",
+                                      "name": "Statut À valider",
                                       "variant": {
                                         "statut": "attente"
                                       },
                                       "descendants": {
                                         "RmytQ": {
-                                          "content": "En attente de votre décision"
+                                          "content": "À valider"
                                         }
                                       }
                                     }
@@ -9491,13 +9491,13 @@
                                       "id": "rM8re",
                                       "type": "ref",
                                       "ref": "uLJsC",
-                                      "name": "Statut En attente de votre décision",
+                                      "name": "Statut À valider",
                                       "variant": {
                                         "statut": "attente"
                                       },
                                       "descendants": {
                                         "RmytQ": {
-                                          "content": "En attente de votre décision"
+                                          "content": "À valider"
                                         }
                                       }
                                     }
@@ -14288,13 +14288,13 @@
                                           "id": "qGSGT",
                                           "type": "ref",
                                           "ref": "uLJsC",
-                                          "name": "Statut Échéance proche",
+                                          "name": "Statut En préparation",
                                           "variant": {
                                             "statut": "neutre"
                                           },
                                           "descendants": {
                                             "cjes0": {
-                                              "content": "Échéance proche"
+                                              "content": "En préparation"
                                             }
                                           }
                                         }
@@ -14310,7 +14310,7 @@
                                   "fontFamily": "$police",
                                   "fontSize": 18,
                                   "fontWeight": "700",
-                                  "content": "Échéances des 7 prochains jours"
+                                  "content": "Tâches des 7 prochains jours"
                                 },
                                 {
                                   "type": "frame",
@@ -14751,7 +14751,7 @@
                                         {
                                           "type": "frame",
                                           "id": "Heflc",
-                                          "name": "en attente client",
+                                          "name": "livrable à valider",
                                           "width": "fill_container",
                                           "effect": [
                                             {
@@ -14800,7 +14800,7 @@
                                               "fontFamily": "$police",
                                               "fontSize": 12,
                                               "fontWeight": "500",
-                                              "content": "en attente client",
+                                              "content": "livrable à valider",
                                               "textGrowth": "fixed-width"
                                             }
                                           ]
@@ -15023,13 +15023,13 @@
                                           "id": "x2NLF",
                                           "type": "ref",
                                           "ref": "uLJsC",
-                                          "name": "Statut Révision",
+                                          "name": "Statut À réviser",
                                           "variant": {
                                             "statut": "revision"
                                           },
                                           "descendants": {
                                             "KqCOv": {
-                                              "content": "Révision"
+                                              "content": "À réviser"
                                             }
                                           }
                                         },
@@ -15748,13 +15748,13 @@
                                           "id": "I1011",
                                           "type": "ref",
                                           "ref": "uLJsC",
-                                          "name": "Statut Échéance proche",
+                                          "name": "Statut En préparation",
                                           "variant": {
                                             "statut": "neutre"
                                           },
                                           "descendants": {
                                             "cjes0": {
-                                              "content": "Échéance proche"
+                                              "content": "En préparation"
                                             }
                                           }
                                         }
@@ -15953,7 +15953,7 @@
                                 {
                                   "type": "frame",
                                   "id": "ha7Lj",
-                                  "name": "en attente client",
+                                  "name": "livrable à valider",
                                   "width": "fill_container",
                                   "effect": [
                                     {
@@ -16002,7 +16002,7 @@
                                       "fontFamily": "$police",
                                       "fontSize": 12,
                                       "fontWeight": "500",
-                                      "content": "en attente client",
+                                      "content": "livrable à valider",
                                       "textGrowth": "fixed-width"
                                     }
                                   ]
@@ -16111,7 +16111,7 @@
                         {
                           "type": "frame",
                           "id": "aAbFm",
-                          "name": "Titre Échéances des 7 prochains jours",
+                          "name": "Tâches des 7 prochains jours",
                           "width": "fill_container",
                           "padding": [
                             10,
@@ -16129,7 +16129,7 @@
                               "fontFamily": "$police",
                               "fontSize": 17,
                               "fontWeight": "700",
-                              "content": "Échéances des 7 prochains jours"
+                              "content": "Tâches des 7 prochains jours"
                             }
                           ]
                         },
@@ -16522,13 +16522,13 @@
                                   "id": "SyLzj",
                                   "type": "ref",
                                   "ref": "uLJsC",
-                                  "name": "Statut Révision",
+                                  "name": "Statut À réviser",
                                   "variant": {
                                     "statut": "revision"
                                   },
                                   "descendants": {
                                     "KqCOv": {
-                                      "content": "Révision"
+                                      "content": "À réviser"
                                     }
                                   }
                                 },
@@ -16997,7 +16997,7 @@
                                           "fontFamily": "$police",
                                           "fontSize": 14,
                                           "fontWeight": "400",
-                                          "content": "En attente du client"
+                                          "content": "À valider"
                                         },
                                         {
                                           "type": "frame",
@@ -17024,7 +17024,7 @@
                                               "fontFamily": "$police",
                                               "fontSize": 14,
                                               "fontWeight": "400",
-                                              "content": "livrable soumis"
+                                              "content": "livrable soumis au client"
                                             }
                                           ]
                                         }
@@ -17105,7 +17105,7 @@
                                           "fontFamily": "$police",
                                           "fontSize": 14,
                                           "fontWeight": "400",
-                                          "content": "Révision demandée"
+                                          "content": "À réviser"
                                         },
                                         {
                                           "type": "frame",
@@ -17213,7 +17213,7 @@
                                           "fontFamily": "$police",
                                           "fontSize": 14,
                                           "fontWeight": "400",
-                                          "content": "Échéances sous 7 jours"
+                                          "content": "Livrables dus sous 7 jours"
                                         },
                                         {
                                           "type": "frame",
@@ -17230,7 +17230,7 @@
                                               "fontFamily": "$police",
                                               "fontSize": 30,
                                               "fontWeight": "700",
-                                              "content": "2"
+                                              "content": "1"
                                             },
                                             {
                                               "type": "text",
@@ -17240,7 +17240,7 @@
                                               "fontFamily": "$police",
                                               "fontSize": 14,
                                               "fontWeight": "400",
-                                              "content": "livrables à remettre"
+                                              "content": "livrable à remettre"
                                             }
                                           ]
                                         }
@@ -17565,7 +17565,7 @@
                                           "fontFamily": "$police",
                                           "fontSize": 12,
                                           "fontWeight": "600",
-                                          "content": "Prochaine échéance"
+                                          "content": "Prochain livrable"
                                         }
                                       ]
                                     },
@@ -17723,7 +17723,7 @@
                                           "fontFamily": "$police",
                                           "fontSize": 14,
                                           "fontWeight": "400",
-                                          "content": "16/12/2026"
+                                          "content": "10/03/2027"
                                         }
                                       ]
                                     },
@@ -17743,13 +17743,13 @@
                                           "id": "QO8br",
                                           "type": "ref",
                                           "ref": "uLJsC",
-                                          "name": "Statut À réviser",
+                                          "name": "Statut LIV-03 · À réviser",
                                           "variant": {
                                             "statut": "revision"
                                           },
                                           "descendants": {
                                             "KqCOv": {
-                                              "content": "À réviser"
+                                              "content": "LIV-03 · À réviser"
                                             }
                                           }
                                         }
@@ -17905,13 +17905,13 @@
                                           "id": "hkXBo",
                                           "type": "ref",
                                           "ref": "uLJsC",
-                                          "name": "Statut À valider",
+                                          "name": "Statut LIV-02 · À valider",
                                           "variant": {
                                             "statut": "attente"
                                           },
                                           "descendants": {
                                             "RmytQ": {
-                                              "content": "À valider"
+                                              "content": "LIV-02 · À valider"
                                             }
                                           }
                                         }
@@ -18414,13 +18414,13 @@
                                           "id": "e2Gw6U",
                                           "type": "ref",
                                           "ref": "uLJsC",
-                                          "name": "Statut Révision demandée",
+                                          "name": "Statut À réviser",
                                           "variant": {
                                             "statut": "revision"
                                           },
                                           "descendants": {
                                             "KqCOv": {
-                                              "content": "Révision demandée"
+                                              "content": "À réviser"
                                             }
                                           }
                                         }
@@ -18490,13 +18490,13 @@
                                           "id": "FWGvx",
                                           "type": "ref",
                                           "ref": "uLJsC",
-                                          "name": "Statut Soumis au client",
+                                          "name": "Statut À valider",
                                           "variant": {
                                             "statut": "attente"
                                           },
                                           "descendants": {
                                             "RmytQ": {
-                                              "content": "Soumis au client"
+                                              "content": "À valider"
                                             }
                                           }
                                         }
@@ -18688,7 +18688,7 @@
                             {
                               "type": "frame",
                               "id": "CRVS7",
-                              "name": "Indicateur En attente",
+                              "name": "Indicateur À valider",
                               "width": "fill_container",
                               "effect": [
                                 {
@@ -18759,7 +18759,7 @@
                                   "fontFamily": "$police",
                                   "fontSize": 12,
                                   "fontWeight": "500",
-                                  "content": "En attente"
+                                  "content": "À valider"
                                 }
                               ]
                             },
@@ -18905,7 +18905,7 @@
                                   "fontFamily": "$police",
                                   "fontSize": 22,
                                   "fontWeight": "700",
-                                  "content": "2"
+                                  "content": "1"
                                 },
                                 {
                                   "type": "text",
@@ -18982,13 +18982,13 @@
                                   "id": "JMY9S",
                                   "type": "ref",
                                   "ref": "uLJsC",
-                                  "name": "Statut À réviser",
+                                  "name": "Statut LIV-03 · À réviser",
                                   "variant": {
                                     "statut": "revision"
                                   },
                                   "descendants": {
                                     "KqCOv": {
-                                      "content": "À réviser"
+                                      "content": "LIV-03 · À réviser"
                                     }
                                   }
                                 }
@@ -19110,13 +19110,13 @@
                                   "id": "EHtyG",
                                   "type": "ref",
                                   "ref": "uLJsC",
-                                  "name": "Statut À valider",
+                                  "name": "Statut LIV-02 · À valider",
                                   "variant": {
                                     "statut": "attente"
                                   },
                                   "descendants": {
                                     "RmytQ": {
-                                      "content": "À valider"
+                                      "content": "LIV-02 · À valider"
                                     }
                                   }
                                 }
@@ -29070,7 +29070,7 @@
                                     {
                                       "type": "frame",
                                       "id": "yq73e",
-                                      "name": "En révision",
+                                      "name": "À réviser",
                                       "gap": 6,
                                       "alignItems": "center",
                                       "children": [
@@ -29091,7 +29091,7 @@
                                           "fontFamily": "$police",
                                           "fontSize": 12,
                                           "fontWeight": "500",
-                                          "content": "En révision"
+                                          "content": "À réviser"
                                         }
                                       ]
                                     },
@@ -29924,13 +29924,13 @@
                                           "id": "zomLm",
                                           "type": "ref",
                                           "ref": "uLJsC",
-                                          "name": "Statut En révision",
+                                          "name": "Statut À réviser",
                                           "variant": {
                                             "statut": "revision"
                                           },
                                           "descendants": {
                                             "KqCOv": {
-                                              "content": "En révision"
+                                              "content": "À réviser"
                                             }
                                           }
                                         }
@@ -29955,7 +29955,7 @@
                                           "fontFamily": "$police",
                                           "fontSize": 14,
                                           "fontWeight": "400",
-                                          "content": "Demandée le 10/12/2026"
+                                          "content": "Révision demandée le 10/12/2026"
                                         }
                                       ]
                                     },
@@ -30234,7 +30234,7 @@
                               "fontFamily": "$police",
                               "fontSize": 14,
                               "fontWeight": "400",
-                              "content": "Avancement = livrables validés ÷ livrables prévus. Un livrable en révision revient à « À valider » quand une nouvelle version est soumise.",
+                              "content": "Avancement = livrables validés ÷ livrables prévus. Un livrable « À réviser » repasse « À valider » quand une nouvelle version est soumise.",
                               "textGrowth": "fixed-width"
                             }
                           ]
@@ -31058,13 +31058,13 @@
                                   "id": "Mvo8s",
                                   "type": "ref",
                                   "ref": "uLJsC",
-                                  "name": "Statut En révision",
+                                  "name": "Statut À réviser",
                                   "variant": {
                                     "statut": "revision"
                                   },
                                   "descendants": {
                                     "KqCOv": {
-                                      "content": "En révision"
+                                      "content": "À réviser"
                                     }
                                   }
                                 }
@@ -31090,7 +31090,7 @@
                               "fontFamily": "$police",
                               "fontSize": 13,
                               "fontWeight": "400",
-                              "content": "Demandée le 10/12/2026"
+                              "content": "Révision demandée le 10/12/2026"
                             }
                           ]
                         },
@@ -31560,13 +31560,13 @@
                                   "id": "f2y8t0",
                                   "type": "ref",
                                   "ref": "uLJsC",
-                                  "name": "Statut En attente de votre décision",
+                                  "name": "Statut À valider",
                                   "variant": {
                                     "statut": "attente"
                                   },
                                   "descendants": {
                                     "RmytQ": {
-                                      "content": "En attente de votre décision"
+                                      "content": "À valider"
                                     }
                                   }
                                 }
@@ -32949,13 +32949,13 @@
                           "id": "mqp7K",
                           "type": "ref",
                           "ref": "uLJsC",
-                          "name": "Statut En attente de votre décision",
+                          "name": "Statut À valider",
                           "variant": {
                             "statut": "attente"
                           },
                           "descendants": {
                             "RmytQ": {
-                              "content": "En attente de votre décision"
+                              "content": "À valider"
                             }
                           }
                         },
@@ -34028,13 +34028,13 @@
                                   "id": "Wdgw9",
                                   "type": "ref",
                                   "ref": "uLJsC",
-                                  "name": "Statut En attente de votre décision",
+                                  "name": "Statut À valider",
                                   "variant": {
                                     "statut": "attente"
                                   },
                                   "descendants": {
                                     "RmytQ": {
-                                      "content": "En attente de votre décision"
+                                      "content": "À valider"
                                     }
                                   }
                                 }
@@ -35281,13 +35281,13 @@
                                   "id": "UPV4m",
                                   "type": "ref",
                                   "ref": "uLJsC",
-                                  "name": "Statut En attente de votre décision",
+                                  "name": "Statut À valider",
                                   "variant": {
                                     "statut": "attente"
                                   },
                                   "descendants": {
                                     "RmytQ": {
-                                      "content": "En attente de votre décision"
+                                      "content": "À valider"
                                     }
                                   }
                                 }
@@ -41844,13 +41844,13 @@
                                           "id": "txbUD",
                                           "type": "ref",
                                           "ref": "uLJsC",
-                                          "name": "Statut Échéance proche",
+                                          "name": "Statut En préparation",
                                           "variant": {
                                             "statut": "neutre"
                                           },
                                           "descendants": {
                                             "cjes0": {
-                                              "content": "Échéance proche"
+                                              "content": "En préparation"
                                             }
                                           }
                                         }
@@ -41866,7 +41866,7 @@
                                   "fontFamily": "$police",
                                   "fontSize": 18,
                                   "fontWeight": "700",
-                                  "content": "Échéances des 7 prochains jours"
+                                  "content": "Tâches des 7 prochains jours"
                                 },
                                 {
                                   "type": "frame",
@@ -42307,7 +42307,7 @@
                                         {
                                           "type": "frame",
                                           "id": "C3bsqN",
-                                          "name": "en attente client",
+                                          "name": "livrable à valider",
                                           "width": "fill_container",
                                           "effect": [
                                             {
@@ -42356,7 +42356,7 @@
                                               "fontFamily": "$police",
                                               "fontSize": 12,
                                               "fontWeight": "500",
-                                              "content": "en attente client",
+                                              "content": "livrable à valider",
                                               "textGrowth": "fixed-width"
                                             }
                                           ]
@@ -42579,13 +42579,13 @@
                                           "id": "JRvnL",
                                           "type": "ref",
                                           "ref": "uLJsC",
-                                          "name": "Statut Révision",
+                                          "name": "Statut À réviser",
                                           "variant": {
                                             "statut": "revision"
                                           },
                                           "descendants": {
                                             "KqCOv": {
-                                              "content": "Révision"
+                                              "content": "À réviser"
                                             }
                                           }
                                         },
@@ -43304,13 +43304,13 @@
                                           "id": "DmDIv",
                                           "type": "ref",
                                           "ref": "uLJsC",
-                                          "name": "Statut Échéance proche",
+                                          "name": "Statut En préparation",
                                           "variant": {
                                             "statut": "neutre"
                                           },
                                           "descendants": {
                                             "cjes0": {
-                                              "content": "Échéance proche"
+                                              "content": "En préparation"
                                             }
                                           }
                                         }
@@ -43509,7 +43509,7 @@
                                 {
                                   "type": "frame",
                                   "id": "ZS5Te",
-                                  "name": "en attente client",
+                                  "name": "livrable à valider",
                                   "width": "fill_container",
                                   "effect": [
                                     {
@@ -43558,7 +43558,7 @@
                                       "fontFamily": "$police",
                                       "fontSize": 12,
                                       "fontWeight": "500",
-                                      "content": "en attente client",
+                                      "content": "livrable à valider",
                                       "textGrowth": "fixed-width"
                                     }
                                   ]
@@ -43667,7 +43667,7 @@
                         {
                           "type": "frame",
                           "id": "m7iwB",
-                          "name": "Titre Échéances des 7 prochains jours",
+                          "name": "Tâches des 7 prochains jours",
                           "width": "fill_container",
                           "padding": [
                             10,
@@ -43685,7 +43685,7 @@
                               "fontFamily": "$police",
                               "fontSize": 17,
                               "fontWeight": "700",
-                              "content": "Échéances des 7 prochains jours"
+                              "content": "Tâches des 7 prochains jours"
                             }
                           ]
                         },
@@ -44078,13 +44078,13 @@
                                   "id": "WBVz6",
                                   "type": "ref",
                                   "ref": "uLJsC",
-                                  "name": "Statut Révision",
+                                  "name": "Statut À réviser",
                                   "variant": {
                                     "statut": "revision"
                                   },
                                   "descendants": {
                                     "KqCOv": {
-                                      "content": "Révision"
+                                      "content": "À réviser"
                                     }
                                   }
                                 },
@@ -44553,7 +44553,7 @@
                                           "fontFamily": "$police",
                                           "fontSize": 14,
                                           "fontWeight": "400",
-                                          "content": "En attente du client"
+                                          "content": "À valider"
                                         },
                                         {
                                           "type": "frame",
@@ -44580,7 +44580,7 @@
                                               "fontFamily": "$police",
                                               "fontSize": 14,
                                               "fontWeight": "400",
-                                              "content": "livrable soumis"
+                                              "content": "livrable soumis au client"
                                             }
                                           ]
                                         }
@@ -44661,7 +44661,7 @@
                                           "fontFamily": "$police",
                                           "fontSize": 14,
                                           "fontWeight": "400",
-                                          "content": "Révision demandée"
+                                          "content": "À réviser"
                                         },
                                         {
                                           "type": "frame",
@@ -44769,7 +44769,7 @@
                                           "fontFamily": "$police",
                                           "fontSize": 14,
                                           "fontWeight": "400",
-                                          "content": "Échéances sous 7 jours"
+                                          "content": "Livrables dus sous 7 jours"
                                         },
                                         {
                                           "type": "frame",
@@ -44786,7 +44786,7 @@
                                               "fontFamily": "$police",
                                               "fontSize": 30,
                                               "fontWeight": "700",
-                                              "content": "2"
+                                              "content": "1"
                                             },
                                             {
                                               "type": "text",
@@ -44796,7 +44796,7 @@
                                               "fontFamily": "$police",
                                               "fontSize": 14,
                                               "fontWeight": "400",
-                                              "content": "livrables à remettre"
+                                              "content": "livrable à remettre"
                                             }
                                           ]
                                         }
@@ -45121,7 +45121,7 @@
                                           "fontFamily": "$police",
                                           "fontSize": 12,
                                           "fontWeight": "600",
-                                          "content": "Prochaine échéance"
+                                          "content": "Prochain livrable"
                                         }
                                       ]
                                     },
@@ -45279,7 +45279,7 @@
                                           "fontFamily": "$police",
                                           "fontSize": 14,
                                           "fontWeight": "400",
-                                          "content": "16/12/2026"
+                                          "content": "10/03/2027"
                                         }
                                       ]
                                     },
@@ -45299,13 +45299,13 @@
                                           "id": "jsLAh",
                                           "type": "ref",
                                           "ref": "uLJsC",
-                                          "name": "Statut À réviser",
+                                          "name": "Statut LIV-03 · À réviser",
                                           "variant": {
                                             "statut": "revision"
                                           },
                                           "descendants": {
                                             "KqCOv": {
-                                              "content": "À réviser"
+                                              "content": "LIV-03 · À réviser"
                                             }
                                           }
                                         }
@@ -45461,13 +45461,13 @@
                                           "id": "s43JTs",
                                           "type": "ref",
                                           "ref": "uLJsC",
-                                          "name": "Statut À valider",
+                                          "name": "Statut LIV-02 · À valider",
                                           "variant": {
                                             "statut": "attente"
                                           },
                                           "descendants": {
                                             "RmytQ": {
-                                              "content": "À valider"
+                                              "content": "LIV-02 · À valider"
                                             }
                                           }
                                         }
@@ -45970,13 +45970,13 @@
                                           "id": "tSEY0",
                                           "type": "ref",
                                           "ref": "uLJsC",
-                                          "name": "Statut Révision demandée",
+                                          "name": "Statut À réviser",
                                           "variant": {
                                             "statut": "revision"
                                           },
                                           "descendants": {
                                             "KqCOv": {
-                                              "content": "Révision demandée"
+                                              "content": "À réviser"
                                             }
                                           }
                                         }
@@ -46046,13 +46046,13 @@
                                           "id": "fOtgf",
                                           "type": "ref",
                                           "ref": "uLJsC",
-                                          "name": "Statut Soumis au client",
+                                          "name": "Statut À valider",
                                           "variant": {
                                             "statut": "attente"
                                           },
                                           "descendants": {
                                             "RmytQ": {
-                                              "content": "Soumis au client"
+                                              "content": "À valider"
                                             }
                                           }
                                         }
@@ -46244,7 +46244,7 @@
                             {
                               "type": "frame",
                               "id": "beneC",
-                              "name": "Indicateur En attente",
+                              "name": "Indicateur À valider",
                               "width": "fill_container",
                               "effect": [
                                 {
@@ -46315,7 +46315,7 @@
                                   "fontFamily": "$police",
                                   "fontSize": 12,
                                   "fontWeight": "500",
-                                  "content": "En attente"
+                                  "content": "À valider"
                                 }
                               ]
                             },
@@ -46461,7 +46461,7 @@
                                   "fontFamily": "$police",
                                   "fontSize": 22,
                                   "fontWeight": "700",
-                                  "content": "2"
+                                  "content": "1"
                                 },
                                 {
                                   "type": "text",
@@ -46538,13 +46538,13 @@
                                   "id": "dVwZ4",
                                   "type": "ref",
                                   "ref": "uLJsC",
-                                  "name": "Statut À réviser",
+                                  "name": "Statut LIV-03 · À réviser",
                                   "variant": {
                                     "statut": "revision"
                                   },
                                   "descendants": {
                                     "KqCOv": {
-                                      "content": "À réviser"
+                                      "content": "LIV-03 · À réviser"
                                     }
                                   }
                                 }
@@ -46584,7 +46584,7 @@
                                       "type": "rectangle",
                                       "id": "UB3q7",
                                       "name": "Remplissage",
-                                      "width": 124,
+                                      "width": 102,
                                       "height": 6,
                                       "fill": "$marque-encre",
                                       "cornerRadius": 3
@@ -46666,13 +46666,13 @@
                                   "id": "sGBQg",
                                   "type": "ref",
                                   "ref": "uLJsC",
-                                  "name": "Statut À valider",
+                                  "name": "Statut LIV-02 · À valider",
                                   "variant": {
                                     "statut": "attente"
                                   },
                                   "descendants": {
                                     "RmytQ": {
-                                      "content": "À valider"
+                                      "content": "LIV-02 · À valider"
                                     }
                                   }
                                 }
@@ -46712,7 +46712,7 @@
                                       "type": "rectangle",
                                       "id": "TojHP",
                                       "name": "Remplissage",
-                                      "width": 78,
+                                      "width": 64,
                                       "height": 6,
                                       "fill": "$marque-encre",
                                       "cornerRadius": 3
@@ -46840,7 +46840,7 @@
                                       "type": "rectangle",
                                       "id": "e2c2e",
                                       "name": "Remplissage",
-                                      "width": 257,
+                                      "width": 212,
                                       "height": 6,
                                       "fill": "$marque-encre",
                                       "cornerRadius": 3
@@ -56626,7 +56626,7 @@
                                     {
                                       "type": "frame",
                                       "id": "i11Yp",
-                                      "name": "En révision",
+                                      "name": "À réviser",
                                       "gap": 6,
                                       "alignItems": "center",
                                       "children": [
@@ -56647,7 +56647,7 @@
                                           "fontFamily": "$police",
                                           "fontSize": 12,
                                           "fontWeight": "500",
-                                          "content": "En révision"
+                                          "content": "À réviser"
                                         }
                                       ]
                                     },
@@ -57480,13 +57480,13 @@
                                           "id": "AhjnI",
                                           "type": "ref",
                                           "ref": "uLJsC",
-                                          "name": "Statut En révision",
+                                          "name": "Statut À réviser",
                                           "variant": {
                                             "statut": "revision"
                                           },
                                           "descendants": {
                                             "KqCOv": {
-                                              "content": "En révision"
+                                              "content": "À réviser"
                                             }
                                           }
                                         }
@@ -57511,7 +57511,7 @@
                                           "fontFamily": "$police",
                                           "fontSize": 14,
                                           "fontWeight": "400",
-                                          "content": "Demandée le 10/12/2026"
+                                          "content": "Révision demandée le 10/12/2026"
                                         }
                                       ]
                                     },
@@ -57790,7 +57790,7 @@
                               "fontFamily": "$police",
                               "fontSize": 14,
                               "fontWeight": "400",
-                              "content": "Avancement = livrables validés ÷ livrables prévus. Un livrable en révision revient à « À valider » quand une nouvelle version est soumise.",
+                              "content": "Avancement = livrables validés ÷ livrables prévus. Un livrable « À réviser » repasse « À valider » quand une nouvelle version est soumise.",
                               "textGrowth": "fixed-width"
                             }
                           ]
@@ -58614,13 +58614,13 @@
                                   "id": "XxDTO",
                                   "type": "ref",
                                   "ref": "uLJsC",
-                                  "name": "Statut En révision",
+                                  "name": "Statut À réviser",
                                   "variant": {
                                     "statut": "revision"
                                   },
                                   "descendants": {
                                     "KqCOv": {
-                                      "content": "En révision"
+                                      "content": "À réviser"
                                     }
                                   }
                                 }
@@ -58646,7 +58646,7 @@
                               "fontFamily": "$police",
                               "fontSize": 13,
                               "fontWeight": "400",
-                              "content": "Demandée le 10/12/2026"
+                              "content": "Révision demandée le 10/12/2026"
                             }
                           ]
                         },
@@ -59310,7 +59310,7 @@
                                     {
                                       "type": "frame",
                                       "id": "Gxu2O",
-                                      "name": "En révision",
+                                      "name": "À réviser",
                                       "gap": 6,
                                       "alignItems": "center",
                                       "children": [
@@ -59331,7 +59331,7 @@
                                           "fontFamily": "$police",
                                           "fontSize": 12,
                                           "fontWeight": "500",
-                                          "content": "En révision"
+                                          "content": "À réviser"
                                         }
                                       ]
                                     },
@@ -60164,13 +60164,13 @@
                                           "id": "y9eCBK",
                                           "type": "ref",
                                           "ref": "uLJsC",
-                                          "name": "Statut En révision",
+                                          "name": "Statut À réviser",
                                           "variant": {
                                             "statut": "revision"
                                           },
                                           "descendants": {
                                             "KqCOv": {
-                                              "content": "En révision"
+                                              "content": "À réviser"
                                             }
                                           }
                                         }
@@ -60195,7 +60195,7 @@
                                           "fontFamily": "$police",
                                           "fontSize": 14,
                                           "fontWeight": "400",
-                                          "content": "Demandée le 10/12/2026"
+                                          "content": "Révision demandée le 10/12/2026"
                                         }
                                       ]
                                     },
@@ -60474,7 +60474,7 @@
                               "fontFamily": "$police",
                               "fontSize": 14,
                               "fontWeight": "400",
-                              "content": "Avancement = livrables validés ÷ livrables prévus. Un livrable en révision revient à « À valider » quand une nouvelle version est soumise.",
+                              "content": "Avancement = livrables validés ÷ livrables prévus. Un livrable « À réviser » repasse « À valider » quand une nouvelle version est soumise.",
                               "textGrowth": "fixed-width"
                             }
                           ]
@@ -60793,7 +60793,7 @@
                                     {
                                       "type": "frame",
                                       "id": "l84Pg",
-                                      "name": "En révision",
+                                      "name": "À réviser",
                                       "gap": 6,
                                       "alignItems": "center",
                                       "children": [
@@ -60814,7 +60814,7 @@
                                           "fontFamily": "$police",
                                           "fontSize": 12,
                                           "fontWeight": "500",
-                                          "content": "En révision"
+                                          "content": "À réviser"
                                         }
                                       ]
                                     },
@@ -61647,13 +61647,13 @@
                                           "id": "YOgEf",
                                           "type": "ref",
                                           "ref": "uLJsC",
-                                          "name": "Statut En révision",
+                                          "name": "Statut À réviser",
                                           "variant": {
                                             "statut": "revision"
                                           },
                                           "descendants": {
                                             "KqCOv": {
-                                              "content": "En révision"
+                                              "content": "À réviser"
                                             }
                                           }
                                         }
@@ -61678,7 +61678,7 @@
                                           "fontFamily": "$police",
                                           "fontSize": 14,
                                           "fontWeight": "400",
-                                          "content": "Demandée le 10/12/2026"
+                                          "content": "Révision demandée le 10/12/2026"
                                         }
                                       ]
                                     },
@@ -61957,7 +61957,7 @@
                               "fontFamily": "$police",
                               "fontSize": 14,
                               "fontWeight": "400",
-                              "content": "Avancement = livrables validés ÷ livrables prévus. Un livrable en révision revient à « À valider » quand une nouvelle version est soumise.",
+                              "content": "Avancement = livrables validés ÷ livrables prévus. Un livrable « À réviser » repasse « À valider » quand une nouvelle version est soumise.",
                               "textGrowth": "fixed-width"
                             }
                           ]
@@ -62082,13 +62082,13 @@
                                   "id": "AwpK5",
                                   "type": "ref",
                                   "ref": "uLJsC",
-                                  "name": "Statut En attente de votre décision",
+                                  "name": "Statut À valider",
                                   "variant": {
                                     "statut": "attente"
                                   },
                                   "descendants": {
                                     "RmytQ": {
-                                      "content": "En attente de votre décision"
+                                      "content": "À valider"
                                     }
                                   }
                                 }
@@ -63471,13 +63471,13 @@
                           "id": "PtxUY",
                           "type": "ref",
                           "ref": "uLJsC",
-                          "name": "Statut En attente de votre décision",
+                          "name": "Statut À valider",
                           "variant": {
                             "statut": "attente"
                           },
                           "descendants": {
                             "RmytQ": {
-                              "content": "En attente de votre décision"
+                              "content": "À valider"
                             }
                           }
                         },
@@ -64550,13 +64550,13 @@
                                   "id": "l9iR1N",
                                   "type": "ref",
                                   "ref": "uLJsC",
-                                  "name": "Statut En attente de votre décision",
+                                  "name": "Statut À valider",
                                   "variant": {
                                     "statut": "attente"
                                   },
                                   "descendants": {
                                     "RmytQ": {
-                                      "content": "En attente de votre décision"
+                                      "content": "À valider"
                                     }
                                   }
                                 }
@@ -65803,13 +65803,13 @@
                                   "id": "PvmfP",
                                   "type": "ref",
                                   "ref": "uLJsC",
-                                  "name": "Statut En attente de votre décision",
+                                  "name": "Statut À valider",
                                   "variant": {
                                     "statut": "attente"
                                   },
                                   "descendants": {
                                     "RmytQ": {
-                                      "content": "En attente de votre décision"
+                                      "content": "À valider"
                                     }
                                   }
                                 }

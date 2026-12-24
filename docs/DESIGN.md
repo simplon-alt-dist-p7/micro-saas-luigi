@@ -80,10 +80,23 @@ Les couleurs des statuts sont fixes et ne dépendent pas du thème, pour que leu
 | --- | --- | --- | --- |
 | En attente de décision | `#8A4B00` | `#FFF0D9` | À valider |
 | Succès | `#09663A` | `#E2F2E9` | Validé, Terminée |
-| Révision | `#B5360B` | `#FDE5DC` | À réviser, En révision, Révision demandée |
-| Neutre | `#52525B` | `#DDE0E5` | Brouillon, En préparation |
+| Révision | `#B5360B` | `#FDE5DC` | À réviser |
+| Neutre | `#52525B` | `#DDE0E5` | Brouillon, En préparation, En cours |
 
 Chaque badge associe une couleur, une icône et un libellé. Un changement d’état reste compréhensible en niveaux de gris ou sans perception des couleurs. Les badges restent plats : ils ne reçoivent ni ombre ni creux.
+
+### Libellés
+
+Un statut porte le même libellé sur tous les écrans, celui de [SPECS.md](SPECS.md) (section 3) :
+
+- **Livrable** : `Brouillon`, `En préparation`, `À valider`, `À réviser`, `Validé`. La date peut compléter le statut (« Validé le 15/12/2026 »).
+- **Portail client** : un livrable `Brouillon` s’affiche `En préparation`, car la distinction n’intéresse que l’équipe.
+- **Mission** : `En cours` (`active`) et `Terminée` (`completed`). Quand un livrable attend une action, le badge le nomme : « LIV-03 · À réviser ».
+- **Tâche** : « Retour client » n’est pas un statut, mais un repère posé sur une tâche issue d’une demande de révision ; son livrable est `À réviser`.
+
+« Révision demandée » et « Soumis » décrivent un événement daté (historique, date, message de confirmation), jamais un statut.
+
+Les échéances précisent leur objet : l’accueil 00b liste les tâches des 7 prochains jours, le tableau de bord 01 compte les livrables dus sous 7 jours.
 
 ## 6. Contrastes vérifiés
 
