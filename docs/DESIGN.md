@@ -201,7 +201,7 @@ Une ombre claire sur un fond gris clair n’atteint pas `3:1` : le relief ne per
 - les **champs** et les **boutons secondaires** ont une bordure `1 px` `color-line-strong` (`#73737C`), en plus de leur relief ou de leur creux ;
 - le **bouton principal** est plein, en `brand-ink`, avec un texte blanc ;
 - les boutons d’icône sans bordure (épingler, fermer) ont une cible de `44 px` et un intitulé accessible, et changent de fond au survol et au focus ;
-- les cartes et colonnes, qui ne sont pas des commandes, n’ont pas de bordure ; leurs commandes internes (titre en lien, menu « Changer de statut ») portent leurs propres indicateurs.
+- les cartes et colonnes, qui ne sont pas des commandes, n’ont pas de bordure, sauf le filet décoratif des cartes en lecture seule ; leurs commandes internes (titre en lien, menu « Changer de statut ») portent leurs propres indicateurs.
 
 En mode de couleurs forcées (`forced-colors: active`), les navigateurs suppriment les ombres : les bordures garantissent alors que les champs et boutons restent identifiables.
 
@@ -260,6 +260,10 @@ L’espace de l’équipe privilégie la densité et l’efficacité : barre lat
 
 La barre latérale mesure `80 px` et prend la forme d’une pilule flottante en relief, détachée de `16 px` des bords. Elle contient le logo de l’organisation, puis au plus **cinq accès fixes** à icône et libellé toujours visibles (Accueil, Missions, Clients, Équipe, Plus), et en bas Paramètres et le compte. Cockpit étant modulaire, tout nouveau module apparaît dans le menu **« Plus »**, qui liste les modules activés et les outils (« Aller à… », aide, déclaration d’accessibilité) ; un module très utilisé peut ensuite devenir un accès fixe. La position et l’ordre des accès ne changent jamais d’un écran à l’autre (RGAA, critère 12.2). La palette « Aller à… » (Ctrl ou ⌘ + K) constitue le second système de navigation (critère 12.1).
 
+Le glisser-déposer du Kanban n’est jamais le seul moyen d’agir. Chaque carte modifiable porte, en bas à droite, un bouton « ⋯ » de `44 × 44 px` dont le nom accessible reprend le titre de la tâche. Il ouvre le menu « Changer de statut » (`role="menu"`, `role="menuitemradio"`), où le statut courant est coché et signalé par « Actuel ». Les flèches parcourent les statuts, Entrée valide, Échap referme et rend le focus au bouton. Après un changement, la carte est placée en tête de sa nouvelle colonne, un message l’annonce (`role="status"`) et le focus suit la carte ; sur mobile, où une seule colonne est visible, il va sur l’onglet de la colonne d’arrivée.
+
+Pour un collaborateur, les cartes des autres membres sont en lecture seule : à plat, délimitées par un filet, avec un cadenas (« Lecture seule » pour les technologies d’assistance) à la place du menu.
+
 Les menus et volets s’ouvrent au clic ou au clavier, s’affichent par-dessus le contenu, restent ouverts tant que le pointeur ou le focus s’y trouve, se ferment avec Échap en rendant le focus au bouton d’origine (`aria-expanded`, `aria-controls`, RGAA 10.13).
 
 Un module s’active par un interrupteur (`role="switch"`, `aria-checked`) dont le nom accessible contient celui du module (« Module Missions ») et dont l’état est aussi écrit en toutes lettres. La désactivation demande une confirmation ; le nouvel état est annoncé aux technologies d’assistance.
@@ -294,7 +298,7 @@ La source de référence des maquettes est le fichier pen.dev `docs/maquettes/co
 
 - **Design system** : couleurs, contrastes, thèmes, typographie, relief, rayons, espacements, règles d’usage ;
 - **Composants** : bouton, badge de statut, code livrable, avatar, champ, élément de navigation, carte de tâche, barre latérale, en-tête et pied de page du portail ;
-- **Maquettes HD** : connexion, accueil transverse et écrans 01 à 07 (ordinateur et mobile), vue collaborateur de l’espace mission (03d), états (erreurs, confirmations, soumission avec tâches ouvertes, soumis, validé, révision demandée, livrable rouvert en lecture seule, menu « Plus » ouvert), démonstration des thèmes Forêt et Violet ;
+- **Maquettes HD** : connexion, accueil transverse et écrans 01 à 07 (ordinateur et mobile), vue collaborateur de l’espace mission (03d), états (erreurs, confirmations, soumission avec tâches ouvertes, soumis, validé, révision demandée, livrable rouvert en lecture seule, menu « Plus » ouvert, menu d’une tâche ouvert), démonstration des thèmes Forêt et Violet ;
 - **Accessibilité (RGAA)** : écrans annotés (ordre de tabulation, structure, noms accessibles, erreurs) ;
 - **Wireframes** : tous les écrans des maquettes HD (ordinateur, états et mobile), hors démonstration des thèmes, avec le thème `fidelite: wireframe` ;
 - **Parcours** : schéma d’enchaînement des écrans, puis un storyboard par utilisateur (chef de projet, client invité, collaborateur, administrateur, mobile) où chaque élément cliqué porte un repère numéroté relié par une flèche à l’écran suivant ;
@@ -306,7 +310,7 @@ Les pages Maquettes HD, Wireframes et Accessibilité regroupent les écrans par 
 | Utilisateur | Écrans |
 | --- | --- |
 | Commun à tous les rôles | 00 connexion |
-| Chef de projet | 00b accueil, 01 tableau de bord, 02 et 02b création de mission, 03 et 03c espace mission, 03e à 03g soumission d’un livrable (confirmation, tâches ouvertes, soumis) |
+| Chef de projet | 00b accueil, 01 tableau de bord, 02 et 02b création de mission, 03 et 03c espace mission, 03e à 03g soumission d’un livrable (confirmation, tâches ouvertes, soumis), 03h changement de statut d’une tâche |
 | Collaborateur | 03d espace mission en lecture seule hors de ses tâches : ni création de tâche, ni soumission de livrable |
 | Client invité | 04 portail, 05 à 05e décision sur un livrable (confirmation, motif, validé, révision demandée), 05f livrable rouvert en lecture seule, thèmes Forêt et Violet |
 | Administrateur | 06 apparence, 07 modules ; écrans prévus sur ordinateur uniquement |

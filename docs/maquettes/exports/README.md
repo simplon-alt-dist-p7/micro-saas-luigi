@@ -42,6 +42,10 @@ Images générées depuis [cockpit.pen](../cockpit.pen) (échelle 1), rangées p
 
 ![03g-soumission-livrable-soumis-mobile](png/hd/chef-de-projet/03g-soumission-livrable-soumis-mobile.png)
 
+![03h-changer-le-statut-d-une-tache](png/hd/chef-de-projet/03h-changer-le-statut-d-une-tache.png)
+
+![03h-changer-le-statut-d-une-tache-mobile](png/hd/chef-de-projet/03h-changer-le-statut-d-une-tache-mobile.png)
+
 ## Collaborateur
 
 ![03d-espace-mission-vue-collaborateur](png/hd/collaborateur/03d-espace-mission-vue-collaborateur.png)
