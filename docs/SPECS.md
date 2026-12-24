@@ -2,8 +2,8 @@
 
 | Information | Valeur |
 | --- | --- |
-| Version | 0.3 |
-| Date | 15 décembre 2026 |
+| Version | 0.4 |
+| Date | 24 décembre 2026 |
 | Statut | Spécifications de la V1 |
 | Epic | #41 — Spécifications & architecture |
 
@@ -139,6 +139,24 @@ Fonctionnalité: Consultation du portail client
     Quand il tente de consulter cette mission
     Alors l’accès est refusé
     Et aucune information sur la mission n’est révélée
+    Et le message est le même que pour une mission inexistante
+
+  Scénario: Choisir une mission parmi plusieurs
+    Étant donné un client invité rattaché à plusieurs missions
+    Quand il ouvre son portail
+    Alors il voit uniquement les missions auxquelles il est rattaché
+    Et celles qui attendent sa décision sont affichées en premier
+
+  Scénario: Ouvrir directement une mission unique
+    Étant donné un client invité rattaché à une seule mission
+    Quand il ouvre son portail
+    Alors cette mission s’affiche sans étape de choix
+
+  Scénario: Consulter une mission sans livrable à valider
+    Étant donné une mission dont aucun livrable n’est au statut « À valider »
+    Quand le client la consulte
+    Alors un message indique qu’aucune décision n’est attendue
+    Et la prochaine échéance est indiquée si elle existe
 ```
 
 ### US4 — Valider un livrable (#11)
@@ -171,6 +189,14 @@ Fonctionnalité: Validation d’un livrable
     Quand le client choisit « Valider le livrable »
     Alors l’effet de la validation est rappelé et une confirmation lui est demandée
     Et le statut reste « À valider » tant qu’il n’a pas confirmé
+
+  Scénario: Refuser une décision fondée sur un état dépassé
+    Étant donné un livrable « À valider » affiché par deux clients invités de la même mission
+    Et le premier client l’a validé
+    Quand le second envoie à son tour une décision
+    Alors sa décision est refusée et n’est pas ajoutée à l’historique
+    Et l’auteur, la date et la décision enregistrée lui sont indiqués
+    Et le motif qu’il avait éventuellement saisi reste affiché
 ```
 
 ### US5 — Demander une révision motivée (#32)
@@ -196,6 +222,14 @@ Fonctionnalité: Demande de révision d’un livrable
     Alors la demande est refusée
     Et le statut du livrable reste inchangé
     Et aucun événement de révision n’est ajouté à l’historique
+
+  Scénario: Conserver le motif quand la session expire
+    Étant donné un client invité qui a saisi un motif de révision
+    Et une session expirée
+    Quand il envoie sa demande
+    Alors la demande n’est pas enregistrée et une reconnexion lui est proposée sur place
+    Et son motif est conservé après sa reconnexion
+    Et la demande n’est envoyée que s’il l’envoie de nouveau
 ```
 
 ### US6 — Personnaliser l’apparence de l’organisation (#47)
@@ -328,6 +362,27 @@ Fonctionnalité: Traçabilité des décisions
     Quand le changement est accepté
     Alors l’état précédent, le nouvel état, l’auteur et la date sont conservés
     Et l’historique existant n’est pas modifié
+```
+
+```gherkin
+# language: fr
+Fonctionnalité: États d’affichage des écrans
+
+  Scénario: Guider la première utilisation
+    Étant donné un chef de projet dont l’organisation n’a aucune mission
+    Quand il ouvre la liste des missions
+    Alors l’écran explique ce qu’est une mission et propose d’en créer une
+
+  Scénario: Signaler des données qui ne sont plus à jour
+    Étant donné une liste de missions déjà affichée
+    Quand la connexion est interrompue
+    Alors les dernières données restent lisibles avec leur heure
+    Et une nouvelle tentative a lieu automatiquement ou à la demande
+
+  Scénario: Signaler un chargement impossible
+    Étant donné un écran dont aucune donnée n’a été reçue
+    Quand le chargement échoue
+    Alors un message l’indique et permet de réessayer
 ```
 
 ## 6. Exigences non fonctionnelles associées

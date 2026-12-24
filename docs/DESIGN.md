@@ -2,7 +2,7 @@
 
 | Information | Valeur |
 | --- | --- |
-| Version | 0.6 |
+| Version | 0.7 |
 | Date | 24 décembre 2026 |
 | Direction | Socle neutre, thème par organisation (marque blanche) et relief modéré (soft UI) |
 | Périmètre | Interface interne et portail client de la V1 |
@@ -274,7 +274,24 @@ Ce mode ne modifie ni les couleurs de texte, déjà au-dessus de `4,5:1`, ni les
 - Dans l’espace interne, chaque livrable indique ses tâches terminées (« 3/3 tâches terminées »). Le panneau précise « Visibles par le client, hors tâches ».
 - Le focus clavier utilise un double anneau : contour `#18181B` de `2 px`, décalé de `2 px`, doublé d’un halo blanc de `4 px`. Il reste visible sur toutes les couleurs d’organisation.
 - Les animations fonctionnelles durent de `120` à `200 ms` et sont désactivées lorsque l’utilisateur demande la réduction des mouvements.
-- Les états chargement, vide, erreur, succès, accès refusé et données obsolètes sont prévus pour chaque écran concerné.
+- Les états chargement, vide, erreur, succès, accès refusé et données obsolètes sont prévus pour chaque écran concerné et suivent les règles ci-dessous.
+
+### États particuliers
+
+Chaque état dit ce qui se passe, ce qui est conservé et ce que la personne peut faire. Il garde la navigation et le titre de l’écran, et ne propose qu’une action principale.
+
+| État | Règle | Exemple |
+| --- | --- | --- |
+| Vide, première utilisation | Les blocs sans contenu disparaissent. Un titre, une phrase et l’action de création les remplacent. Une personne qui n’a pas le droit de créer lit « Aucune mission ne vous est encore confiée », sans bouton. | 01b |
+| Vide, rien à faire | Une ligne d’information entre deux filets, sans relief ni bouton, annonce que rien n’est attendu et donne la prochaine échéance. | 04c |
+| Chargement | Le titre et les intitulés s’affichent tout de suite ; des blocs gris occupent la place des valeurs, sans animation. « Chargement des missions… » est écrit et annoncé (`role="status"`), les zones portent `aria-busy="true"` et les blocs sont masqués aux technologies d’assistance. | 01c |
+| Données obsolètes | Si la connexion est coupée, les dernières données restent lisibles sous un bandeau neutre bordé qui donne leur heure et propose `Réessayer`. La nouvelle tentative est automatique. | 01d |
+| Chargement impossible | Sans aucune donnée à montrer, un message remplace le contenu, avec `Réessayer` comme seule action. | 04d |
+| Session expirée | La reconnexion se fait sur place, sans quitter l’écran. Le texte saisi est conservé dans la page, affiché et déclaré non envoyé. Après reconnexion, le focus revient dans le champ ; rien n’est envoyé sans une nouvelle action. Si un autre compte se connecte, le texte est effacé. | 05g |
+| Décision déjà prise | L’auteur, la date et la décision enregistrée remplacent les boutons. La décision tentée est déclarée non envoyée et son motif reste lisible. | 05h |
+| Accès refusé | Un même message couvre une page inexistante et une page interdite : il ne révèle pas qu’une ressource existe. Il rappelle le compte connecté et permet d’en changer. | 00c |
+
+Les couleurs de statut (« à valider », « à réviser », « validé ») ne servent pas à signaler une panne : le bandeau et les messages d’erreur réseau restent neutres.
 
 ### Motifs proscrits
 
@@ -307,6 +324,8 @@ Sur mobile, la barre latérale devient une barre d’onglets en bas d’écran a
 
 Le portail client privilégie la compréhension : logo et couleur de l’ESN, avancement, prochaine échéance, interlocuteur, livrables et décisions attendues. Il ne reprend ni le Kanban interne ni ses données. Les décisions `Valider le livrable` et `Demander une révision` sont présentées sans ambiguïté, et le panneau de décision indique l’effet de la validation sur l’avancement, y compris pendant la confirmation.
 
+Un client rattaché à une seule mission arrive directement sur celle-ci. S’il en suit plusieurs, il choisit d’abord dans une liste (04b), où les missions qui attendent sa décision viennent en premier ; un lien `Vos missions`, au-dessus du titre, permet ensuite d’en changer. La liste ne montre que les missions auxquelles il est rattaché.
+
 Tout livrable partagé reste consultable : `Consulter` ouvre un livrable `Validé` ou `À réviser` en lecture seule, avec ses fichiers, son historique et la décision prise (date, auteur, motif éventuel). `Examiner` est réservé au livrable `À valider`. Un livrable `En préparation` n’a pas de lien. Les textes affichés s’adressent au client : aucune note technique n’apparaît dans l’interface.
 
 ## 12. Accessibilité des maquettes
@@ -331,7 +350,7 @@ La source de référence des maquettes est le fichier pen.dev `docs/maquettes/co
 
 - **Design system** : couleurs, contrastes, thèmes, typographie, relief, rayons, espacements, règles d’usage ;
 - **Composants** : bouton, badge de statut, code livrable, avatar, champ, élément de navigation, carte de tâche, barre latérale, en-tête et pied de page du portail ;
-- **Maquettes HD** : connexion, accueil transverse et écrans 01 à 07 (ordinateur et mobile), vue collaborateur de l’espace mission (03d), états (erreurs, confirmations, soumission avec tâches ouvertes, soumis, validé, révision demandée, livrable rouvert en lecture seule, menu « Plus » ouvert, menu d’une tâche ouvert), démonstration des thèmes Forêt et Violet ;
+- **Maquettes HD** : connexion, accueil transverse et écrans 01 à 07 (ordinateur et mobile), vue collaborateur de l’espace mission (03d), états (erreurs, confirmations, soumission avec tâches ouvertes, soumis, validé, révision demandée, livrable rouvert en lecture seule, menu « Plus » ouvert, menu d’une tâche ouvert, première mission, chargement, connexion interrompue, session expirée, décision déjà prise, accès refusé), démonstration des thèmes Forêt et Violet ;
 - **Accessibilité (RGAA)** : écrans annotés (ordre de tabulation, structure, noms accessibles, erreurs) ;
 - **Wireframes** : tous les écrans des maquettes HD (ordinateur, états et mobile), hors démonstration des thèmes, avec le thème `fidelite: wireframe` ;
 - **Parcours** : schéma d’enchaînement des écrans, puis un storyboard par utilisateur (chef de projet, client invité, collaborateur, administrateur, mobile) où chaque élément cliqué porte un repère numéroté relié par une flèche à l’écran suivant ;
@@ -342,10 +361,10 @@ Les pages Maquettes HD, Wireframes et Accessibilité regroupent les écrans par 
 
 | Utilisateur | Écrans |
 | --- | --- |
-| Commun à tous les rôles | 00 connexion |
-| Chef de projet | 00b accueil, 01 tableau de bord, 02 et 02b création de mission, 03 et 03c espace mission, 03e à 03g soumission d’un livrable (confirmation, tâches ouvertes, soumis), 03h changement de statut d’une tâche |
+| Commun à tous les rôles | 00 connexion, 00c accès refusé |
+| Chef de projet | 00b accueil, 01 tableau de bord, 01b première mission, 01c chargement, 01d connexion interrompue, 02 et 02b création de mission, 03 et 03c espace mission, 03e à 03g soumission d’un livrable (confirmation, tâches ouvertes, soumis), 03h changement de statut d’une tâche |
 | Collaborateur | 03d espace mission en lecture seule hors de ses tâches : ni création de tâche, ni soumission de livrable |
-| Client invité | 04 portail, 05 à 05e décision sur un livrable (confirmation, motif, validé, révision demandée), 05f livrable rouvert en lecture seule, thèmes Forêt et Violet |
+| Client invité | 04 portail, 04b choix de la mission, 04c aucun livrable à valider, 04d chargement impossible, 05 à 05e décision sur un livrable (confirmation, motif, validé, révision demandée), 05f livrable rouvert en lecture seule, 05g session expirée, 05h décision déjà prise, thèmes Forêt et Violet |
 | Administrateur | 06 apparence, 07 modules ; écrans prévus sur ordinateur uniquement |
 
 Les écrans sont exportés en PNG (échelle 1) dans [maquettes/exports/](maquettes/exports/README.md), dans le même classement ; le PDF destiné au dossier se régénère depuis pen.dev et n’est pas versionné.
