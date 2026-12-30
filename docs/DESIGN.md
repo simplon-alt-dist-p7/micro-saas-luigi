@@ -2,8 +2,8 @@
 
 | Information | Valeur |
 | --- | --- |
-| Version | 0.7 |
-| Date | 24 décembre 2026 |
+| Version | 0.8 |
+| Date | 31 décembre 2026 |
 | Direction | Socle neutre, thème par organisation (marque blanche) et relief modéré (soft UI) |
 | Périmètre | Interface interne et portail client de la V1 |
 
@@ -264,7 +264,7 @@ Ce mode ne modifie ni les couleurs de texte, déjà au-dessus de `4,5:1`, ni les
 
 ## 10. Composants et interactions
 
-- La hauteur minimale des cibles interactives est de `44 px`.
+- La hauteur minimale des cibles interactives est de `44 px`, liens du pied de page et liens isolés compris. Une carte ouvrable est cliquable sur toute sa surface.
 - Le bouton principal utilise `brand-ink` avec un texte blanc et `shadow-primary` ; le bouton secondaire utilise la couleur de surface, une bordure forte et `shadow-raised`.
 - Une seule action principale est mise en avant par zone.
 - Les actions engageantes demandent une confirmation explicite (`Valider le livrable`, `Soumettre à validation`). L’encart de confirmation s’affiche en creux à l’emplacement de l’action.
@@ -326,6 +326,12 @@ Le portail client privilégie la compréhension : logo et couleur de l’ESN, av
 
 Un client rattaché à une seule mission arrive directement sur celle-ci. S’il en suit plusieurs, il choisit d’abord dans une liste (04b), où les missions qui attendent sa décision viennent en premier ; un lien `Vos missions`, au-dessus du titre, permet ensuite d’en changer. La liste ne montre que les missions auxquelles il est rattaché.
 
+Sur mobile, la décision se prend après la lecture. L’ordre est le même pour tous les écrans 05 : titre et statut, aperçu, contenu, pièce jointe, panneau de décision, historique. Juste sous le titre, un lien mène au panneau sans tout faire défiler ; son intitulé suit l’état (`Aller à votre décision`, `Voir la décision`, `Reprendre votre demande`). Aucune barre fixe ne recouvre le contenu, ce qui préserve la lecture à un zoom de 200 %. Les boutons d’un même choix sont empilés sur toute la largeur, l’action principale en premier.
+
+La saisie du motif reste utilisable avec le clavier ouvert : l’intitulé, le champ et les deux boutons tiennent dans la hauteur restante (`544 px` sur un écran de `844 px`). Le texte des champs mesure au moins `16 px`, sans quoi certains navigateurs mobiles agrandissent la page à la saisie. La page ne défile jamais d’elle-même à l’ouverture d’une confirmation : un bouton d’engagement pourrait arriver sous le doigt et transformer un double appui en décision.
+
+La barre d’avancement a une légende chiffrée, sur ordinateur comme sur mobile (« Validé : 2 », « À réviser : 1 », « À valider : 1 », selon les statuts présents), et un équivalent écrit (« 2 livrables validés sur 5 »). Les repères reprennent la forme des segments, pleine ou bordée. L’information reste ainsi complète sans la couleur.
+
 Tout livrable partagé reste consultable : `Consulter` ouvre un livrable `Validé` ou `À réviser` en lecture seule, avec ses fichiers, son historique et la décision prise (date, auteur, motif éventuel). `Examiner` est réservé au livrable `À valider`. Un livrable `En préparation` n’a pas de lien. Les textes affichés s’adressent au client : aucune note technique n’apparaît dans l’interface.
 
 ## 12. Accessibilité des maquettes
@@ -364,7 +370,7 @@ Les pages Maquettes HD, Wireframes et Accessibilité regroupent les écrans par 
 | Commun à tous les rôles | 00 connexion, 00c accès refusé |
 | Chef de projet | 00b accueil, 01 tableau de bord, 01b première mission, 01c chargement, 01d connexion interrompue, 02 et 02b création de mission, 03 et 03c espace mission, 03e à 03g soumission d’un livrable (confirmation, tâches ouvertes, soumis), 03h changement de statut d’une tâche |
 | Collaborateur | 03d espace mission en lecture seule hors de ses tâches : ni création de tâche, ni soumission de livrable |
-| Client invité | 04 portail, 04b choix de la mission, 04c aucun livrable à valider, 04d chargement impossible, 05 à 05e décision sur un livrable (confirmation, motif, validé, révision demandée), 05f livrable rouvert en lecture seule, 05g session expirée, 05h décision déjà prise, thèmes Forêt et Violet |
+| Client invité | 04 portail, 04b choix de la mission, 04c aucun livrable à valider, 04d chargement impossible, 05 à 05e décision sur un livrable (confirmation, motif, validé, révision demandée), 05f livrable rouvert en lecture seule, 05g session expirée, 05h décision déjà prise, saisie du motif avec le clavier ouvert (mobile), thèmes Forêt et Violet |
 | Administrateur | 06 apparence, 07 modules ; écrans prévus sur ordinateur uniquement |
 
 Les écrans sont exportés en PNG (échelle 1) dans [maquettes/exports/](maquettes/exports/README.md), dans le même classement ; le PDF destiné au dossier se régénère depuis pen.dev et n’est pas versionné.
