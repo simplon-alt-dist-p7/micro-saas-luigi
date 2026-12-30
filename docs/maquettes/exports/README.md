@@ -8,6 +8,10 @@ Images générées depuis [cockpit.pen](../cockpit.pen) (échelle 1), rangées p
 
 ![00-connexion-mobile](png/hd/commun-a-tous-les-roles/00-connexion-mobile.png)
 
+![00c-acces-refuse](png/hd/commun-a-tous-les-roles/00c-acces-refuse.png)
+
+![00c-acces-refuse-mobile](png/hd/commun-a-tous-les-roles/00c-acces-refuse-mobile.png)
+
 ## Chef de projet
 
 ![00b-accueil](png/hd/chef-de-projet/00b-accueil.png)
@@ -17,6 +21,18 @@ Images générées depuis [cockpit.pen](../cockpit.pen) (échelle 1), rangées p
 ![01-tableau-de-bord-des-missions](png/hd/chef-de-projet/01-tableau-de-bord-des-missions.png)
 
 ![01-tableau-de-bord-mobile](png/hd/chef-de-projet/01-tableau-de-bord-mobile.png)
+
+![01b-premiere-mission](png/hd/chef-de-projet/01b-premiere-mission.png)
+
+![01b-premiere-mission-mobile](png/hd/chef-de-projet/01b-premiere-mission-mobile.png)
+
+![01c-missions-chargement](png/hd/chef-de-projet/01c-missions-chargement.png)
+
+![01c-missions-chargement-mobile](png/hd/chef-de-projet/01c-missions-chargement-mobile.png)
+
+![01d-missions-connexion-interrompue](png/hd/chef-de-projet/01d-missions-connexion-interrompue.png)
+
+![01d-missions-connexion-interrompue-mobile](png/hd/chef-de-projet/01d-missions-connexion-interrompue-mobile.png)
 
 ![02-creer-une-mission](png/hd/chef-de-projet/02-creer-une-mission.png)
 
@@ -62,6 +78,18 @@ Images générées depuis [cockpit.pen](../cockpit.pen) (échelle 1), rangées p
 
 ![04-portail-client-vue-mission](png/hd/client-invite/04-portail-client-vue-mission.png)
 
+![04b-choix-de-la-mission](png/hd/client-invite/04b-choix-de-la-mission.png)
+
+![04b-choix-de-la-mission-mobile](png/hd/client-invite/04b-choix-de-la-mission-mobile.png)
+
+![04c-portail-client-aucun-livrable-a-valider](png/hd/client-invite/04c-portail-client-aucun-livrable-a-valider.png)
+
+![04c-portail-client-aucun-livrable-a-valider-mobile](png/hd/client-invite/04c-portail-client-aucun-livrable-a-valider-mobile.png)
+
+![04d-portail-client-chargement-impossible](png/hd/client-invite/04d-portail-client-chargement-impossible.png)
+
+![04d-portail-client-chargement-impossible-mobile](png/hd/client-invite/04d-portail-client-chargement-impossible-mobile.png)
+
 ![05-decision-sur-un-livrable](png/hd/client-invite/05-decision-sur-un-livrable.png)
 
 ![05-decision-sur-un-livrable-mobile](png/hd/client-invite/05-decision-sur-un-livrable-mobile.png)
@@ -75,6 +103,14 @@ Images générées depuis [cockpit.pen](../cockpit.pen) (échelle 1), rangées p
 ![05e-decision-revision-demandee](png/hd/client-invite/05e-decision-revision-demandee.png)
 
 ![05f-livrable-rouvert-lecture-seule](png/hd/client-invite/05f-livrable-rouvert-lecture-seule.png)
+
+![05g-decision-session-expiree](png/hd/client-invite/05g-decision-session-expiree.png)
+
+![05g-decision-session-expiree-mobile](png/hd/client-invite/05g-decision-session-expiree-mobile.png)
+
+![05h-decision-deja-prise](png/hd/client-invite/05h-decision-deja-prise.png)
+
+![05h-decision-deja-prise-mobile](png/hd/client-invite/05h-decision-deja-prise-mobile.png)
 
 ## Administrateur
 
