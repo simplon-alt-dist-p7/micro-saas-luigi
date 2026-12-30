@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
   <title id="title">Diagramme UML des cas d’utilisation de la V1</title>
-  <desc id="desc">Interactions des administrateurs, chefs de projet, collaborateurs et clients invités avec le cockpit de suivi de mission.</desc>
+  <desc id="desc">Interactions des administrateurs, chefs de projet, collaborateurs et clients invités avec le cockpit de suivi de mission. L’administrateur dispose de tous les droits du chef de projet.</desc>
   <defs>
     <style>
       .title { font-family: Arial, sans-serif; font-size: 34px; font-weight: 700; fill: #172033; }
@@ -13,6 +13,8 @@
       .actor-line { stroke: #172033; stroke-width: 3; stroke-linecap: round; fill: none; }
       .actor-text { font-family: Arial, sans-serif; font-size: 18px; font-weight: 700; fill: #172033; text-anchor: middle; }
       .link { stroke: #75839a; stroke-width: 2; fill: none; }
+      .generalization { stroke: #172033; stroke-width: 2.5; fill: none; }
+      .generalization-head { stroke: #172033; stroke-width: 2.5; fill: #ffffff; stroke-linejoin: round; }
       .include { stroke: #7a5aa6; stroke-width: 2; stroke-dasharray: 8 7; fill: none; }
       .include-text { font-family: Arial, sans-serif; font-size: 15px; font-style: italic; fill: #68498f; }
       .issue { font-family: Menlo, monospace; font-size: 14px; font-weight: 700; fill: #375b91; text-anchor: middle; }
@@ -51,61 +53,67 @@
   <text x="1455" y="738" class="actor-text">Client invité</text>
 
   <!-- Associations acteurs / cas -->
-  <path d="M187 280 L319 227" class="link"/>
-  <path d="M187 290 L651 222" class="link"/>
-  <path d="M187 305 L317 337" class="link"/>
-  <path d="M187 320 L334 449" class="link"/>
-  <path d="M187 540 L667 240" class="link"/>
-  <path d="M187 550 L658 362" class="link"/>
-  <path d="M187 565 L652 483" class="link"/>
-  <path d="M187 580 L316 600" class="link"/>
-  <path d="M187 610 L652 727" class="link"/>
-  <path d="M187 830 L694 253" class="link"/>
-  <path d="M187 850 L317 810" class="link"/>
-  <path d="M1413 595 L927 243" class="link"/>
-  <path d="M1413 605 L1256 432" class="link"/>
-  <path d="M1413 620 L1284 596" class="link"/>
-  <path d="M1413 640 L1269 756" class="link"/>
+  <path d="M187 280 L322 230" class="link"/>
+  <path d="M187 295 L316 328" class="link"/>
+  <path d="M187 312 L326 436" class="link"/>
+  <path d="M187 535 C250 420 250 275 330 275 L600 275 C635 275 655 262 678 246" class="link"/>
+  <path d="M187 545 C250 490 255 395 330 395 L600 395 C632 395 642 378 656 360" class="link"/>
+  <path d="M187 556 C240 540 270 515 330 515 L600 515 C630 515 640 502 654 485" class="link"/>
+  <path d="M187 565 L315 574" class="link"/>
+  <path d="M187 580 L320 682" class="link"/>
+  <path d="M187 600 C225 700 260 755 330 755 L600 755 C620 755 635 750 650 744" class="link"/>
+  <path d="M187 825 C250 760 255 635 330 635 L590 635 C625 635 632 615 632 585 L632 330 C632 290 665 268 698 252" class="link"/>
+  <path d="M187 845 L316 822" class="link"/>
+  <path d="M1413 590 C1395 420 1330 310 1180 300 C1080 292 1000 270 937 235" class="link"/>
+  <path d="M1413 605 L1252 432" class="link"/>
+  <path d="M1413 620 L1284 597" class="link"/>
+  <path d="M1413 640 L1264 754" class="link"/>
+  <!-- Généralisation : l’administrateur dispose des droits du chef de projet -->
+  <path d="M145 432 L145 458" class="generalization"/>
+  <path d="M145 474 L135 457 L155 457 Z" class="generalization-head"/>
   <!-- Cas d'utilisation -->
-  <ellipse cx="465" cy="215" rx="150" ry="54" class="usecase"/>
+  <ellipse cx="465" cy="215" rx="150" ry="50" class="usecase"/>
   <text x="465" y="199" class="issue">#49</text>
   <text x="465" y="221" class="usecase-text">Activer ou désactiver</text>
   <text x="465" y="243" class="usecase-text">un module</text>
-  <ellipse cx="465" cy="345" rx="150" ry="54" class="usecase"/>
-  <text x="465" y="340" class="usecase-text">Gérer les utilisateurs</text>
-  <text x="465" y="362" class="usecase-text">et les clients</text>
-  <ellipse cx="465" cy="475" rx="150" ry="54" class="usecase"/>
-  <text x="465" y="459" class="issue">#47</text>
-  <text x="465" y="481" class="usecase-text">Personnaliser l’apparence</text>
-  <text x="465" y="503" class="usecase-text">de l’organisation</text>
-  <ellipse cx="465" cy="605" rx="150" ry="54" class="usecase"/>
-  <text x="465" y="600" class="usecase-text">Organiser les tâches</text>
-  <text x="465" y="622" class="usecase-text">dans le Kanban interne</text>
-  <ellipse cx="465" cy="800" rx="150" ry="54" class="usecase"/>
-  <text x="465" y="784" class="issue">#6</text>
-  <text x="465" y="806" class="usecase-text">Mettre à jour une tâche</text>
-  <text x="465" y="828" class="usecase-text">interne autorisée</text>
-  <ellipse cx="800" cy="215" rx="150" ry="54" class="usecase"/>
+  <ellipse cx="465" cy="335" rx="150" ry="50" class="usecase"/>
+  <text x="465" y="330" class="usecase-text">Gérer l’équipe</text>
+  <text x="465" y="352" class="usecase-text">et les rôles</text>
+  <ellipse cx="465" cy="455" rx="150" ry="50" class="usecase"/>
+  <text x="465" y="439" class="issue">#47</text>
+  <text x="465" y="461" class="usecase-text">Personnaliser l’apparence</text>
+  <text x="465" y="483" class="usecase-text">de l’organisation</text>
+  <ellipse cx="465" cy="575" rx="150" ry="50" class="usecase"/>
+  <text x="465" y="570" class="usecase-text">Organiser les tâches</text>
+  <text x="465" y="592" class="usecase-text">dans le Kanban interne</text>
+  <ellipse cx="465" cy="695" rx="150" ry="50" class="usecase"/>
+  <text x="465" y="690" class="usecase-text">Gérer les clients</text>
+  <text x="465" y="712" class="usecase-text">et inviter leurs contacts</text>
+  <ellipse cx="465" cy="815" rx="150" ry="50" class="usecase"/>
+  <text x="465" y="799" class="issue">#6</text>
+  <text x="465" y="821" class="usecase-text">Mettre à jour une tâche</text>
+  <text x="465" y="843" class="usecase-text">interne autorisée</text>
+  <ellipse cx="800" cy="215" rx="150" ry="50" class="usecase"/>
   <text x="800" y="221" class="usecase-text">S’authentifier</text>
-  <ellipse cx="800" cy="345" rx="150" ry="54" class="usecase"/>
+  <ellipse cx="800" cy="345" rx="150" ry="50" class="usecase"/>
   <text x="800" y="329" class="issue">#8</text>
   <text x="800" y="351" class="usecase-text">Créer une mission</text>
   <text x="800" y="373" class="usecase-text">et définir ses livrables</text>
-  <ellipse cx="800" cy="475" rx="150" ry="54" class="usecase"/>
+  <ellipse cx="800" cy="475" rx="150" ry="50" class="usecase"/>
   <text x="800" y="459" class="issue">#50</text>
   <text x="800" y="481" class="usecase-text">Soumettre un livrable</text>
   <text x="800" y="503" class="usecase-text">à validation</text>
-  <ellipse cx="800" cy="740" rx="150" ry="54" class="usecase"/>
+  <ellipse cx="800" cy="740" rx="150" ry="50" class="usecase"/>
   <text x="800" y="735" class="usecase-text">Consulter l’historique</text>
   <text x="800" y="757" class="usecase-text">de la mission</text>
-  <ellipse cx="1135" cy="400" rx="150" ry="54" class="usecase-client"/>
+  <ellipse cx="1135" cy="400" rx="150" ry="50" class="usecase-client"/>
   <text x="1135" y="384" class="issue">#16</text>
   <text x="1135" y="406" class="usecase-text">Consulter l’avancement</text>
   <text x="1135" y="428" class="usecase-text">d’une mission autorisée</text>
-  <ellipse cx="1135" cy="590" rx="150" ry="54" class="usecase-client"/>
-  <text x="1135" y="585" class="issue">#11</text>
-  <text x="1135" y="607" class="usecase-text">Valider un livrable</text>
-  <ellipse cx="1135" cy="780" rx="150" ry="54" class="usecase-client"/>
+  <ellipse cx="1135" cy="590" rx="150" ry="50" class="usecase-client"/>
+  <text x="1135" y="574" class="issue">#11</text>
+  <text x="1135" y="596" class="usecase-text">Valider un livrable</text>
+  <ellipse cx="1135" cy="780" rx="150" ry="50" class="usecase-client"/>
   <text x="1135" y="764" class="issue">#32</text>
   <text x="1135" y="786" class="usecase-text">Demander une révision</text>
   <text x="1135" y="808" class="usecase-text">avec un motif</text>
@@ -120,4 +128,8 @@
   <line x1="755" y1="1050" x2="815" y2="1050" class="include"/>
   <path d="M815 1050 L797 1041 L797 1059 Z" fill="#7a5aa6"/>
   <text x="830" y="1055" class="legend">relation d’inclusion</text>
+  <line x1="1060" y1="1050" x2="1106" y2="1050" class="generalization"/>
+  <path d="M1122 1050 L1105 1040 L1105 1060 Z" class="generalization-head"/>
+  <text x="1137" y="1055" class="legend">généralisation : l’administrateur a tous les droits</text>
+  <text x="1137" y="1075" class="legend">du chef de projet</text>
 </svg>

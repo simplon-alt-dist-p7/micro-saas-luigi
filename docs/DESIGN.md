@@ -2,7 +2,7 @@
 
 | Information | Valeur |
 | --- | --- |
-| Version | 0.8 |
+| Version | 0.9 |
 | Date | 31 décembre 2026 |
 | Direction | Socle neutre, thème par organisation (marque blanche) et relief modéré (soft UI) |
 | Périmètre | Interface interne et portail client de la V1 |
@@ -316,6 +316,18 @@ Pour un collaborateur, les cartes des autres membres sont en lecture seule : à 
 
 Les menus et volets s’ouvrent au clic ou au clavier, s’affichent par-dessus le contenu, restent ouverts tant que le pointeur ou le focus s’y trouve, se ferment avec Échap en rendant le focus au bouton d’origine (`aria-expanded`, `aria-controls`, RGAA 10.13).
 
+Les clients et l’équipe se gèrent depuis la navigation, pas depuis Paramètres. Les mêmes écrans servent à tous les rôles ; seules les actions changent :
+
+| Rôle | Clients | Équipe |
+| --- | --- | --- |
+| Administrateur | Tous les clients ; ajoute un client et invite des contacts (08, 08b) | Tous les membres et les invitations en attente ; invite un membre et change un rôle (09, 09b) |
+| Chef de projet | Tous les clients ; ajoute un client et invite des contacts (08, 08b) | Tous les membres, en lecture seule (09c) |
+| Collaborateur | Les clients de ses missions, en lecture seule (08c) | Tous les membres, en lecture seule (09c) |
+
+En lecture seule, les commandes sont retirées et non grisées. Une ligne d’information entre deux filets, avec un cadenas, dit pourquoi et à qui s’adresser. Pour les clients, le collaborateur s’adresse à son chef de projet ; pour l’équipe, à l’administrateur. L’écran Équipe explique toujours ce que permet chaque rôle. L’administrateur unique d’une organisation ne peut pas changer son propre rôle, et l’écran le dit.
+
+`Inviter un contact` ouvre le formulaire sous le client concerné et place le focus dans le premier champ ; `Annuler` rend le focus au lien. Choisir un autre rôle dans la liste n’applique rien : une question s’affiche sous le membre, avec les droits du nouveau rôle, `Annuler` et `Oui, changer le rôle`. Le focus reste dans la liste, car une liste déroulante peut changer de valeur au clavier sans intention de valider ; la question est annoncée aux technologies d’assistance. Une invitation en attente affiche sa date d’envoi et peut être renvoyée.
+
 Un module s’active par un interrupteur (`role="switch"`, `aria-checked`) dont le nom accessible contient celui du module (« Module Missions ») et dont l’état est aussi écrit en toutes lettres. La désactivation demande une confirmation ; le nouvel état est annoncé aux technologies d’assistance.
 
 Sur mobile, la barre latérale devient une barre d’onglets en bas d’écran avec les mêmes cinq accès (Accueil, Missions, Clients, Équipe, Plus). Le Kanban s’affiche une colonne à la fois, par des onglets d’état avec compteurs ; le changement de statut passe par le menu de la carte, le glissement n’étant jamais obligatoire.
@@ -356,7 +368,7 @@ La source de référence des maquettes est le fichier pen.dev `docs/maquettes/co
 
 - **Design system** : couleurs, contrastes, thèmes, typographie, relief, rayons, espacements, règles d’usage ;
 - **Composants** : bouton, badge de statut, code livrable, avatar, champ, élément de navigation, carte de tâche, barre latérale, en-tête et pied de page du portail ;
-- **Maquettes HD** : connexion, accueil transverse et écrans 01 à 07 (ordinateur et mobile), vue collaborateur de l’espace mission (03d), états (erreurs, confirmations, soumission avec tâches ouvertes, soumis, validé, révision demandée, livrable rouvert en lecture seule, menu « Plus » ouvert, menu d’une tâche ouvert, première mission, chargement, connexion interrompue, session expirée, décision déjà prise, accès refusé), démonstration des thèmes Forêt et Violet ;
+- **Maquettes HD** : connexion, accueil transverse et écrans 01 à 09 (ordinateur et mobile, sauf les paramètres 06 et 07, sur ordinateur uniquement), vue collaborateur de l’espace mission (03d), états (erreurs, confirmations, soumission avec tâches ouvertes, soumis, validé, révision demandée, livrable rouvert en lecture seule, menu « Plus » ouvert, menu d’une tâche ouvert, première mission, chargement, connexion interrompue, session expirée, décision déjà prise, accès refusé), démonstration des thèmes Forêt et Violet ;
 - **Accessibilité (RGAA)** : écrans annotés (ordre de tabulation, structure, noms accessibles, erreurs) ;
 - **Wireframes** : tous les écrans des maquettes HD (ordinateur, états et mobile), hors démonstration des thèmes, avec le thème `fidelite: wireframe` ;
 - **Parcours** : schéma d’enchaînement des écrans, puis un storyboard par utilisateur (chef de projet, client invité, collaborateur, administrateur, mobile) où chaque élément cliqué porte un repère numéroté relié par une flèche à l’écran suivant ;
@@ -368,10 +380,10 @@ Les pages Maquettes HD, Wireframes et Accessibilité regroupent les écrans par 
 | Utilisateur | Écrans |
 | --- | --- |
 | Commun à tous les rôles | 00 connexion, 00c accès refusé |
-| Chef de projet | 00b accueil, 01 tableau de bord, 01b première mission, 01c chargement, 01d connexion interrompue, 02 et 02b création de mission, 03 et 03c espace mission, 03e à 03g soumission d’un livrable (confirmation, tâches ouvertes, soumis), 03h changement de statut d’une tâche |
-| Collaborateur | 03d espace mission en lecture seule hors de ses tâches : ni création de tâche, ni soumission de livrable |
+| Chef de projet | 00b accueil, 01 tableau de bord, 01b première mission, 01c chargement, 01d connexion interrompue, 02 et 02b création de mission, 03 et 03c espace mission, 03e à 03g soumission d’un livrable (confirmation, tâches ouvertes, soumis), 03h changement de statut d’une tâche ; 08 clients, 08b ajouter un client ; 09c équipe en lecture seule, comme le collaborateur |
+| Collaborateur | 03d espace mission en lecture seule hors de ses tâches : ni création de tâche, ni soumission de livrable ; 08c clients et 09c équipe en lecture seule |
 | Client invité | 04 portail, 04b choix de la mission, 04c aucun livrable à valider, 04d chargement impossible, 05 à 05e décision sur un livrable (confirmation, motif, validé, révision demandée), 05f livrable rouvert en lecture seule, 05g session expirée, 05h décision déjà prise, saisie du motif avec le clavier ouvert (mobile), thèmes Forêt et Violet |
-| Administrateur | 06 apparence, 07 modules ; écrans prévus sur ordinateur uniquement |
+| Administrateur | Tous les écrans du chef de projet, et : 06 apparence et 07 modules, sur ordinateur uniquement ; 09 équipe, 09b inviter un membre |
 
 Les écrans sont exportés en PNG (échelle 1) dans [maquettes/exports/](maquettes/exports/README.md), dans le même classement ; le PDF destiné au dossier se régénère depuis pen.dev et n’est pas versionné.
 

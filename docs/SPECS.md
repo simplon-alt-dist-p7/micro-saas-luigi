@@ -2,8 +2,8 @@
 
 | Information | Valeur |
 | --- | --- |
-| Version | 0.4 |
-| Date | 24 décembre 2026 |
+| Version | 0.5 |
+| Date | 31 décembre 2026 |
 | Statut | Spécifications de la V1 |
 | Epic | #41 — Spécifications & architecture |
 
@@ -15,10 +15,22 @@ Ces spécifications décrivent des comportements métier observables. Elles ne p
 
 ## 2. Acteurs
 
-- **Administrateur :** gère l’organisation, ses utilisateurs et ses clients, son apparence et ses modules activés.
-- **Chef de projet :** crée les missions et livrables, organise le travail interne et soumet les livrables.
+- **Administrateur :** dispose de tous les droits du chef de projet. Gère aussi l’organisation, les comptes et les rôles de l’équipe, l’apparence et les modules activés.
+- **Chef de projet :** ajoute les clients et invite leurs contacts, crée les missions et livrables, y rattache collaborateurs et contacts, organise le travail interne et soumet les livrables.
 - **Collaborateur :** consulte les tâches internes des missions auxquelles il est rattaché et met à jour celles qui lui sont assignées.
 - **Client invité :** consulte uniquement les missions auxquelles il est rattaché et répond aux demandes de validation.
+
+### Droits par rôle dans l’espace interne
+
+| Action | Administrateur | Chef de projet | Collaborateur |
+| --- | --- | --- | --- |
+| Créer et piloter des missions, soumettre un livrable | oui | oui | non |
+| Ajouter un client et inviter ses contacts | oui | oui | non |
+| Rattacher des collaborateurs et des contacts à une mission | oui | oui | non |
+| Inviter un membre de l’équipe et changer un rôle | oui | non | non |
+| Régler l’apparence et activer les modules | oui | non | non |
+
+Dans les scénarios de ce document, « un chef de projet » désigne aussi un administrateur, qui dispose des mêmes droits.
 
 ## 3. Vocabulaire métier
 
