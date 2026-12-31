@@ -2,7 +2,7 @@
 
 | Information | Valeur |
 | --- | --- |
-| Version | 0.6 |
+| Version | 0.7 |
 | Date | 31 décembre 2026 |
 | Statut | Spécifications de la V1 |
 | Epic | #41 — Spécifications & architecture |
@@ -83,6 +83,17 @@ Fonctionnalité: Création d’une mission client
     Quand il tente de créer une mission sans livrable
     Alors la création est refusée
     Et aucune mission incomplète n’est enregistrée
+
+  Scénario: Refuser un livrable incomplet ou mal daté
+    Étant donné un chef de projet qui prépare une mission
+    Quand il saisit un livrable sans nom ou avec une date qui n’existe pas
+    Alors le livrable n’est pas ajouté
+    Et chaque champ à corriger est signalé
+
+  Scénario: Corriger un livrable avant la création
+    Étant donné un chef de projet qui a ajouté un livrable à la mission en préparation
+    Quand il modifie son nom ou sa date prévue
+    Alors la mission est créée avec les valeurs corrigées
 
   Scénario: Rattacher des personnes dès la création
     Étant donné un chef de projet qui crée une mission pour un client

@@ -42,6 +42,14 @@ Images générées depuis [cockpit.pen](../cockpit.pen) (échelle 1), rangées p
 
 ![02b-creer-une-mission-erreur-aucun-livrable-mobile](png/hd/chef-de-projet/02b-creer-une-mission-erreur-aucun-livrable-mobile.png)
 
+![02c-creer-une-mission-ajout-d-un-livrable](png/hd/chef-de-projet/02c-creer-une-mission-ajout-d-un-livrable.png)
+
+![02c-creer-une-mission-ajout-d-un-livrable-mobile](png/hd/chef-de-projet/02c-creer-une-mission-ajout-d-un-livrable-mobile.png)
+
+![02d-creer-une-mission-modification-d-un-livrable-erreurs](png/hd/chef-de-projet/02d-creer-une-mission-modification-d-un-livrable-erreurs.png)
+
+![02d-creer-une-mission-modification-d-un-livrable-erreurs-mobile](png/hd/chef-de-projet/02d-creer-une-mission-modification-d-un-livrable-erreurs-mobile.png)
+
 ![03-espace-mission](png/hd/chef-de-projet/03-espace-mission.png)
 
 ![03-espace-mission-mobile-livrables](png/hd/chef-de-projet/03-espace-mission-mobile-livrables.png)

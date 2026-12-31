@@ -2,7 +2,7 @@
 
 | Information | Valeur |
 | --- | --- |
-| Version | 0.10 |
+| Version | 0.11 |
 | Date | 31 décembre 2026 |
 | Direction | Socle neutre, thème par organisation (marque blanche) et relief modéré (soft UI) |
 | Périmètre | Interface interne et portail client de la V1 |
@@ -330,6 +330,10 @@ En lecture seule, les commandes sont retirées et non grisées. Une ligne d’in
 
 La création d’une mission (02) se termine par le bloc `Accès à la mission`, qui rattache les personnes en deux groupes de cases à cocher : l’équipe, puis les contacts du client choisi. Chaque groupe dit ce que les personnes cochées pourront voir et affiche leur nombre. Changer de client propose ses contacts sans en cocher aucun : un accès au portail est toujours un choix explicite. Sans contact coché, un message prévient que personne ne pourra valider les livrables, mais la création reste possible. Au-delà de huit personnes, un champ de recherche précède la liste.
 
+`Ajouter un livrable` laisse place à une saisie dans le bloc `Livrables` (02c) : nom obligatoire, date prévue facultative au format `jj/mm/aaaa`. Le code du livrable à venir (`LIV-03`) est affiché dès l’ouverture. Le focus va au premier champ, la touche Entrée enregistre, puis le focus revient au bouton pour enchaîner et l’ajout est annoncé. Sans date, la ligne affiche `À planifier`. Le crayon d’une ligne ouvre la même saisie à la place de la ligne (02d) et retrouve le focus à la fermeture.
+
+Un nom vide ou une date impossible, comme le `31/02/2027`, est signalé sous le champ, par un contour, une icône et un texte reliés au champ (`aria-invalid`, `aria-describedby`). Une saisie commencée n’est jamais perdue : créer la mission ou modifier une autre ligne demande d’abord de l’enregistrer ou de l’annuler.
+
 À la validation, le focus va au premier élément à corriger, relié à son message (`aria-describedby`), puis au lien `Ouvrir l’espace mission` en cas de succès : sur mobile, l’alerte placée en haut du formulaire serait sinon hors de vue. Retirer un livrable rend le focus au bouton `Ajouter un livrable`. Sur mobile, les champs sont empilés et l’aperçu côté client est remplacé par un court texte.
 
 Un module s’active par un interrupteur (`role="switch"`, `aria-checked`) dont le nom accessible contient celui du module (« Module Missions ») et dont l’état est aussi écrit en toutes lettres. La désactivation demande une confirmation ; le nouvel état est annoncé aux technologies d’assistance.
@@ -384,7 +388,7 @@ Les pages Maquettes HD, Wireframes et Accessibilité regroupent les écrans par 
 | Utilisateur | Écrans |
 | --- | --- |
 | Commun à tous les rôles | 00 connexion, 00c accès refusé |
-| Chef de projet | 00b accueil, 01 tableau de bord, 01b première mission, 01c chargement, 01d connexion interrompue, 02 et 02b création de mission et accès (ordinateur et mobile), 03 et 03c espace mission, 03e à 03g soumission d’un livrable (confirmation, tâches ouvertes, soumis), 03h changement de statut d’une tâche ; 08 clients, 08b ajouter un client ; 09c équipe en lecture seule, comme le collaborateur |
+| Chef de projet | 00b accueil, 01 tableau de bord, 01b première mission, 01c chargement, 01d connexion interrompue, 02 à 02d création de mission, accès et saisie des livrables (ordinateur et mobile), 03 et 03c espace mission, 03e à 03g soumission d’un livrable (confirmation, tâches ouvertes, soumis), 03h changement de statut d’une tâche ; 08 clients, 08b ajouter un client ; 09c équipe en lecture seule, comme le collaborateur |
 | Collaborateur | 03d espace mission en lecture seule hors de ses tâches : ni création de tâche, ni soumission de livrable ; 08c clients et 09c équipe en lecture seule |
 | Client invité | 04 portail, 04b choix de la mission, 04c aucun livrable à valider, 04d chargement impossible, 05 à 05e décision sur un livrable (confirmation, motif, validé, révision demandée), 05f livrable rouvert en lecture seule, 05g session expirée, 05h décision déjà prise, saisie du motif avec le clavier ouvert (mobile), thèmes Forêt et Violet |
 | Administrateur | Tous les écrans du chef de projet, et : 06 apparence et 07 modules, sur ordinateur uniquement ; 09 équipe, 09b inviter un membre |
