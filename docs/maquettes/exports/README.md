@@ -96,13 +96,25 @@ Images générées depuis [cockpit.pen](../cockpit.pen) (échelle 1), rangées p
 
 ![05b-decision-confirmation](png/hd/client-invite/05b-decision-confirmation.png)
 
+![05b-decision-confirmation-mobile](png/hd/client-invite/05b-decision-confirmation-mobile.png)
+
 ![05c-decision-motif-obligatoire](png/hd/client-invite/05c-decision-motif-obligatoire.png)
+
+![05c-decision-motif-obligatoire-mobile](png/hd/client-invite/05c-decision-motif-obligatoire-mobile.png)
+
+![05c-decision-motif-clavier-ouvert-mobile](png/hd/client-invite/05c-decision-motif-clavier-ouvert-mobile.png)
 
 ![05d-livrable-valide](png/hd/client-invite/05d-livrable-valide.png)
 
+![05d-livrable-valide-mobile](png/hd/client-invite/05d-livrable-valide-mobile.png)
+
 ![05e-decision-revision-demandee](png/hd/client-invite/05e-decision-revision-demandee.png)
 
+![05e-decision-revision-demandee-mobile](png/hd/client-invite/05e-decision-revision-demandee-mobile.png)
+
 ![05f-livrable-rouvert-lecture-seule](png/hd/client-invite/05f-livrable-rouvert-lecture-seule.png)
+
+![05f-livrable-rouvert-lecture-seule-mobile](png/hd/client-invite/05f-livrable-rouvert-lecture-seule-mobile.png)
 
 ![05g-decision-session-expiree](png/hd/client-invite/05g-decision-session-expiree.png)
 
