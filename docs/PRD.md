@@ -2,8 +2,8 @@
 
 | Information | Valeur |
 | --- | --- |
-| Version | 0.3 |
-| Date | 15 décembre 2026 |
+| Version | 0.4 |
+| Date | 31 décembre 2026 |
 | Statut | Hypothèse produit à valider |
 | Phase | Conception — Phase 1 |
 
@@ -43,6 +43,8 @@ Petites ESN et agences numériques françaises de 5 à 30 personnes réalisant s
 
 Il supervise plusieurs missions en parallèle, répartit le travail et communique régulièrement leur avancement. Son équipe utilise un outil de tâches, une messagerie et des documents partagés. Il veut réduire les doubles saisies et présenter une information claire aux clients sans les inviter dans l’espace de travail interne.
 
+Dans Cockpit, Antoine a le rôle Administrateur : il pilote ses missions et gère l’organisation avec un seul compte.
+
 Ses objectifs sont :
 
 - connaître rapidement l’état réel de chaque mission ;
@@ -52,8 +54,8 @@ Ses objectifs sont :
 
 ### Autres acteurs
 
-- **Administrateur :** gère l’organisation, ses utilisateurs et ses clients, son apparence et ses modules activés.
-- **Chef de projet :** crée les missions, organise les tâches et soumet les livrables.
+- **Administrateur :** dispose de tous les droits du chef de projet. Gère aussi l’organisation, les comptes et les rôles de l’équipe, l’apparence et les modules activés.
+- **Chef de projet :** ajoute les clients et invite leurs contacts, crée les missions, y rattache collaborateurs et contacts, organise les tâches et soumet les livrables.
 - **Collaborateur :** consulte les tâches internes des missions auxquelles il est rattaché et met à jour celles qui lui sont assignées.
 - **Client invité :** consulte ses missions et répond aux demandes de validation.
 
@@ -111,7 +113,9 @@ La fonctionnalité principale est le **suivi et la validation des livrables d’
 - Toutes les données sont rattachées à une organisation et cloisonnées entre organisations.
 - Un client invité ne voit que les missions auxquelles il est explicitement rattaché.
 - Les tâches, estimations et informations internes ne sont jamais exposées au client.
-- Seul un chef de projet peut soumettre un livrable à validation.
+- Seul un chef de projet ou un administrateur peut soumettre un livrable à validation.
+- Seul un chef de projet ou un administrateur peut ajouter un client, inviter ses contacts et rattacher des personnes à une mission.
+- Seul un administrateur peut créer le compte d’un membre de l’équipe ou changer un rôle, afin que personne ne puisse augmenter ses propres droits.
 - Seul un client autorisé sur la mission peut répondre à cette demande.
 - Un livrable soumis peut être validé ou renvoyé en révision.
 - Une demande de révision comporte obligatoirement un motif.

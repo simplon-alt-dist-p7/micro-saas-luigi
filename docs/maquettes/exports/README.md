@@ -62,11 +62,27 @@ Images générées depuis [cockpit.pen](../cockpit.pen) (échelle 1), rangées p
 
 ![03h-changer-le-statut-d-une-tache-mobile](png/hd/chef-de-projet/03h-changer-le-statut-d-une-tache-mobile.png)
 
+![08-clients](png/hd/chef-de-projet/08-clients.png)
+
+![08-clients-mobile](png/hd/chef-de-projet/08-clients-mobile.png)
+
+![08b-ajouter-un-client](png/hd/chef-de-projet/08b-ajouter-un-client.png)
+
+![08b-ajouter-un-client-mobile](png/hd/chef-de-projet/08b-ajouter-un-client-mobile.png)
+
 ## Collaborateur
 
 ![03d-espace-mission-vue-collaborateur](png/hd/collaborateur/03d-espace-mission-vue-collaborateur.png)
 
 ![03d-espace-mission-vue-collaborateur-mobile-taches](png/hd/collaborateur/03d-espace-mission-vue-collaborateur-mobile-taches.png)
+
+![08c-clients-lecture-seule](png/hd/collaborateur/08c-clients-lecture-seule.png)
+
+![08c-clients-lecture-seule-mobile](png/hd/collaborateur/08c-clients-lecture-seule-mobile.png)
+
+![09c-equipe-lecture-seule](png/hd/collaborateur/09c-equipe-lecture-seule.png)
+
+![09c-equipe-lecture-seule-mobile](png/hd/collaborateur/09c-equipe-lecture-seule-mobile.png)
 
 ## Client invité
 
@@ -129,6 +145,14 @@ Images générées depuis [cockpit.pen](../cockpit.pen) (échelle 1), rangées p
 ![06-parametres-apparence-de-l-organisation](png/hd/administrateur/06-parametres-apparence-de-l-organisation.png)
 
 ![07-parametres-modules-de-l-organisation](png/hd/administrateur/07-parametres-modules-de-l-organisation.png)
+
+![09-equipe](png/hd/administrateur/09-equipe.png)
+
+![09-equipe-mobile](png/hd/administrateur/09-equipe-mobile.png)
+
+![09b-inviter-un-membre](png/hd/administrateur/09b-inviter-un-membre.png)
+
+![09b-inviter-un-membre-mobile](png/hd/administrateur/09b-inviter-un-membre-mobile.png)
 
 ## Accessibilité (RGAA), client invité
 
