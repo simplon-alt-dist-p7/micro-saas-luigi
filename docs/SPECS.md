@@ -2,7 +2,7 @@
 
 | Information | Valeur |
 | --- | --- |
-| Version | 0.5 |
+| Version | 0.6 |
 | Date | 31 décembre 2026 |
 | Statut | Spécifications de la V1 |
 | Epic | #41 — Spécifications & architecture |
@@ -83,6 +83,23 @@ Fonctionnalité: Création d’une mission client
     Quand il tente de créer une mission sans livrable
     Alors la création est refusée
     Et aucune mission incomplète n’est enregistrée
+
+  Scénario: Rattacher des personnes dès la création
+    Étant donné un chef de projet qui crée une mission pour un client
+    Quand il choisit des membres de l’équipe et des contacts de ce client
+    Alors ces personnes, et elles seules, accèdent à la mission avec lui et les administrateurs
+
+  Scénario: Refuser le contact d’un autre client
+    Étant donné un chef de projet qui crée une mission pour un client
+    Quand il tente de rattacher un contact d’un autre client
+    Alors le rattachement est refusé
+    Et la mission reste invisible pour ce contact
+
+  Scénario: Avertir quand aucun contact n’est rattaché
+    Étant donné un chef de projet qui n’a choisi aucun contact du client
+    Quand il prépare la création de la mission
+    Alors il est averti que personne ne pourra valider les livrables
+    Et il peut tout de même créer la mission
 ```
 
 ### US2 — Mettre à jour les tâches internes (#6)
@@ -410,7 +427,7 @@ Fonctionnalité: États d’affichage des écrans
 
 | User Story | Scénario principal | Cas d’erreur principal | Cas d’utilisation UML |
 | --- | --- | --- | --- |
-| US1 (#8) | Créer une mission comportant des livrables | Mission sans livrable | Créer une mission et définir ses livrables |
+| US1 (#8) | Créer une mission comportant des livrables et y rattacher des personnes | Mission sans livrable ou contact d’un autre client | Créer une mission et définir ses livrables |
 | US2 (#6) | Modifier le statut d’une tâche autorisée | Tâche non autorisée | Mettre à jour une tâche interne |
 | US3 (#16) | Consulter une mission autorisée | Mission non rattachée | Consulter l’avancement client |
 | US4 (#11) | Valider un livrable en attente | Statut incompatible | Valider un livrable |
