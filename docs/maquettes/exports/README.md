@@ -36,7 +36,11 @@ Images générées depuis [cockpit.pen](../cockpit.pen) (échelle 1), rangées p
 
 ![02-creer-une-mission](png/hd/chef-de-projet/02-creer-une-mission.png)
 
+![02-creer-une-mission-mobile](png/hd/chef-de-projet/02-creer-une-mission-mobile.png)
+
 ![02b-creer-une-mission-erreur-aucun-livrable](png/hd/chef-de-projet/02b-creer-une-mission-erreur-aucun-livrable.png)
+
+![02b-creer-une-mission-erreur-aucun-livrable-mobile](png/hd/chef-de-projet/02b-creer-une-mission-erreur-aucun-livrable-mobile.png)
 
 ![03-espace-mission](png/hd/chef-de-projet/03-espace-mission.png)
 
